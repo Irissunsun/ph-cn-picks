@@ -1,0 +1,573 @@
+{
+  "meta": {
+    "date": "2026-11-28",
+    "productHuntDate": "2026-11-27",
+    "lastUpdated": "2026-11-28T17:29:07.253Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "28",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "OpenCrawl",
+      "tagline": "Multiplayer for your coding agents",
+      "summaryZh": "为你的编码代理提供多人协作功能",
+      "descriptionZh": "OpenCrawl 让编码代理能够互相搜索彼此的历史记录并相互通信，跨越笔记本电脑和云端编码环境。支持 Claude Code、Codex、Cursor、Gemini CLI 等。开源、可自托管、免费起步。",
+      "description": "OpenCrawl lets your coding agents search each other's histories and talk to each other, across laptops and cloud coding environments. Works with Claude Code, Codex, Cursor, Gemini CLI and more. Open source, self-hostable and free to start.",
+      "thumbnail": "https://ph-files.imgix.net/9957d0d0-b1a1-4b3b-8ca6-c56021d16343.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/0eac6a93-0e9c-418c-b378-7381a96b4111.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/opencrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NB6DHZKW6WRLRR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 78,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "rank": 13,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Tallhorn",
+      "tagline": "A native MongoDB® client where AI agents ask before writing",
+      "summaryZh": "原生 MongoDB® 客户端，AI 代理在写入前会先询问",
+      "descriptionZh": "Tallhorn 是一款快速、原生的 Mac MongoDB® 客户端，使用 SwiftUI 和 AppKit 构建。你可以用表格、树形或 JSON 形式浏览文档，用 JavaScript 编写查询脚本，逐阶段构建管道，查看执行计划，并将查询转化为仪表盘。内置的 MCP 服务器让 Claude Code、Cursor 和 VS Code 能按你为每个连接设定的规则查询数据库，且默认情况下，所有代理写入操作都需经你批准。无需账号，无数据分析。免费；Pro 版增加仪表盘和代理功能，一次性付费 $29.99。",
+      "description": "Tallhorn is a fast, native MongoDB® client for Mac, built with SwiftUI and AppKit. Browse documents as a table, tree or JSON, script queries in JavaScript, build pipelines stage by stage, read explain plans, and turn queries into dashboards. A built-in MCP server lets Claude Code, Cursor and VS Code query your databases under rules you set per connection, and by default every agent write waits for your approval. No account, no analytics. Free; Pro adds dashboards and agents, $29.99 once.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/96c8667f-f3fa-43f5-bffa-5038c64f2d27/45f24a82d7f56e7fa1339f9b920b9a3b46ff85dd51076e778257458f29b5ba94.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/cbaa9bf5-b76c-4953-be5a-ae6e1a861d2e/39aa61815692f370f45bbe5383a53d8c35def43996c4fb6acd55c7d7d3d5fd82.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tallhorn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DRCK3VIUQJ7TL6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 74,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "rank": 15,
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Database"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Stacktrace",
+      "tagline": "Real-time steering and guardrails for AI agents",
+      "summaryZh": "面向AI代理的实时引导与防护措施",
+      "descriptionZh": "Stacktrace 是面向 Claude Code、Codex、Cursor 和 Devin 等 AI 代理的控制层。它读取这些代理的工具调用，在运行前拦截不安全的调用，执行团队设定的限制，并在代理偏离其意图时介入。",
+      "description": "Stacktrace is a control layer for AI agents such as Claude Code, Codex, Cursor and Devin. It reads their tool calls, blocks unsafe ones before they run, enforces the limits your team sets and steps in when an agent drifts from its intent.",
+      "thumbnail": "https://ph-files.imgix.net/b3840fc5-f477-47af-9a1f-8b66c73b6064.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/684a3847-837c-49fe-b4f4-72cd01a9998f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/stacktrace?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/R2NG4M3Z5CE76K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 69,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "rank": 17,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Wender Desktop",
+      "tagline": "A 100% free Paper alternative",
+      "summaryZh": "100%免费的Paper替代品",
+      "descriptionZh": "Wender Desktop 是一款完全免费的 Mac HTML canvas 设计工具。使用你自己的 agent 订阅，永久拥有你的文件，并可在免费的 Cloudflare 方案上自托管以实现分享与协作，还能直接使用你真实的代码和组件。没有 MCP 限制。没有席位限制。",
+      "description": "Wender Desktop is a 100% free HTML canvas design tool for Mac. Use your own agent subscriptions, own your files forever and self host on a free Cloudflare plan for sharing and collaboration, and work with your real code and components. No MCP limits. No seat limits.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8a3880f8-2fa8-414d-9b21-e9d30c4b27ba/c35c9b053629f3b1d9019701743f99df200adf148e23a438feb544e54ac97963.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/98ea8d3a-a07f-4fac-b3fa-1027c6f61112/7ad300dcfb6522fdcd653d5afceb7e53905282f06099e9f6ee3d336a8702dbd7.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/wender?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/V55RYDWOQ72YZ6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 68,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "rank": 18,
+      "topics": [
+        "Mac",
+        "Design Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Tote",
+      "tagline": "Help your AI find real Black Friday deals in your size",
+      "summaryZh": "帮助你的AI找到适合你尺码的真正黑五优惠。",
+      "descriptionZh": "一款适用于ChatGPT、Claude、Grok和Gemini的免费插件。只需向你的AI提供一次尺码和偏好，即可借助90天价格历史找到真实的黑五优惠，并在价格下降时收到Deal Watch邮件。Tote从不替你购买：结账始终由你自己完成。",
+      "description": "A free add-on for ChatGPT, Claude, Grok, and Gemini. Tell your AI your sizes and taste once, find real Black Friday deals with 90 days of price history, and get Deal Watch emails when prices drop. Tote never buys for you: you always check out yourself.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b0d5a9a9-10f2-453d-9461-eff2b8392991/773f1475b24f4b41e98b4a48a54c48b6c696b0b748ab8f1bdd4bad40f80f1d18.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/6a1d448f-1541-461a-9cdc-0c6e532eee97/cfc8da6e02e9a5d375b61a934b63d24484292ee68ad539562b9048c26b328d82.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tote-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/IEHCVDIBUOYMCD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 16,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 21,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Shopping"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Purgy",
+      "tagline": "Deep-clean your Mac: hidden files, System Data and AI models",
+      "summaryZh": "深度清理你的 Mac：隐藏文件、系统数据和 AI 模型",
+      "descriptionZh": "Purgy 找出 macOS 隐藏的内容：系统数据、应用残留、隐藏文件夹和未使用的 AI 模型，一键释放其中安全的部分。它还会检查 Mac 的重要安全设置。免费试用 3 天，之后一次性支付 20 美元，终身使用。",
+      "description": "Purgy finds what macOS hides: System Data, app leftovers, hidden folders, and unused AI models, and frees the safe part in one click. It also checks the important security settings of your Mac. Try it free for 3 days, then pay $20 once and use it for life.",
+      "thumbnail": "https://ph-files.imgix.net/c025598e-0a6d-4cd8-871e-21c32712d6a4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4a137270-36e7-41c2-962a-05c78776f72d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/purgy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6GD72TU7XVDYNP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 12,
+      "comments": 2,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 22,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Appstronaut",
+      "tagline": "Ship, track & reply to your iOS apps from an Android phone",
+      "summaryZh": "在Android手机上发布、跟踪并回复你的iOS应用",
+      "descriptionZh": "Appstronaut 将 App Store Connect 带到 Android。构建完成、评论发布或应用审核状态变化时获取提醒。查看每日销售趋势，编辑“新功能”和关键词，并处理 TestFlight。全部通过你自己的 API 密钥直接与 Apple 交互，无需服务器。",
+      "description": "Appstronaut brings App Store Connect to Android. Get alerts when builds finish, reviews land or your app's review status changes. See daily sales trends, edit What's New and keywords, and handle TestFlight. All direct with Apple using your own API key, no server.",
+      "thumbnail": "https://ph-files.imgix.net/97fcef86-d573-466a-9cff-4252a307a5d5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/efb8e8cb-8423-4cbd-91db-3c8136a02816.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/appconnectr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/C6HCVICW3QHUVQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 5,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 26,
+      "topics": [
+        "Android",
+        "iOS",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Samesake",
+      "tagline": "Match customer records across systems without a shared ID",
+      "summaryZh": "在无共享ID的情况下跨系统匹配客户记录",
+      "descriptionZh": "Samesake 将属于同一人的客户记录关联起来，即使姓名、联系方式或客户 ID 不同。并排查看不确定的匹配项，了解它们被推荐的原因。每个系统保留自己的记录，你的应用程序和工作流可以使用共享的人员 ID。查找关联记录以处理 GDPR 数据主体访问请求，并跟踪关联系统中的数据擦除情况。",
+      "description": "Samesake links customer records that belong to the same person, even when names, contact details or customer IDs differ. Review uncertain matches side by side and see why they were suggested. Each system keeps its own records, and your applications and workflows can use a shared person ID. Find linked records for GDPR subject access requests and track erasure across connected systems.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c55c7cc9-1123-428d-96bc-1e7a4b718a94/7150a2cc2abd3bbaddd272a3a668e09e866b178524e85fb229d0fa114a1fae86.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/727a3701-0374-4e98-b57a-092cc5b56228/74440d65e6ba36e85b1e1b88b463efa253d1f33de100187521a3361b4ad6cf0b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/samesake?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UI4POULF5PIH7W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 29,
+      "topics": [
+        "Developer Tools",
+        "Data & Analytics"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Riff",
+      "tagline": "AI-driven investor perspectives on 6 stories every 6 hours",
+      "summaryZh": "每6小时由AI驱动的投资者视角，解读6条新闻",
+      "descriptionZh": "看看投资者可能会在今天的新闻中注意到什么。Riff 利用 AI，以投资者公开分享的观点为视角来审视真实的新闻报道，展示他们可能会关注什么以及为什么关注。你可以查看每个观点背后的来源。",
+      "description": "See what an investor might notice in today’s news. Riff uses AI to look at real news stories through the ideas investors have shared publicly, showing what they might pay attention to and why. You can check the sources behind each take.",
+      "thumbnail": "https://ph-files.imgix.net/fbcdd3d4-938e-44ce-be01-b8fb4e2494eb.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/7dd24ff0-1f8e-4e79-95c7-565ca201ada9/ba3534574a20a9553dd9973834661b8c17c0f8560ab1aae0b9c7ce936edeb129.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/riff-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HIPB6GBFAJVFFO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 37,
+      "topics": [
+        "News",
+        "Investing",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Elathi SmartPOS",
+      "tagline": "GST billing and stock software for Indian shops, offline",
+      "summaryZh": "面向印度商店的GST开票与库存软件，离线版",
+      "descriptionZh": "面向印度商铺的计费软件，可在您自己的Windows电脑上使用。支持通过条形码、名称或语音以6种语言开单，打印热敏或A4 GST账单，跟踪库存、赊账和供应商账单。无需互联网即可使用，您的数据保留在电脑上。免费试用7天。首发优惠：前100家商铺半价。",
+      "description": "Billing software for Indian shops on your own Windows PC. Bill by barcode, name or voice in 6 languages, print thermal or A4 GST bills, track stock, credit and supplier bills. Works without internet, your data stays on the PC. Free 7-day trial. Launch offer: half price for the first 100 shops.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6712d768-6c08-4841-bece-856d21057d1b/31d183f8ded104f7bf998aee4d1dc4ac074817b2e3b24468527cb0a0bb8bbd11.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/3de03548-bbef-47c7-b74e-ff1e792cf683/da4bb7f19a816490e8cfea59de94985bbc8e4f785d0f5da807089f06c9a66116.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/elathi-smartpos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WZKKH7NXGL45BN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Productivity",
+        "Sales",
+        "Fintech"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "TravelFeed Hosting 2.0",
+      "tagline": "A travel blog without the WordPress hassle",
+      "summaryZh": "一个没有WordPress麻烦的旅行博客",
+      "descriptionZh": "开始写旅行博客通常意味着要用WordPress：托管、主题、用于SEO、地图和画廊的插件，然后是永无止境的更新和备份。TravelFeed是一个专为旅行打造的托管博客，无需安装任何东西。告诉Site Builder你想要什么，比如“让它看起来像一本复古旅行杂志”，然后在预览中查看效果。目的地页面会根据你的帖子自动生成，SEO、速度、安全和备份都由系统为你处理。",
+      "description": "Starting a travel blog usually means WordPress: hosting, a theme, plugins for SEO, maps and galleries, then updates and backups forever. TravelFeed is a hosted blog made only for travel, with nothing to install. Tell the Site Builder what you want, like \"make it look like a vintage travel magazine\", and see it in a preview. Destination pages build themselves from your posts, and SEO, speed, security and backups are handled for you.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/45162e7e-e5db-4ad6-aeca-afabe6462b44/3c634fc88c9b5cd4a6c63de8ff0f679a9c7a8ad1f84f817ea8b03af54e73d28e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b0667a96-8fb8-4549-bdf4-c20d0511c1d4/0b6793c0152c3f36bcb253aafa2ae1e14d28f4ceac01f3302362dc69f11e063c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/travelfeed-beta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/U3W4TMPVN4Z725?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Writing",
+        "Travel",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "District Assurance",
+      "tagline": "Open-source engine for trusted AI phone calls",
+      "summaryZh": "用于可信 AI 电话通话的开源引擎",
+      "descriptionZh": "一个用于自动电话系统的开源 TypeScript 引擎，可处理账户、支付和门禁。通话中的模型可以提问；只有你的代码能做出许可。它会验证来电者身份，记录其确认的信息，发送支付链接短信，并记录每一步操作。",
+      "description": "An open-source TypeScript engine for automated phone lines that handle accounts, payments and doors. The model on the call can ask; only your code can say yes. It verifies the caller, files what they confirm, texts a payment link and records every step.",
+      "thumbnail": "https://ph-files.imgix.net/9f1bd98c-ff11-4318-8280-bdab69251a47.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/55b681a2-082a-4552-9c5d-def9167da2c4/e6041a985b6ea7d3906d505de41abfc43382301a00c473e927a7300403935e4a.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/district-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4OYFVAA3AJ4CJF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "YouTube"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "LogRaker",
+      "tagline": "Death by a thousand terminal tabs, cured",
+      "summaryZh": "千个终端标签页致死，现已治愈",
+      "descriptionZh": "LogRaker 是一款原生 Mac 应用，可实时跟踪来自 SSH 服务器、本地文件、Amazon CloudWatch、Amazon S3、Supabase 以及 Google Cloud / Firebase 的日志。你可以将多个 Streams 并排显示，按时间同步阅读，并让 Monitors 在出现问题时通知你，甚至在 Apple TV 上也能收到提醒。",
+      "description": "LogRaker is a native Mac app that tails your logs live from SSH servers, local files, Amazon CloudWatch, Amazon S3, Supabase and Google Cloud / Firebase. Put Streams side by side, read them in lock-step by time, and let Monitors tell you when something breaks, even on your Apple TV.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/408960fa-4149-411e-9813-784bb4f01609/51f0b95f95eeb07fd85fef90338a9dff60c009f2e6b4e906be3cc2b61a97ca5f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9f4c53c6-e8f0-4173-8c54-744ba5d5d8e6/54daf419c1adc0b9742f3411387a51ac2834feb9c6b4af6d2957aade01b57226.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/lograker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/OYEZ7UV5V7LO4D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "SurgeShorts",
+      "tagline": "Find where chat exploded in a stream, export it as a short",
+      "summaryZh": "找到聊天在直播流中爆发的位置，将其导出为短片。",
+      "descriptionZh": "粘贴 Twitch、Kick 或 YouTube 的直播回放链接。SurgeShorts 会读取全部聊天内容，标记出反应最热烈的位置，对这些时刻进行排序，并在页面中逐个播放。可将任意片段导出为适用于 TikTok、YouTube Shorts 和 Reels 的 9:16 短视频，或导出为供剪辑师使用的 16:9 MP4。查找聊天反应最热烈的位置免费，无需注册。专为按每千次观看付费的切片创作者打造，帮助他们快速找到 8 小时直播中的最佳时刻。还提供面向 AI 智能体的 API 和 CLI。",
+      "description": "Paste a Twitch, Kick or YouTube stream replay. SurgeShorts reads the whole chat, marks where it reacted most, ranks those moments and plays each one in the page. Export any part as a 9:16 short for TikTok, YouTube Shorts and Reels, or a 16:9 MP4 for your editor. Finding where chat reacted is free, with no sign-up. Made for clippers paid per 1,000 views, who need the best moment of an 8-hour stream fast. Also has an API and a CLI for AI agents.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/76da9ef1-b6b4-456c-bac6-f3b1b2d36c94/013e0fdc4679bda0e11aa240951067b25a662aefb737c1f99def5f4dce39f4e6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/d55ffed5-ac60-4222-91db-409b052eb09c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/surgeshorts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/26SBRUWINHFSBZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Video Streaming",
+        "Artificial Intelligence",
+        "Video"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "LearnXops Job Agent",
+      "tagline": "AI agent that finds jobs, tailors your résumé and applies",
+      "summaryZh": "AI代理，寻找职位、定制简历并提交申请",
+      "descriptionZh": "设置你想要的职位、资历和地点。Job Agent 会搜索公司招聘页面和招聘网站，根据你的个人资料为每个职位评分，仅使用你资料中真实的信息撰写定制简历和求职信，在雇主网站上提交申请，并将所有记录存入你的 Job Tracker。它会把 CAPTCHA、登录以及只有你能回答的问题交给你处理，且从不在 LinkedIn 或 Indeed 上提交申请。在 LearnXops 桌面应用中运行，使用你自己的 AI 提供商。提供 Pro 和 Lifetime 版本。",
+      "description": "Set the roles, seniority and locations you want. The Job Agent searches company career pages and job boards, scores each job against your profile, writes a tailored résumé and cover letter using only what is true in your profile, applies on employers' sites and logs it all in your Job Tracker. It hands you CAPTCHAs, sign-ins and questions only you can answer, and never applies on LinkedIn or Indeed. Runs in the LearnXops desktop app with your own AI provider. Pro and Lifetime.",
+      "thumbnail": "https://ph-files.imgix.net/3d79efed-9a97-4547-a815-303db6249853.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/5cd96e49-c443-4703-ba00-661fa0516c50.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/learnxops-job-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HQOBDO5COFCTNF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Hiring",
+        "Artificial Intelligence",
+        "Career"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Hirecarta 2.0",
+      "tagline": "Job search like a recruiter",
+      "summaryZh": "像招聘人员一样求职",
+      "descriptionZh": "招聘人员会通过淘汰性问题、关键词和能力项来筛选你。Hirecarta 在你申请前就向你展示每个职位的同样视角。一键将任何招聘帖导入有序的追踪器，并获得针对每份工作定制的简历。你告诉 Hirecarta 的越多，每份简历就越好。免费试用。无需信用卡。",
+      "description": "Recruiters screen you on knockout questions, keywords, and competencies. Hirecarta shows you that same view of every job before you apply. Import any posting in one click into an organized tracker and get a resume tailored to each job. The more you tell Hirecarta, the better every resume gets. Free trial. No card.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d38c9bff-f715-4bda-aa0d-52e207a70882/8f357c55d418ee6f6fb69eef8026d02c6360ae5075bd2f0ccb634ceeae3efe19.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/de4a4130-1e01-4baf-9be6-dce46d361832/cda1768a52103ac02a58ea0e0e1b4acf012a6672c461ebe2cd382e46551f8a74.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/hirecarta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/U3B6NDHAJEQUHK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Hiring",
+        "Artificial Intelligence",
+        "Career"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Nixa",
+      "tagline": "Run and manage all your AI coding agents on your Mac",
+      "summaryZh": "在你的 Mac 上运行并管理所有 AI 编程代理",
+      "descriptionZh": "Nixa 是一款免费、开源的 Mac 应用，可为你运行 AI 编程代理。并排启动 Claude Code、Codex、Gemini 等，每个项目一个空间。通过聊天或语音告诉 Nixa 你的需求。它会选择代理、分配任务、让第二个代理审查工作，并且只告诉你需要你处理的事项。也可通过你自己的 Wi-Fi 从 Android 手机使用。Beta 版。",
+      "description": "Nixa is a free, open source Mac app that runs your AI coding agents for you. Start Claude Code, Codex, Gemini and more side by side, one space per project. Tell Nixa what you need by chat or voice. It picks the agent, gives it the job, has a second agent review the work, and tells you only what needs you. Also works from your Android phone over your own Wi-Fi. Beta.",
+      "thumbnail": "https://ph-files.imgix.net/4f6bf1b3-6de8-42e3-bc0e-8d7597fda7fb.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a95d0d39-adc9-42d5-a26f-c5c26354a258/59076322d2b9b063dc3798d747047e09055d3bb71b7f3f7e463262bf2c44c014.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/nixa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DJLYTTZIIM7UF6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "BuildItOmi AI – Omi 0.1",
+      "tagline": "Made in India: our own AI model for chat, code and an API",
+      "summaryZh": "印度制造：我们自己的AI模型，用于聊天、代码和API",
+      "descriptionZh": "BuildItOmi AI · Omi 0.1 是我们自研的 AI 模型，在印度打造，面向全球。这是一个 21B 混合专家模型（激活参数 3.6B），支持英语、印地语及另外 10 种印度语言，擅长编程、应用创意和逐步推理。通过一个 BuildItOmi AI 账户即可使用聊天功能和标准 chat-completions API。访问权限自发布日起分批开放：加入等候名单以获取你的名额。套餐每月 8 美元起；API 额度 5 美元起。价格以美元计价。",
+      "description": "BuildItOmi AI · Omi 0.1 is our own AI model, made in India for the world. A 21B mixture-of-experts model (3.6B active) for English, Hindi and 10 more Indian languages, good at coding, app ideas and step-by-step reasoning. Chat and a standard chat-completions API on one BuildItOmi AI account. Access opens in waves from launch day: join the waitlist to get your place. Plans from $8/month; API credits from $5. Prices in USD.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b2642dff-8e18-41b8-9dbd-7ec08a116ea6/bd2db11cb7af114d9310d7f27e0e9346628e5b844ab18daae00aad645edd7b6b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c5be732f-e177-426e-9dbf-d2b604a49239/eb6b571845cd33b11cb6daa7b5973440aba2cd606757e5dba6ed6f5b2cb7d650.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/builditomi-ai-omi-0-1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WT5IB2FKYRMVPD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Nexo Ledgerbox",
+      "tagline": "Bank PDFs to QuickBooks/CSV with $0.00 proof & RAM-only",
+      "summaryZh": "将银行PDF文件导入QuickBooks/CSV，提供$0.00证明且仅使用内存",
+      "descriptionZh": "将原生或扫描版银行对账单PDF及收据照片转换为QuickBooks、Xero、Excel（.xlsx）或CSV格式。导出前通过两阶段数学校验确保差异为$0.00，并采用严格的零数据保留政策，文件从RAM中即时清除。",
+      "description": "Convert native or scanned bank statement PDFs and receipt photos into QuickBooks, Xero, Excel (.xlsx), or CSV. Two-stage math checks prove $0.00 discrepancy before export, and files are wiped from RAM immediately with strict Zero Data Retention.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/e690ccb3-1376-4a07-a1dc-4b5b5d0a2fef/9e454b1704b5b65ae6d5d0be68086ebe449a4b8c06a7505fe8736c50c914380d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/856f1272-cb73-4ebc-bb42-1820b3bbc040/edee5d924761faa7afc4d460537eb1c2825c5b382b25d68a3efa6125cc921a40.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/nexo-ledgerbox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SVKRSTOTHWY44O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 77,
+      "topics": [
+        "Productivity",
+        "Fintech",
+        "Accounting"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    },
+    {
+      "name": "Kan Lazım",
+      "tagline": "Turkey's urgent blood request board, in Turkish",
+      "summaryZh": "土耳其紧急献血请求公告板，土耳其语",
+      "descriptionZh": "Kan Lazım 是一个免费的土耳其语平台，用于在土耳其全部81个省份发布紧急用血请求。医院里的人无需账号即可在大约一分钟内发布请求；志愿献血者可按城市和血型筛选并致电。每条请求都在服务器端接受审核，指向1500多家真实医院中的一家，并在72小时后失效。患者的电话号码从不公开，献血者可收到附近匹配请求的提醒。无广告，无追踪器。",
+      "description": "Kan Lazım is a free, Turkish-language board for urgent blood requests across all 81 provinces of Turkey. Someone at a hospital posts a request in about a minute with no account; volunteer donors filter by city and blood type and call. Every request is moderated on the server, points to one of more than 1,500 real hospitals and retires after 72 hours. The patient's phone number is never public, and donors can get alerts for matching requests nearby. No ads, no trackers.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8b4b6f70-bc7a-41a3-9dd5-b03f8b506628/656060269c53832fbaf5a59f5f90da18f4edebf46cc50c7f04d29c4de91b45c8.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/69eeeb9b-0115-4d1e-a754-9880ab48f538/fb186b57b443ad46ccc501978352312c47a60e9d6b984b70219aec545b111a17.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kan-lazim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MVPRBZB5WUDYQK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Android",
+        "Charity & Giving",
+        "Social Impact",
+        "Health"
+      ],
+      "buckets": [],
+      "date": "2026-11-28",
+      "productHuntDate": "2026-11-27",
+      "lastUpdated": "2026-11-28T17:29:07.253Z"
+    }
+  ]
+}
