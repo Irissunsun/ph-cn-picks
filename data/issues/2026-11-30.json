@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "date": "2026-11-30",
+    "productHuntDate": "2026-11-29",
+    "lastUpdated": "2026-11-30T22:25:28.129Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "30",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Fere AI 2.0",
+      "tagline": "Pick an AI agent, fund it, and it trades for you 24/7",
+      "summaryZh": "选择一个AI代理，为其提供资金，它便能全天候为你交易。",
+      "descriptionZh": "Fere AI 是一个自主交易平台，AI 代理为您投资，并在每一步展示其工作过程。您可以选择现成的代理，用于美股、ETF 或主流加密货币。每个代理都用通俗语言解释其策略，并附带完整的回测记录。用 USDC 为其注资，它便全天候交易。突出功能包括自动止盈止损、仅您可提款的 Coinbase 安全钱包，以及 Fere 根据您描述的策略构建、测试并运行的定制代理。",
+      "description": "Fere AI is an autonomous trading platform where AI agents invest for you and show their work at every step. Pick a ready made agent for US stocks, ETFs or major crypto. Each one explains its strategy in plain words and comes with its full backtested track record. Fund it with USDC and it trades 24/7. Standout features include automatic take profit and stop loss, a Coinbase secured wallet only you can withdraw from, and custom agents Fere builds, tests and runs from a strategy you describe.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/efdedc3a-2a53-4efa-b15e-12f77e654899/414e13e2c687c3a6d84996bac0dab063e7535b4cc28fde7bfb0ccbc2a30779d6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/36e37b47-517e-4e49-a898-0cc842923b98/7148efbf823fe08fbfea7d3756c369648d67851b8fc1a3660d2c9cdc54c23ba9.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fere-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZRUDWYTDD7V4GK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 256,
+      "comments": 39,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 1,
+      "topics": [
+        "Fintech",
+        "Investing",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "CadYam",
+      "tagline": "Design homes, fashion, videos, and more with your AI agent",
+      "summaryZh": "用你的AI智能体设计家居、时尚、视频等",
+      "descriptionZh": "CadYam 是一款免费设计应用，你和你的 AI 代理可在同一文件中协作。绘制精确的 2D 和 3D CAD，规划家居翻新并身临其境走一遍，根据你的尺寸起草缝纫纸样，或告诉代理要剪掉哪些片段来编辑视频。代理提出方案，你审批，还能在任何想修改的地方钉一个标记。支持 macOS、Windows 和 Linux。",
+      "description": "CadYam is a free design app where you and your AI agent work in the same file. Draw precise CAD in 2D and 3D, plan a home renovation and walk through it, draft sewing patterns from your measurements, or edit a video by telling your agent what to cut. Your agent proposes, you approve, and you can drop a pin on anything you want changed. Works on macOS, Windows, and Linux.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/817cecee-54f9-4081-9dba-4009c2ee5f08/14e14fd9d2773e612627dd87b9ecea13f216dc3006fdc7c5f6e1d8ba99648803.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9474ce46-1436-420b-a750-84fbe13aa244/6191e79b2803461d030e13aeb1cf6ff61d46f3aededdf0cba03f1010c1e770cc.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/cadyam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6GATA7FNSQPEDO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 103,
+      "comments": 21,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 7,
+      "topics": [
+        "Design Tools",
+        "Artificial Intelligence",
+        "Home improvement"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Adject 3.0",
+      "tagline": "AI agent for product data, listings and visuals",
+      "summaryZh": "用于产品数据、商品列表和视觉内容的AI代理",
+      "descriptionZh": "Adject 3.0 是面向电商团队的 AI agent。导入商品目录后，它会补全缺失的商品数据，为各个渠道（Amazon、Shopify、Etsy 等）撰写商品页面文案，并基于同一批商品制作产品图片和视频。所有更改都需经你批准。可导出干净的 CSV、与团队共享审核链接，或通过我们的 MCP server 在 Claude 和 ChatGPT 中操作。免费开始，赠送 50 个 credits，无需绑定银行卡。",
+      "description": "Adject 3.0 is an AI agent for e-commerce teams. Import your catalog and it fills missing product data, writes listings for every channel (Amazon, Shopify, Etsy and more) and makes product photos and video from the same products. Every change waits for your approval. Export a clean CSV, share review links with your team, or work from Claude and ChatGPT through our MCP server. Start free with 50 credits, no card needed.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/48d468d2-5582-4597-ad09-30208c9096f3/4a8f7e16862cb4717ee1c215e26665e6940eaf5cfac3992d021304bd507243f9.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/51fa06ba-1473-4c67-9c1e-a59dfa796a98/fb778999795f36c812ff444cef872d82e0751b6bb5a62b311cde1625bb252e86.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/adject?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/2G35E4J6PIII5Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 102,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 8,
+      "topics": [
+        "Design Tools",
+        "Artificial Intelligence",
+        "E-Commerce"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Superserve",
+      "tagline": "Virtual machines for long-running agents",
+      "summaryZh": "用于长期运行代理的虚拟机",
+      "descriptionZh": "Superserve 为每个 AI 智能体在云端提供独立的隔离计算机，具备持久化存储和可编程网络。机器在轮次之间暂停，从智能体中断处恢复，并可从保存的快照分叉。免费开始使用。",
+      "description": "Superserve gives every AI agent its own isolated computer in the cloud, with persistent storage and programmable networking. Machines pause between turns, resume where the agent left off and fork from saved snapshots. Free to start.",
+      "thumbnail": "https://ph-files.imgix.net/8904f313-44d9-4a63-8044-fab094211da1.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c7581548-efff-41e2-bf95-f981b566a7f5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/superserve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DUKSLTIAGWVWIZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 101,
+      "comments": 12,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 9,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "6:30",
+      "tagline": "A calculator that actually sets alarms",
+      "summaryZh": "一个真正能设置闹钟的计算器",
+      "descriptionZh": "6:30 是一款能设置真实闹钟的计算器。输入 630，按下 =，就会设定早上 6:30 的闹钟。三位数字始终表示上午时间，四位数字表示 24 小时制时间。任何不是时间的输入都只是普通计算。基于 Apple 的 AlarmKit 构建，因此闹钟在静音模式和专注模式下也会响铃。免费、无广告、无需账户、不追踪。",
+      "description": "6:30 is a calculator that sets real alarms. Type 630, hit =, and an alarm is set for 6:30 AM. Three digits are always morning, four are 24-hour time. Anything that isn't a time is just math. Built on Apple's AlarmKit, so alarms ring through Silent mode and Focus. Free, no ads, no account, no tracking.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b2d8b7c3-f630-439b-a902-1f60881c2925/cd503a6853225907c940c93d42439c5b78316cc5b3554f4c92591be1ee0c625c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/4d241589-ade5-4d32-9a10-10edbe54f4b8/19c582a22d2b685bb2bbca49926da7f3ee19d508e0d03d6034a20d273ff67dd6.gif?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/6-30?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SDHSFVFFTUFBLJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 96,
+      "comments": 25,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 10,
+      "topics": [
+        "iOS",
+        "Funny",
+        "Productivity"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Afterbuzz",
+      "tagline": "Caffeine tracking that shows what's left in you at bedtime",
+      "summaryZh": "咖啡因追踪功能，显示睡前体内仍残留的咖啡因量",
+      "descriptionZh": "Afterbuzz 是一款免费的网页应用，可追踪身体清除咖啡因的过程。记录一杯咖啡、茶、能量饮料或汽水，即可查看此刻、睡前和醒来时体内仍有多少咖啡因，以及你个人喝咖啡的最后时限。无需账户，记录数据始终不会离开你的浏览器。",
+      "description": "Afterbuzz is a free web app that tracks caffeine as your body clears it. Log a coffee, tea, energy drink or soda and see how much is still in you right now, at bedtime and when you wake up, plus your personal last call for coffee. No account, and your log never leaves your browser.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5ef5d081-6d4b-48dc-a797-73caa68cd2a0/45eca9eb9fef4c7c7502e9bd889566ded90350e9964c22398e099c33cbccab1f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c1f6d053-4932-4f31-9e40-5d2cc48ab1d9.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/afterbuzz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CGEBWCPCKV7N7I?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 86,
+      "comments": 23,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 12,
+      "topics": [
+        "Web App",
+        "Health & Fitness",
+        "Coffee"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Dekho UI Models",
+      "tagline": "On-device icon recognition models for desktop agents",
+      "summaryZh": "桌面代理的端侧图标识别模型",
+      "descriptionZh": "当工具栏没有文字，且应用未提供无障碍标签时，智能体如何知道该点击哪里？Dekho 可在毫秒内通过 CPU 或 GPU 从像素中识别桌面图标。将其与检测器和 OCR 配合使用，即可为智能体提供控件及其位置的文本地图。当地图足够时，智能体无需消耗任何图像 token。无需截图！用于本地屏幕理解的小型模型系列。在设备上运行的智能体视觉。开源且免费。",
+      "description": "When a toolbar has no text and the app exposes no accessible labels, how does an agent know where to click? Dekho recognizes desktop icons from pixels on your CPU or GPU in milliseconds. Pair it with a detector and OCR to give your agent a text map of controls and their positions. When the map is enough, the agent spends zero image tokens. No screenshots needed! Family of small models for local screen understanding. Agentic vision that runs on your device. Open Source and free.",
+      "thumbnail": "https://ph-files.imgix.net/0ccc5204-6b96-4739-a47d-0e5352712995.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/650bd0ed-99ef-45fd-a26a-9ffd372e4b36.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/dekho-ui-models?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KHLDZQEUZOBRHU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 14,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Rystic",
+      "tagline": "Realistic API simulators for testing your agents",
+      "summaryZh": "用于测试智能体的逼真API模拟器",
+      "descriptionZh": "Rystic 可在你的笔记本电脑或 CI 环境中运行 Slack、GitHub、Stripe、Linear 和 PayPal 等 API 的有状态模拟器。在首次调用前预置任意状态，即可测试智能体和代码变更，而无需接触实时 API 或触发速率限制。",
+      "description": "Rystic runs stateful simulators of APIs such as Slack, GitHub, Stripe, Linear and PayPal on your laptop or in CI. Seed any state before the first call and test agents and code changes without touching the live API or hitting rate limits.",
+      "thumbnail": "https://ph-files.imgix.net/9c1861fc-04ae-42df-8596-749a94b1b3e1.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/65df8501-ea38-4864-844e-3e7e347c5f33.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rystic?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TLMP46FZSIWFIE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 82,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 18,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "HeyDot",
+      "tagline": "Say \"Hey\" + your dot's name and ChatGPT picks up",
+      "summaryZh": "说“Hey”加上你的 dot 名称，ChatGPT 就会接话",
+      "descriptionZh": "一款免费、开源的 Mac 菜单栏应用。在房间另一头说“Hey”加上你的 dot 名称，你的 ChatGPT dot 就会发起通话。它在你的 Mac 上监听唤醒词，音频始终不会离开你的设备。无需账户、无需服务器、不追踪。",
+      "description": "A free, open source Mac menu bar app. Say \"Hey\" plus your dot's name from across the room and your ChatGPT dot starts a call. It listens for the wake word on your Mac, and that audio never leaves it. No account, no server, no tracking.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/07aafacb-976f-491d-b385-dfcdfb713b90/8926cea361f77e74184227bb68e076ba5976f4fb88cbb5e9fd959fe507fa776c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/fbb261d8-a2c3-47bf-bee9-98b675d4b309/157dcc59075e509ade753cd34dfe488b5b1f2fd330c0f9738227f66cf970697b.gif?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/heydot?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SW724G4BDZ3VLF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "rank": 19,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "KittenVoice",
+      "tagline": "A cute desktop pet that reads your coding agent's replies",
+      "summaryZh": "一个可爱的桌面宠物，能读取你的编码代理的回复",
+      "descriptionZh": "KittenVoice 为 Claude Code 和 OpenCode 赋予声音与形象。当你的智能体完成任务时，桌面上的可爱角色会以真实唇形同步朗读回复，说明是哪个会话在说话，并在你打字时安静下来。六个角色各有自己的声音，支持 2D 或 3D 形式，也可以化作任务栏上的小宠物。完全通过 KittenTTS 在本地运行：无需账号、无需 API 密钥，内存占用低（空闲时约 210 MB）。免费且开源（MIT）。",
+      "description": "KittenVoice gives Claude Code and OpenCode a voice and a face. When your agent finishes, a cute character on your desktop reads the reply out loud with real lip-sync, says which session is talking, and goes quiet when you type. Six characters with their own voices, in 2D or 3D, or a tiny pet on your taskbar. Runs fully locally with KittenTTS: no account, no API key, and a low memory footprint (about 210 MB idle). Free and open source (MIT).",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6c64211a-445f-411a-a0ac-3094f83eb703/647055664b9b60673a74d665522294e773a76a4337daf7b66bac2790ecfbbf92.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/de3eb3a9-7c4b-45be-86ee-2c391b7f727b/5dd85540e59429f77334e81cb8cc84fe3230deef3471e6a7a4159f1da8ba4424.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kittenvoice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GJQV5S3QSQAPDE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 7,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 34,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Asterism AI",
+      "tagline": "Orchestrate a team of AI agents on one canvas",
+      "summaryZh": "在一个画布上协调一组AI代理",
+      "descriptionZh": "Asterism AI 是一个无限的二维空间，用于编排 AI 智能体团队。告诉主智能体你想完成什么：它会将工作拆分为聊天和子智能体，每张卡片都会显示其正在运行、需要你介入还是已完成。只在关键之处介入，对任何回答进行分支，精确选择每个智能体可以看到的内容，然后将结果合并为一个决策。",
+      "description": "Asterism AI is an infinite 2D space for orchestrating a team of AI agents. Tell the Main Agent what you want done: it splits the work into chats and sub agents, and every card shows whether it's running, needs you or is done. Step in only where it matters, branch any answer, choose exactly what each agent can see, then merge the results into one decision.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5e311be0-21ff-4c48-91f4-f7dedaf3b2c1/b97acdbae609302092e8f0c4b8c4065d95fbf3548a787853dbe4bad7cb68987d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7cb08d0a-bed7-4d00-bd68-0fa85d2b7501.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/asterism-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QDQB7QKB5YFSDL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "GenVibe",
+      "tagline": "Describe your app. Get it live, with everything built in.",
+      "summaryZh": "描述你的应用。让它上线，一切内置功能齐备。",
+      "descriptionZh": "描述你的需求，或从截图、Figma 设计稿或 GitHub 仓库开始，GenVibe 即可构建可运行的网站、Web 应用或移动应用。数据库、登录和文件存储均已内置，无需额外连接，所有方案（包括免费方案）均如此。应用还可以向你发送邮件、使用 AI，并在付费方案上运行定时任务。一键即可上线。从未写过代码？你无需编写。你是开发者？代码归你所有：打开、编辑并推送到 GitHub。20 个免费额度，无需信用卡。",
+      "description": "Describe what you need, or start from a screenshot, a Figma design or a GitHub repo, and GenVibe builds a working website, web app or mobile app. A database, sign-in and file storage are built in, with nothing to connect, on every plan, Free included. Apps can also email you, use AI and, on paid plans, run scheduled jobs. One click puts it live. Never written code? You don't have to. A developer? The code is yours: open it, edit it, push it to GitHub. 20 free credits, no card.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/efa006d0-2141-4e8a-a61e-92f4c0fb4cb1/f8874dff8cbe6de30a95043614a06ce8293f5832200d953c04e284b4699d2919.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/d448d6ca-e895-4ea7-a822-d05980ca08e4/c31fb4214bea7410255b70427a8010c5b5ad25278318f6b0da5a2b68518ebb84.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/genvibe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4MUX65UKKCR7HX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 49,
+      "topics": [
+        "Artificial Intelligence",
+        "No-Code",
+        "Vibe coding"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "IdeaFast",
+      "tagline": "Check your startup idea against Reddit before you build",
+      "summaryZh": "在动手构建之前，先用Reddit检验你的创业想法。",
+      "descriptionZh": "IdeaFast（ideafast.pro）在Reddit上核查创业想法背后的问题：找出人们持续抱怨的内容，为每个问题按0到100打分，并将每个问题链接到相关讨论帖。一次付费，无需订阅。首次扫描免费。已评分问题的免费库无需账户即可访问。",
+      "description": "IdeaFast (ideafast.pro) checks the problem behind a startup idea against Reddit: it finds what people keep complaining about, scores each problem 0 to 100 and links every one to its threads. Pay once, no subscription. First scan free. A free library of scored problems needs no account.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c1aa216d-ef9a-4151-b055-324b5dd70d37/da856c3fab60109248fc0fe836d7ba98b9bcbb6e3cf4b666581c4b1b82fbf559.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/bf1157ad-a9b3-4403-a54b-e5bfc114aef2/915b57d395d4a0fc5161defa1bf27ba53f18cd006244d884c4ce1d7653e9ba0f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ideafast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MBXD3GOADSCXOD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 55,
+      "topics": [
+        "Marketing",
+        "SaaS",
+        "reddit"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "IFX Optimizer",
+      "tagline": "Find wasted AI spend in your code, before it merges",
+      "summaryZh": "在代码合并前发现浪费的AI支出",
+      "descriptionZh": "IFX Optimizer 是一个免费的 CLI，它会读取你的代码仓库，并依据实时模型价格索引为每次 LLM 调用计价。它会标记出简单任务上使用昂贵模型、缺少缓存、循环中的调用以及已关停的模型，还能让增加过多开销的拉取请求失败。Pro 版会在你自己的输入上测试更便宜的模型，并告诉你答案依然可靠的最便宜模型。无需代理，无需 SDK，你的代码永远不会离开你的机器。",
+      "description": "IFX Optimizer is a free CLI that reads your repo and prices every LLM call against a live index of model prices. It flags expensive models on simple tasks, missing caching, calls in loops and models that have been shut down, and it can fail a pull request that adds too much spend. Pro tests cheaper models on your own inputs and tells you the cheapest one whose answers hold up. No proxy, no SDK, and your code never leaves your machine.",
+      "thumbnail": "https://ph-files.imgix.net/7c9f99f8-8ef8-4f7e-82de-1336fa56f196.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1e3130e1-0511-455a-a482-b20f38abf51c/5514fc8ff0c14fab88a54a1b265fbb0912b7718c73ef8175e96f85752c20d23a.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ifx-optimizer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7F3IKAE6Y4ZBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 64,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Steer",
+      "tagline": "Approve your agents by voice from CarPlay",
+      "summaryZh": "在CarPlay中通过语音批准你的代理",
+      "descriptionZh": "一个收件箱，集中处理来自你的智能体的审批、问题和决策。Claude Code、Codex 和 Claude 云端会话都汇聚到一处。可通过语音批准、拒绝或回答，甚至能在车上通过 CarPlay 操作。免费，无需注册。与 Anthropic 或 OpenAI 无关联。",
+      "description": "A single inbox for approvals, questions and decisions from your agents. Claude Code, Codex and Claude cloud sessions all land in one place. Approve, reject or answer by voice, even from your car on CarPlay. Free, no sign-up. Not affiliated with Anthropic or OpenAI.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d30cb2af-a480-49e7-bef9-972fb5db2855/6d5c51ddcc4cb02a20fcf4268dd4187fbf5d7e39796dc5f14671a38a0417c6af.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a9b72346-65db-4041-abec-4f587f784bdc/5098664d89fb83a8665b17e6f610dc8843e29ac5d02355c32cdb9aa83c8e1e6f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/steer-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/AK55PXRMEQFZTO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 80,
+      "topics": [
+        "iOS",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "AudioStickers",
+      "tagline": "Turn photos, videos, and your voice into audio stickers",
+      "summaryZh": "将照片、视频和你的声音转化为音频贴纸",
+      "descriptionZh": "从照片或视频创建音频贴纸：裁剪反应画面，剪辑片段，添加音频或录制你的声音，预览声音，并下载方形 MP4 视频。还可探索现成的表情包和反应素材。免费、无需注册，媒体在你的设备上处理。目前提供西班牙语版本。创建原生 WhatsApp 贴纸需要在 WhatsApp 中单独操作，前提是你的账户有音频选项。",
+      "description": "Create audio stickers from a photo or video: crop the reaction, trim the moment, add audio or record your voice, preview the sound, and download a square MP4 video. Explore ready-made memes and reactions, too. Free, no signup, with media processed on your device. Currently available in Spanish. Creating a native WhatsApp sticker requires a separate step in WhatsApp, if your account has the audio option.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7afcbd8e-6bc9-4b92-afdf-e1b8c8c92a8d/f1f768155234c0f989195a05759821573667946903620258a48d369dc0346125.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b7605f8f-c772-402b-9a20-36e61c4a15e2/78876f7ef0b4380110ca062631a788006197d3f51e1c3a4bf577756738b8dea7.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/audiostickers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/Q4TIHCVOBZH5RY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 82,
+      "topics": [
+        "Social Media",
+        "Photo & Video"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Gitea Mirror",
+      "tagline": "Back up GitHub and GitLab repos to your own Gitea or Forgejo",
+      "summaryZh": "将 GitHub 和 GitLab 仓库备份到你自己的 Gitea 或 Forgejo 上",
+      "descriptionZh": "免费、开源且可自托管。Gitea Mirror 可将你的 GitHub、GitLab、Gitea 和 Forgejo 仓库复制到你自己的 Gitea 或 Forgejo，并按计划保持同步。从 GitHub 还会同步 issues、PR、发布和 wiki，并在强制推送改写镜像前为其创建快照。",
+      "description": "Free, open source and self-hosted. Gitea Mirror copies your GitHub, GitLab, Gitea and Forgejo repos to your own Gitea or Forgejo and keeps them in sync on a schedule. From GitHub it also brings issues, PRs, releases and wikis, and snapshots a mirror before a force-push rewrites it.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5c484d34-ad64-47ac-832d-b093a48f82bc/dbcfd979d57f34be779274729fdb37cc59e0fae1ede18bea9ecac1a01dcb934a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/23610f30-0c05-48e2-90af-41207abf176f/c784b99a8346a4fcb6cf6a345ce2ee0d9b14946395757b408c8fb3a3ccd31cac.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/gitea-mirror?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3545BTHVLJAFIY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 82,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Findy",
+      "tagline": "Search inside 30+ file types on your Mac",
+      "summaryZh": "在你的 Mac 上搜索 30 多种文件类型",
+      "descriptionZh": "Findy 帮你根据记忆中的线索查找文件，而不只是文件名。新增功能：可在 30 多种文件类型中搜索文本，包括 Word、Excel、PowerPoint、Pages、Numbers、Keynote 和 PDF。可搜索截图和扫描件，按下载来源筛选，并用 13 种语言描述文件。所有内容均在你的 Mac 本地建立索引。",
+      "description": "Findy helps you find files by what you remember, not just their names. New: search text inside 30+ file types, including Word, Excel, PowerPoint, Pages, Numbers, Keynote and PDFs. Search screenshots and scans, filter by where a download came from, and describe files in 13 languages. Everything is indexed locally on your Mac.",
+      "thumbnail": "https://ph-files.imgix.net/144b4649-5698-41a4-a49b-73e892697dc4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/473c3ac8-83f0-4447-9cb0-84659a66dfb1/bd6f451c5210f8e5957e0d80783e36864b148081933aecd0cec577cc1120f789.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/findy-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/2G4B6TNY3JUUAW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 82,
+      "topics": [
+        "Mac",
+        "Productivity"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "AnimG",
+      "tagline": "Plan, render, and share math animations with AI",
+      "summaryZh": "用AI规划、渲染并分享数学动画",
+      "descriptionZh": "在浏览器中创建数学和STEM动画。描述一个想法，审阅AI生成的场景方案与布局，然后批准其渲染为MP4和可编辑的Manim Python代码。支持五种宽高比渲染，从16:9到9:16。在Playground中微调代码并重新渲染，在精选Library中寻找灵感，并与社区分享你的作品。",
+      "description": "Create math and STEM animations in your browser. Describe an idea, review the AI-generated scene plan and layout, then approve it for a rendered MP4 and editable Manim Python code. Render in five aspect ratios, from 16:9 to 9:16. Fine-tune code and re-render in Playground, find ideas in the curated Library, and share your work with the community.",
+      "thumbnail": "https://ph-files.imgix.net/3f785236-3a22-49db-bcfc-f17eb233f310.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/25d2cbca-ecfd-4157-9dfa-2cefbc32042f/c6fc12481637de6cbb5c52ba9614b85a801cd14be2b662a28657ffe021f48f6c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/animg?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CTI5C2KYEGKARZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 82,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    },
+    {
+      "name": "Bharpai",
+      "tagline": "Split any bill, get paid back by UPI QR",
+      "summaryZh": "分摊任意账单，通过UPI二维码收款",
+      "descriptionZh": "通过UPI分摊账单。输入总额，选择参与人，发送一个链接。每位好友都能看到自己应付的准确份额，并用他们已有的任意UPI应用扫描二维码付款。好友无需安装该应用或拥有账户，只有收款人需要。khata可为旅行和室友开销持续记账。Android上免费。",
+      "description": "Split bills over UPI. Type the total, pick who's in, and send one link. Each friend sees their exact share and pays by scanning a QR in whatever UPI app they already use. Friends don't need the app or an account; only the person collecting does. A khata keeps a running tab for trips and flatmates. Free on Android.",
+      "thumbnail": "https://ph-files.imgix.net/cc247bb8-d5fd-4887-be52-23075845eb78.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/76ce4fbc-b49b-4fd8-bb5d-a36aae0a6735/9d11288bcf3d8d8571eed82391998df27775f175c8f3df57e00cfc393b7b1a25.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/bharpai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HYZU3D4SHSD4W2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 51,
+      "topics": [
+        "Android",
+        "Fintech",
+        "Personal Finance"
+      ],
+      "buckets": [],
+      "date": "2026-11-30",
+      "productHuntDate": "2026-11-29",
+      "lastUpdated": "2026-11-30T22:25:28.129Z"
+    }
+  ]
+}
