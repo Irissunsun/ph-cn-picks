@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-01",
-    "productHuntDate": "2026-11-30",
-    "lastUpdated": "2026-12-02T06:48:33.394Z",
+    "date": "2026-12-02",
+    "productHuntDate": "2026-12-01",
+    "lastUpdated": "2026-12-02T08:48:59.056Z",
     "status": "live",
     "source": "producthunt-api-v2",
     "timezone": "Asia/Shanghai",
@@ -11,561 +11,555 @@
     "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
     "issues": [
       {
-        "day": "01",
+        "day": "02",
         "title": "产品灵感日报 · 20 个新品"
       }
     ]
   },
   "products": [
     {
-      "name": "Orthogonal",
-      "tagline": "The data marketplace for agents",
-      "summaryZh": "面向智能体的数据市场",
-      "descriptionZh": "Orthogonal：面向智能体的数据市场。你的智能体可以查找并调用来自 100 多家提供商的 API，通过一个余额按调用付费，无需订阅，并且只为成功的调用付费。它可与 Grok Bot、Instinct、Muse、Hermes、Claude、ChatGPT 以及任何 MCP 客户端配合使用。想出售数据？上架你的 API，自行定价，计费与结算交由我们处理。由 Y Combinator（W26）支持。",
-      "description": "Orthogonal: The data marketplace for agents. Your agent can find and call APIs from 100+ providers, paying per call from one balance with no subscriptions, and you only pay for successful calls. It works with Grok Bot, Instinct, Muse, Hermes, Claude, ChatGPT and any MCP client. Sell data? List your API, set your own price, and we handle billing and payouts. Backed by Y Combinator (W26).",
-      "thumbnail": "https://ph-files.imgix.net/b1104705-0d7b-4453-a40c-db52c004a210.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/8f3c8d71-6f76-4f50-86eb-c8bd86bba7ce/6929d481b122d6f222facea2ab0bdd00a4c34bcf7b41358bd0bbee877aa3b1ee.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/orthogonal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/XFMH3TG4V7VZ2O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 110,
-      "comments": 22,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 7,
-      "topics": [
-        "API",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Corner.Cool",
-      "tagline": "Build a pixel shop on an endless internet street",
-      "summaryZh": "在无尽的互联网街道上打造一家像素商店",
-      "descriptionZh": "Corner.Cool 是一条无尽的像素艺术街道。设计一座小建筑，在招牌上写上你的名字，并将它链接到你的网站、商店或项目。支付 9 美元一次，它就会在街道尽头开启。昼夜交替，四季更迭，鸽子闲逛，还有更多。",
-      "description": "Corner.Cool is one endless pixel art street. Design a little building, put your name on the sign, and link it to your site, shop or project. Pay $9 once and it opens at the end of the street. Day turns to night, seasons change, pigeons loiter and more.",
-      "thumbnail": "https://ph-files.imgix.net/9b6e4f82-2766-4c70-888a-9ab3e961cb75.gif?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/a54d2d99-c493-46f7-b567-e2e745fb3fd4/e75a2a6e25d77eb6d6a8f3d9f96daae9d0ab87f56345114c8340fe18ffbc6d29.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/corner-cool?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/5AAJFKUBAEUQAZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 107,
-      "comments": 25,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 8,
-      "topics": [
-        "Design Tools",
-        "Website Builder",
-        "Digital Art"
-      ],
-      "buckets": [
-        "design"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Jinko",
-      "tagline": "Travel search and booking infrastructure for AI agents",
-      "summaryZh": "面向AI代理的旅行搜索与预订基础设施",
-      "descriptionZh": "Jinko 是一个单一集成，让代理能够搜索、预订和管理航班、酒店和租车。它可通过 MCP、API 和命令行工具使用。",
-      "description": "Jinko is a single integration that lets agents search, book and manage flights, hotels and car rentals. It is available through MCP, an API and a command-line tool.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/09744382-4c19-4805-9807-709bf7df1564/c356bba79690e8143e53990f6df4b0cd41b5ffdc33312bc878ab21a3eee32528.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/4162d359-4dc0-4147-ab54-ec59ffe0a07c/e242ca5681c1020cdc68d2773ef63a264728a6291ea4624715ae868c46ee5d9e.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/jinko?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/KJFBVG6Q2SS336?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 92,
-      "comments": 11,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 11,
-      "topics": [
-        "Travel",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "OAuth Apps by Context.dev",
-      "tagline": "Let users bring their own web data credits to your app",
-      "summaryZh": "让用户将自有的网络数据额度带入你的应用",
-      "descriptionZh": "让用户将他们的 Context.dev 账户连接到你的产品，并使用他们自己的额度为搜索、抓取和爬取提供支持。添加“使用 Context.dev 登录”、API 访问权限，或两者兼有。无需处理用户的 API 密钥即可获取限定范围的令牌，并支持 Web 应用、CLI、桌面端和移动端。用户可选择付费的工作区，并可随时断开连接。",
-      "description": "Let users connect their Context.dev account to your product and power search, scraping, and crawling with their own credits. Add Sign in with Context.dev, API access, or both. Get scoped tokens without handling users’ API keys, with support for web apps, CLIs, desktop, and mobile. Users choose the workspace that pays and can disconnect at any time.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/503dfa6e-429b-44e4-9718-1b3e8c2c73b2/0b95225f7c6cca7726705c054644189671bd934aff3724ec0d22fd304aeba789.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/045689d4-237c-4d85-af5b-ce839bf88f3f/1ee8b24bd5bdd2c0dc208eabb5253af5c181765be1402a8431629dd00bc54629.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/context-dev?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/Y5ZLMC645PV3KF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 87,
-      "comments": 2,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 14,
-      "topics": [
-        "API",
-        "Developer Tools"
-      ],
-      "buckets": [
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Busybee",
-      "tagline": "Your spending, sorted for people too busy to track it",
-      "summaryZh": "你的消费，为太忙无暇追踪的人整理好",
-      "descriptionZh": "Busybee 连接你的银行，按类别和商户整理你的支出，找出你的订阅和账单，并在账单到期前或价格上涨时提醒你。支持网页、iPhone、iPad、iPhone Duo 以及 Android 手机和平板。目前仅支持美国银行。免费试用一周。",
-      "description": "Busybee connects to your bank and sorts your spending by category and merchant, finds your subscriptions and bills, and alerts you before a bill is due or when a price goes up. On the web, iPhone, iPad, iPhone Duo and Android phones and tablets. US banks for now. Free for a week.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b264705e-d3d4-4322-b8f8-8f3d6751162e/8b5b43491aea34c8587d13163ae568e2ad978b51952746ec8744746bca097471.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/30c2a2fc-b3a5-43a1-a77e-1ebe858c2ff9/32fbedc8bc9526ae0c1e03d3cd2bdc40bbae157b6182348688bf196442d1b348.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/busybee-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/MTB2CO7LDACSRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 82,
+      "name": "Fireling",
+      "tagline": "See which apps use the internet and monitor your network",
+      "summaryZh": "查看哪些应用使用互联网并监控你的网络",
+      "descriptionZh": "Fireling 向你显示哪些应用连接到互联网上的何处，让你轻松发现意料之外的流量。当应用连接到新目的地时，你会收到提示，并可一键创建规则。在应用中，你可以借助直观的工具轻松查看当前和以往的网络流量。Fireling 是一款用 Rust 构建的快速原生 macOS 应用。",
+      "description": "Fireling shows you which apps connect to where on the internet to let you easily spot traffic you don't expect. When an app connects to a new destination, you get prompted and can create a rule with a single click. In the app you can easily explore your current and previous network traffic with intuitive tools. Fireling is a fast native macOS app built with Rust.",
+      "thumbnail": "https://ph-files.imgix.net/3756d10b-ba49-4991-b834-9ef01c29b364.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/dca04b4a-3a4f-43e3-ba6f-8b24c4b39cfc/288f565b29cacd1b3b1e1956a9ca8a5483d8f206c524eec1b2e15a5e38f6989b.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fireling?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MVAXOJDPJPLPYS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
       "comments": 1,
       "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 17,
-      "topics": [
-        "Productivity",
-        "Fintech",
-        "Personal Finance"
-      ],
-      "buckets": [
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Orchestra Personal",
-      "tagline": "One shared memory for your AI chats, coding sessions & files",
-      "summaryZh": "为你的 AI 对话、编程会话和文件提供共享记忆",
-      "descriptionZh": "在ChatGPT中规划，在Claude中研究，在Claude Code中构建，无需重复操作。Orchestra Personal连接你的AI对话、编码会话、PDF和项目文件。通过Chrome扩展保存聊天记录，自动捕获Claude Code和Codex会话，文件只需上传一次即可在多个AI工具中复用。搜索过往工作、共享项目，或向任意已连接的AI询问你曾做出的决定及其原因，并附上指向具体对话、会话或文档页面的引用。默认私密。",
-      "description": "Plan in ChatGPT, research in Claude, and build in Claude Code without repeating yourself. Orchestra Personal connects your AI conversations, coding sessions, PDFs, and project files. Save chats with our Chrome extension, automatically capture Claude Code and Codex sessions, and upload files once to reuse across AI tools. Search past work, share projects, or ask any connected AI what you decided and why, with citations to the exact conversation, session, or document page. Private by default.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6bb93b0c-020b-4d47-a0b7-9ff0ad4c2c13/20897c60535fc519abbebc3e5595e6aacad987a8f612f22eac5761641357fa2c.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/076f8ec0-e323-4c6c-9411-ac0b4871ee13/8dc50224ffabacc2c6168cdccc44fa09fd4662466ceaee961d5fe23978ff0046.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/orchestra-personal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/MGI5GXD4LHEK74?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 77,
-      "comments": 10,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 20,
-      "topics": [
-        "Chrome Extensions",
-        "Productivity",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer",
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Papaya",
-      "tagline": "Continuously improve the quality of your AI agents",
-      "summaryZh": "持续提升你的AI智能体质量",
-      "descriptionZh": "Papaya 读取你代理的生产追踪记录和代码，找出你未曾想到要查找的修复项，并提交拉取请求。每项修复按其质量、延迟和成本的影响排序。",
-      "description": "Papaya reads your agents' production traces and code, finds fixes you did not know to look for and opens the pull request. Each fix is ranked by its impact on quality, latency and cost.",
-      "thumbnail": "https://ph-files.imgix.net/e53d1a9a-7870-4973-a73d-3b5fd5862bf3.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/6ff4aaa1-88c2-43c8-92cc-ef09dd68a79d.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/papaya-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/IHDST4SBKTNJNA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 76,
-      "comments": 7,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 22,
-      "topics": [
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Nevermind",
-      "tagline": "The agent-native knowledge base",
-      "summaryZh": "代理原生知识库",
-      "descriptionZh": "你的知识库，内置一支AI智能体团队。撰写页面、在画布上勾勒草图，并将这一切以纯文件形式保存在磁盘上。智能体存在于你的工作空间中，因此它们了解你的工作。为任何任务构建一个智能体：竞争对手侦察员、语言导师、投资者更新撰写者。按计划运行，或针对整个项目运行。智能体也不限于文本：它们可以构建看板、闪卡等小型应用。它连接50多种工具，可在任何模型上运行，并且免费。",
-      "description": "Your knowledge base, with a team of AI agents built in. Write pages, sketch on canvases and keep it all as plain files on your disk. Agents live in your workspace, so they know your work. Build one for any job: a competitor scout, a language tutor, an investor-update writer. Run it on a schedule or a whole project. Agents aren't limited to text either: they can build small apps like kanban boards and flashcards. It connects to 50+ tools, runs on any model, and is free.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d4b0ae59-0626-4dc2-aee7-265608847b64/893b43eba6a98fd9d2dd11a253eda828b4ef5aa61703835c86404612011cc1c9.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/02619a8b-8e2d-45b7-830e-a06b2861bfc9/f5cc66d3408ec7a808844e5bdc4733d4500b51649bdc665cd631411280f8de0d.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/nevermind-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/GSRHT77X6VR36Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 73,
-      "comments": 6,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 26,
-      "topics": [
-        "Productivity",
-        "Notes",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Manicule",
-      "tagline": "Point at your screen with a little hand on a stick",
-      "summaryZh": "用一根小棍上的小手点向你的屏幕",
-      "descriptionZh": "Manicule 将你的 Mac 指针变成一根棍子上的卡通小手，方便他人在屏幕共享、录制和演示中跟上你的操作。点击会变成带声音和涟漪的轻触，且不会触发下方内容的点击。拖动即可绘制：钢笔、荧光笔、箭头、方框、编号步骤，以及激光笔和 Spotlight。19 种手型，也可用照片自定义。无需辅助功能或屏幕录制权限，无追踪。免费版永久可用，Pro 版一次性 4.99 欧元，适用于 2 台 Mac。支持 macOS 26+，提供英语和德语。",
-      "description": "Manicule turns your Mac pointer into a little cartoon hand on a stick, so people can follow you in screen shares, recordings and presentations. A click becomes a tap with a sound and a ripple, and nothing underneath gets clicked. Drag to draw: pen, highlighter, arrow, box, numbered steps, plus laser and Spotlight. 19 hands, or your own from a photo. No Accessibility or Screen Recording permission, no tracking. Free version for good, Pro EUR 4.99 once for 2 Macs. macOS 26+, English and German.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a934df99-1c71-4a71-aef7-8a3a1f604c0c/c97ec6483c6df387c15bb125757c8ffd6d00fc564aa7f09ba1bbb76e628d2d89.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/537a8fb7-0f30-40ec-9042-d582efbd713b/abbfa76f188ee53be25041ddb1b9fb927c653c18c0db99a24db7cfa66fae3124.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/manicule?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/VZRZB7SUMZEVTA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 72,
-      "comments": 1,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 28,
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "rank": 40,
       "topics": [
         "Mac",
-        "Design Tools",
-        "Productivity"
+        "Privacy",
+        "Security"
       ],
       "buckets": [
-        "ai",
-        "productivity",
-        "design"
+        "ai"
       ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     },
     {
-      "name": "York",
-      "tagline": "Sync and share your agent files",
-      "summaryZh": "同步并分享你的代理文件",
-      "descriptionZh": "York 可将你的 AI 智能体文件（文件夹、Markdown 和 SQLite）在多台机器间同步，并与他人及其智能体共享。兼容 Claude Code、Codex、OpenClaw 等。免费支持 5 个文件。",
-      "description": "York syncs your AI agent files (folders, markdown and SQLite) across machines and shares them with people and their agents. Works with Claude Code, Codex, OpenClaw and more. Free for 5 files.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/e348401e-e1da-46e6-a416-66d7103a998e/10d52bb153df7f2bb9b7fd06b02ef1f5452258a3bf136618f71890bd09241052.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/799ce811-606b-4ca7-9877-fef695cd1f61/6fff9d5191e1df758b7ef71b4da45b38181b95017bdeb8aba81aa2f6d7b60227.gif?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/york?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/DGDJ5PFOF26A5W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 70,
+      "name": "Global Attention",
+      "tagline": "Catch the stories moving the world.",
+      "summaryZh": "捕捉影响世界的新闻故事。",
+      "descriptionZh": "Global Attention 将新闻转载合并为单一报道，对每条报道进行关注度评分，并评估其在 AI、金融、政治、体育、科技等领域的语气倾向。了解当今世界正在关注什么。Pro 版提供历史记录、CSV 和 API。不构成投资建议。",
+      "description": "Global Attention merges news reprints into single stories, scores each for attention and rates its tone across AI, finance, politics, sport, tech and more. See what the world is paying attention to today. Pro adds history, CSV and API. Not investment advice.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/fb60c41f-4252-48d2-93f1-0718a8498125/46c4c22e710a02ce68911899aee9cb0fbd99f45dd022a70bf442200d626e4aa9.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9019bd1d-8697-49d3-9f12-2a9ef76a1900/b9c60957fcc4039746f4001596ba2dc258ce206c7ef148d1fe84d420c2758d0b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/global-attention?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZPGSLSSRX55XSP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
       "comments": 2,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 30,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 123,
       "topics": [
         "Productivity",
-        "Developer Tools",
+        "News",
         "Artificial Intelligence"
       ],
       "buckets": [
         "ai",
-        "developer",
         "productivity"
       ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     },
     {
-      "name": "Conviction",
-      "tagline": "Describe a market idea, backtest it, let AI agents trade it",
-      "summaryZh": "描述一个市场想法，对其进行回测，让AI代理进行交易",
-      "descriptionZh": "Conviction 是一个代理式交易台，让普通投资者跨市场交易：股票、期权、期货、加密货币和预测市场。用平实的英语描述任何想法，比如“如果 Kalshi 上民主党赢得两院的赔率超过 80%，就买入 1,000 美元的 First Solar。”几秒内完成回测，进行模拟交易，然后向你的券商部署一个 AI 代理，由它监控市场并为你交易。",
-      "description": "Conviction is an agentic trading desk that lets everyday investors trade across markets: stocks, options, futures, crypto and prediction markets. Describe any idea in plain English, like \"if Kalshi odds of Democrats winning both houses top 80%, buy $1,000 of First Solar.\" Backtest it in seconds, paper trade it, then deploy an AI agent to your brokerage that monitors the market and trades for you.",
-      "thumbnail": "https://ph-files.imgix.net/58e3cec1-e5d6-4d41-9b43-069085d44d26.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/741de04b-0ff3-40a8-840a-b15dfdaaec79/25e9aaa0179bb426e4685115f535dbc976198053ae29e8df51c03396c28bdf52.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/conviction-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/3BQ5ZUTOM2LBK2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 69,
-      "comments": 3,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 33,
+      "name": "Prompt to Sound",
+      "tagline": "AI preset designer for the Vital synthesizer",
+      "summaryZh": "Vital合成器的AI预设设计器",
+      "descriptionZh": "描述一种声音，即可获得可直接加载的 Vital 预设。Prompt to Sound 通过 MCP 将 Claude、Codex 及其他 AI 助手连接到 Vital 合成器引擎。提出“一个带干净低频的失真贝斯”，你的助手便会用真实的 Vital 参数构建音色，通过真实引擎渲染 WAV 演示，并检查峰值电平与削波。用平实的语言进一步调整（“更多驱动，更少混响”），即可获得新版本。免费开始，使用 Google 登录。",
+      "description": "Describe a sound and get a ready-to-load Vital preset. Prompt to Sound connects Claude, Codex and other AI assistants to the Vital synth engine through MCP. Ask for \"a distorted bass with a clean sub\" and your assistant builds the patch with real Vital parameters, renders a WAV demo through the real engine and checks peak level and clipping. Refine it in plain words (\"more drive, less reverb\") and get a new version. Free to start, sign in with Google.",
+      "thumbnail": "https://ph-files.imgix.net/e30e5af0-3953-4fcd-a9da-73cb96f9951d.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1f8e6684-c0b5-4fcf-aca4-100f2c1acf21/23803ae121a7ceebfa786189bbba14ff006dbf508e86577c18f94f0e47c9a661.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/prompt-to-sound?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KOZUUFIIGJDKNJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 130,
       "topics": [
-        "Fintech",
-        "Investing",
+        "Music",
+        "Artificial Intelligence",
+        "GitHub",
+        "Electronic Music"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "AI Commerce Suite",
+      "tagline": "AI product SEO for Shopify, WooCommerce & custom shops",
+      "summaryZh": "面向Shopify、WooCommerce和定制商店的AI产品SEO",
+      "descriptionZh": "别再手动撰写产品文案。AI Commerce Suite 可为 Shopify、WooCommerce 和自定义商店生成 SEO 标题、描述、元标签、翻译和 schema，然后导出或使用 Shopify 应用。免费方案，无需信用卡。",
+      "description": "Stop writing product copy by hand. AI Commerce Suite generates SEO titles, descriptions, meta tags, translations, and schema for Shopify, WooCommerce, and custom shops — then export or use the Shopify app. Free plan, no card.",
+      "thumbnail": "https://ph-files.imgix.net/629eb533-b816-433c-b328-14213ba01d8d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/72ebfb23-6771-46c6-afb8-a05a8cf76c56/75900d3681242e0afbc9eb3d6ca6b88b79adbe2d6e414e22371f8a8e34de24f3.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ai-commerce-suite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YHCC6KDEWFI3YU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 130,
+      "topics": [
+        "SEO",
+        "Artificial Intelligence",
+        "E-Commerce"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Yearly",
+      "tagline": "Your travel year as a calendar of flags, now animated",
+      "summaryZh": "你的旅行年份化作旗帜日历，现已动效呈现",
+      "descriptionZh": "添加你去过的国家和日期。Yearly 会为每个你离家的日子标上一面旗帜，并生成日历、月度视图和可发布的旅行统计。新增功能：一段短视频，展示你的日历一面旗一面旗地填满，然后数字不断累加，尺寸适配 Reels、Stories 和 TikTok。免费预览你的视频。图片免费；视频每包 $2.99。",
+      "description": "Add the countries you visited and the dates. Yearly puts a flag on every day you were away and makes a calendar, a month and your travel stats to post. New: a short video of your calendar filling up, flag by flag, then your numbers counting up, sized for Reels, Stories and TikTok. Watch a preview of yours free. The images are free; videos are $2.99 a pack.",
+      "thumbnail": "https://ph-files.imgix.net/7901ee4e-439f-491f-b253-d86fc5ae5cea.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/6662ad4d-0445-484f-93b9-0f3bb0574766/76aba0aefbac83dea0d2ba18ca35d287bf3982458ef6f15731ed42dd949ba5c4.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/yearly-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/JO4CBNK5MNETLA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 130,
+      "topics": [
+        "Social Media",
+        "Travel",
+        "GitHub",
+        "Video"
+      ],
+      "buckets": [
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "The One Ad",
+      "tagline": "One ad slot on the internet. Every buyer pays $1 more.",
+      "summaryZh": "互联网上的一个广告位。每个买家多付1美元。",
+      "descriptionZh": "The One Ad 是一个只有单个广告位的网页。任何人都可以购买它，并用自己80字符的信息和链接替换当前广告。第一个广告位售价1美元，每次购买价格增加1美元，因此每个新广告都比前一个更贵。广告经过审核，设有过往广告的名人堂，我们承诺不保证访问量或结果。这是关于稀缺性和好奇心的一个小型互联网实验。",
+      "description": "The One Ad is a single web page with exactly one ad slot. Anyone can buy it and replace the current ad with their own 80-character message and link. The first slot costs $1 and every purchase raises the price by $1, so each new ad costs more than the last. Ads are moderated, there is a hall of fame of past ads, and we promise no visits or results. A small internet experiment in scarcity and curiosity.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/afcb551c-eda9-447b-95f8-649f3c552378/a509eb752a08b376f471996cbe68ebde51c10c5fc13e4b48bdaaf13cc2eb8f41.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/00c410f1-2b83-4b53-ab5f-014e2836a401/8a86eb6fa04a35a357cdb47bbf4d0710be9fcf0e84757b384185e116d6e99916.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/the-one-ad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XQMVJDQ4P5E7XM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Funny",
+        "Marketing",
+        "Advertising"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Someones",
+      "tagline": "Everyone designs. Everything stays on brand.",
+      "summaryZh": "人人都在设计。一切都保持品牌一致。",
+      "descriptionZh": "Someones 是一个品牌管理平台：它从你的网站、Figma 文件和演示文稿中构建品牌工具包，团队制作的每份演示文稿、文档、社交帖子、图表和电子邮件都会自动符合品牌规范。",
+      "description": "Someones is a brand management platform: it builds a brand kit from your website, Figma files and decks, and every deck, document, social post, chart and email your team makes comes out on brand automatically.",
+      "thumbnail": "https://ph-files.imgix.net/6d777109-35ef-4453-b24a-6a77a2fd77a5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ace96dd2-0d65-4de5-a2e4-300345355082/87656dd1581a9fe825890d0bdd033a5628cfd13c4b36ef82fe1ba0ebd7102f44.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/someones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UAYOEQVB3QUW47?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Design Tools",
+        "Marketing",
+        "Design"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Pourly AI",
+      "tagline": "Photograph a wine list, get the one bottle to order",
+      "summaryZh": "拍下酒单，获取唯一该点的那瓶酒",
+      "descriptionZh": "Pourly 通过照片读取餐厅酒单，根据你的口味和预算推荐唯一该点的那瓶酒，并说明理由。整瓶或单杯。你的规则就是筛选条件，没有匹配项时会明确告知，还会展示它学到了什么。适用于 iPhone。",
+      "description": "Pourly reads a restaurant wine list from a photo and names the one bottle to order for your taste and budget, with the reason why. Bottle or glass. Your rules are filters, it says so when nothing fits, and it shows what it learned. For iPhone.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4d90080e-22d9-4617-bda4-72204e016e3f/60d195771e8a03ccd5081d7ce9275d43a594d30be08f80bd4e61a742f8d168fc.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/67791a7a-7877-4b5f-8477-ff405aad359b/d5b5566980c2d7dbb7f2a1d2d83e279301a99d6417f15d0e97b2fbc43977ea48.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/pourly-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/L24CY6W3MKP4MH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "iOS",
+        "Artificial Intelligence",
+        "Food & Drink"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Thresh - Block Reels & Shorts",
+      "tagline": "Filtered before it loads",
+      "summaryZh": "加载前已过滤",
+      "descriptionZh": "没有Reels的Instagram。没有Shorts的YouTube。每个信息流都不含露骨内容。Thresh在一个iPhone应用内打开Instagram、TikTok、YouTube、X、Reddit和Facebook，在露骨和暗示性帖子出现在屏幕前将其遮盖，同时消息、好友和你关注的账户仍可正常使用。它从不扫描你的私信，也不保留浏览历史。免费试用7天，之后每月$7.99或每年$39.99。",
+      "description": "Instagram without Reels. YouTube without Shorts. Every feed without the explicit stuff. Thresh opens Instagram, TikTok, YouTube, X, Reddit and Facebook inside one iPhone app and covers explicit and suggestive posts before they reach your screen, while messages, friends and the accounts you follow keep working. It never scans your DMs and keeps no browsing history. Free for 7 days, then $7.99 a month or $39.99 a year.",
+      "thumbnail": "https://ph-files.imgix.net/430ab785-3bf0-4e11-8030-e9ba2d832dea.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/44755354-a8a2-4d30-b8cb-4698077b6b3c/909cfa8c9d89123e7d4c47804cb59b4d37ed790f2cccf3477c85140f23a3bd64.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/thresh-block-reels-shorts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5NW7WH42FGGZQM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Social Media",
+        "YouTube"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Popularity",
+      "tagline": "Fame, measured daily. See who's up and down, and bet on it",
+      "summaryZh": "每日衡量名气。看谁人气上升或下降，并对此下注。",
+      "descriptionZh": "知名度为每位名人赋予一个数字，即POP分数：一个基于公共信号（搜索、视频观看、社交帖子、新闻、流媒体）构建的关注度指数，全天更新。免费的Top 100榜单按类别展示当下全球最受欢迎的人物，并为每个人设有专属页面。排名之上设有预测市场：对分数涨跌或现实世界事件选择立场，判断正确即可获胜。",
+      "description": "Popularity gives every famous person one number, the POP score: an attention index built from public signals (search, video views, social posts, news, streaming), updated through the day. The free Top 100 shows who is the most popular person in the world right now, by category, with a page for each person. On top of the rankings sit markets: take a side on whether a score goes up or down, or on real-world events, and win when you read the moment right.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/35c608f0-6247-4407-a1dc-392579582aae/f51b2005da1b825eedca227fb79f74e8302f8bf5a1a30a45962e36766e391bad.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/20d031fa-2868-4a77-bc7b-241d1a1985d4/de3581aeebd6b63e3134394633a274c145c2ed73e3741177bf0640ac5630dc5b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/popularity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QLMLOXUS5STT4Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Celebrities",
+        "Data & Analytics",
+        "Entertainment"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Snappysell",
+      "tagline": "AI photoshoots for clothing, jewellery and accessories",
+      "summaryZh": "面向服装、珠宝和配饰的AI拍摄",
+      "descriptionZh": "一个面向时尚与配饰的AI工作室。将服装穿在风格一致的AI模特身上，可设定任意姿势、背景或视频。展示珠宝、包袋和鞋履的佩戴效果或陈列于展架上的样式，并提供特写和亮点视频。产品照片，几分钟内即可完成。",
+      "description": "One AI studio for fashion and accessories. Put garments on consistent AI models with any pose, background or video. Show jewellery, bags and footwear worn or styled on stands, with close-ups and highlight videos. Product photos, ready in minutes.",
+      "thumbnail": "https://ph-files.imgix.net/191295d1-051d-4738-b781-af5336d02d8c.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/2c7bcb39-3ece-4a5c-bade-4208dbd371f1.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/snappysell?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UKTHPCAJLFY6G6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Fashion",
+        "Artificial Intelligence",
+        "E-Commerce"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Coden",
+      "tagline": "Learn frontend development and Python",
+      "summaryZh": "学习前端开发和Python",
+      "descriptionZh": "Coden 是一个面向有志开发者的学习平台。探索前端开发和 Python 课程，培养编程技能，迈出成为开发者的第一步。",
+      "description": "Coden is a learning platform for aspiring developers. Explore frontend development and Python courses, build your programming skills, and take your first steps toward becoming a developer.",
+      "thumbnail": "https://ph-files.imgix.net/aa9846f9-8eb7-4de1-8399-63eb02b5f667.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/aa9846f9-8eb7-4de1-8399-63eb02b5f667.webp?auto=format&h=450&w=800",
+      "productHuntUrl": "https://www.producthunt.com/products/coden-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RSRBGST7IXZDGT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 0,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Education",
+        "Developer Tools",
+        "Online Learning"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "caltrain.help",
+      "tagline": "Ask the Caltrain timetable in plain English",
+      "summaryZh": "用简单英语询问Caltrain的时刻表",
+      "descriptionZh": "输入“Palo Alto to SF at 5pm”，获取该时段附近的列车信息。不输入时间，则会显示接下来三班发车时间及实时倒计时。无需应用和账户，在任何浏览器中均可使用，也可作为Telegram机器人使用。免费且开源。非官方：数据来自Caltrain公布的时间表，不包含实时延误信息。",
+      "description": "Type “Palo Alto to SF at 5pm” and get the trains around that time. Leave out the time and you get the next three departures with a live countdown. It works in any browser with no app and no account, and as a Telegram bot. Free and open source. Unofficial: it answers from Caltrain's published timetable and does not know about live delays.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7ca3b288-4062-47de-aeab-ebc54a9d278d/7806d735367154f3e70f21e003decfc80e06fbc6014e6481d2880f461e80e300.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/66eefddd-916f-45c2-b999-68392c02e069/4781a5e13dd410319868ed960c061651594ad73b950ebe2a9a47bcefb70a8f70.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/caltrain-help?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/AYCKYYT5LBEEFY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Telegram",
+        "Transportation",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "MusicMint Song Gifts",
+      "tagline": "Turn a memory into a custom song gift they unwrap live",
+      "summaryZh": "把回忆变成一份定制歌曲礼物，让他们现场拆开",
+      "descriptionZh": "找到一份有意义的礼物并不容易——于是我们把你的回忆变成了一份可播放的歌曲礼物。写一段小故事或只有你们懂的内部笑话，生成用你自己的声音（或录音棚 AI 人声）演唱的定制歌词，再把它装进 130 多款互动模板里——从 3D 圣诞雪花球到烛光生日蛋糕，从彩绘玻璃首舞到立体弹出式村庄。分享一个私密链接。收礼人在任意浏览器中打开、聆听，并点击“说谢谢”——无需安装应用。支持 Web、iOS 和 Android。",
+      "description": "Finding a meaningful gift is hard—so we turned your memories into a playable song gift. Write a short story or inside joke, generate custom lyrics sung in your own voice (or studio AI vocals), and wrap it in 130+ interactive templates—from a 3D Christmas snow globe to a candlelit birthday cake, stained-glass first dance, or pop-up village. Share one private link. Your recipient unwraps, listens, and taps \"Say thanks\" in any browser—no app required. Available on Web, iOS & Android.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/2e756b32-84c8-4ae0-ae34-857ee4dc3c88/a4d03cd81c0ca6b8c19c3e35e4e3d75fa0de443d30e7ea818eee1c5b3dbaefbd.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0c4f08cb-5073-4ec1-bba2-e87d505e1420/f7c529f6162dc98540dd6c0924ea9a0c4d33bbebc67ce1919b9ec75896861c9d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/musicmint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/Q3ZN2I6PM65K3C?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Android",
+        "iOS",
+        "Music",
         "Artificial Intelligence"
       ],
       "buckets": [
         "ai"
       ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     },
     {
-      "name": "Kaseta",
-      "tagline": "Offline voice recorder that transcribes in 99 languages",
-      "summaryZh": "离线录音机，支持99种语言转写",
-      "descriptionZh": "Kaseta 在 iPhone 上直接录制音频并转为文字——支持 99 种语言，飞行模式下也能用，无需账户，不上传云端。免费版可转写每段录音的前 5 分钟；Pro 版取消此限制。可导出 TXT、SRT、VTT、Markdown 或 JSON。",
-      "description": "Kaseta records audio and turns it into text right on your iPhone – 99 languages, works in airplane mode, no account, no cloud. Free transcribes the first 5 minutes of every recording; Pro removes the limit. Export TXT, SRT, VTT, Markdown or JSON.",
-      "thumbnail": "https://ph-files.imgix.net/220f6dc5-55ed-4158-b53c-784519c37961.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/4ec2fd64-8e0b-4de7-9ba6-58f2fe0a077d/6f8d4fc05a0893d7e4d94dec3088c216d6b60e84630517963fdd77d1af54664a.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/kaseta-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/7EVMLE5JDTKDAV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 66,
-      "comments": 3,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 41,
-      "topics": [
-        "iOS",
-        "Productivity",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "PromptBlox",
-      "tagline": "Describe a Roblox game and AI builds it in your browser",
-      "summaryZh": "描述一个Roblox游戏，AI便会在你的浏览器中构建它。",
-      "descriptionZh": "PromptBlox 是一款在网页浏览器中运行的 AI Roblox 游戏制作工具。你用简单的文字描述一个 Roblox 游戏，或添加一张参考图片，PromptBlox 便会将 3D 世界与玩法脚本一并构建出来。你可以在同一个已保存的项目中跟进构建过程、预览场景，并在聊天中提出修改要求。包括免费方案在内的所有方案都会导出一个 Roblox 场景文件（.rbxlx）及其脚本，可在 Roblox Studio 中打开。",
-      "description": "PromptBlox is an AI Roblox game maker that runs in a web browser. You describe a Roblox game in plain words, or add a reference picture, and PromptBlox builds the 3D world and the gameplay scripts together. You can follow the build, preview the scene and ask for changes in chat on the same saved project. Every plan, Free included, exports a Roblox place file (.rbxlx) with its scripts to open in Roblox Studio.",
-      "thumbnail": "https://ph-files.imgix.net/78930a27-e558-4d3b-8086-15914bac9f18.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/9c6feb02-dbd9-425f-af1a-4074adc7b87b.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/promptblox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/RJNVC3BJ6ZP5I2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 63,
-      "comments": 2,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 45,
-      "topics": [
-        "Developer Tools",
-        "Games",
-        "Vibe coding"
-      ],
-      "buckets": [
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Atlaso Memory Gateway",
-      "tagline": "One memory API for 300+ AI models",
-      "summaryZh": "一个记忆API，支持300多种AI模型",
-      "descriptionZh": "内置记忆的 OpenAI 兼容 API。更改基础 URL 和密钥，一条记忆便会在来自 18 家提供商的 300 多个模型的每次调用中跟随，并为你的每位用户单独保留一份记忆。每条回复都会显示所用记忆、模型和费用。自带密钥，无加价。保存和使用记忆永久免费。",
-      "description": "An OpenAI-compatible API with memory built in. Change the base URL and key, and one memory follows every call across 300+ models from 18 providers, with a separate memory for each of your users. Every reply shows the memories used, the model and the cost. Bring your own keys, no markup. Saving and using memory is free forever.",
-      "thumbnail": "https://ph-files.imgix.net/ace2bd8c-e25e-4954-adac-a2db729cdb2b.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/ef532d30-8c0e-471d-b7f7-b033fd526592/1cd18388db89bcfde6411e46b0c0f0f005c6224b72a73f5825302f48b2cb1b2f.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/atlaso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/V46RHNYOABDUNW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 59,
-      "comments": 3,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 53,
-      "topics": [
-        "API",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Shortlistd",
-      "tagline": "AI that tailors your CV to each job in about a minute",
-      "summaryZh": "AI能在约一分钟内为每份工作量身定制你的简历",
-      "descriptionZh": "为每份工作量身定制简历要花上几个小时，所以大多数人干脆一份简历投遍所有岗位。Shortlistd 的 AI 大约一分钟就能完成：查看匹配分数，逐条确认每一处修改，下载对 ATS 友好的 PDF。它绝不会凭空编造任何内容。",
-      "description": "Tailoring a CV for every job takes hours, so most people send the same one everywhere. Shortlistd's AI does it in about a minute: see your match score, approve every change one by one, and download an ATS-friendly PDF. It never invents anything.",
-      "thumbnail": "https://ph-files.imgix.net/85e091fd-2b16-41d1-9d84-f8084e3d227b.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/80c954d9-859f-4d2a-bee0-f3c2b57d79d4/3614b8a36526307a613fa9b890f5dde58aa03069ea33d1f23f49b7f8181af78e.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/shortlistd-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/RHLO5XT7VYBXCN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 9,
+      "name": "Mazuly",
+      "tagline": "Get it done from your phone. Just ask Mazuly.",
+      "summaryZh": "在手机上搞定一切。只需问问Mazuly。",
+      "descriptionZh": "别再切换工具了，直接问Mazuly。你经营业务，其余交给你的智能体。用你自己的话输入需求。Mazuly会制作帖子，你确认后它就为你发布。社交媒体帖子和月度计划、Google评论回复，以及Google Maps和ChatGPT排名，集于一个面向小型和本地企业的AI商业智能体。",
+      "description": "Stop switching between tools. Just ask Mazuly. You run the business. Your agent does the rest. Type what you need in your own words. Mazuly makes the post and posts it for you once you say yes. Social media posts & monthly planner, Google review replies, and Google Maps & ChatGPT ranking, in one AI business agent for small and local businesses.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6e98251a-a2db-4b8d-9910-dd05855fa36a/fb6655f8bc484bde3793fec7958f65efb1383bb223718527eddf4d3a42bf9b72.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a1be633e-46c8-428d-a9e2-3914ff5300ee/8ecb68aa4fdbe6c7823739e0812a287b2ee1d9da2411cdf98ebfdcb9043deb0c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/mazuly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4ZPTEPCSGB3GLY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 69,
+      "rank": 310,
       "topics": [
-        "Productivity",
-        "Artificial Intelligence",
-        "Career"
+        "Marketing",
+        "SaaS",
+        "Artificial Intelligence"
       ],
       "buckets": [
         "ai",
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Jira Governance Suite",
-      "tagline": "Enforce software delivery governance in Jira Cloud",
-      "summaryZh": "在Jira Cloud中实施软件交付治理",
-      "descriptionZh": "在 Jira Cloud 中使软件交付控制可强制执行。使用 LedgerSeal 封存已批准的问题并检测后续更改。使用 DefinitionGuard 在完成前强制执行独立检查和证据。使用 CascadePlan 通过基于百分比的依赖关系规划交付。完全构建于 Atlassian Forge 之上，无外部应用后端。每个应用均可独立使用，最多 10 名用户免费。",
-      "description": "Make software delivery controls enforceable in Jira Cloud. Seal approved issues and detect subsequent changes with LedgerSeal. Enforce independent checks and evidence before Done with DefinitionGuard. Plan delivery with percentage-based dependencies using CascadePlan. Built entirely on Atlassian Forge, with no external application backend. Each app is independently available and free for up to 10 users.",
-      "thumbnail": "https://ph-files.imgix.net/d1002240-6ae6-45a0-bf43-90645f4ee79e.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/e3b405ac-6080-47a6-ba47-c2745d92b47f.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/jira-governance-suite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/TKRQWO353JFT3C?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 6,
-      "comments": 3,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 72,
-      "topics": [
-        "Productivity",
-        "SaaS",
-        "Developer Tools",
-        "GitHub",
-        "YouTube"
-      ],
-      "buckets": [
-        "developer",
-        "productivity"
-      ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Directory Ideas 2.0",
-      "tagline": "Find a directory idea worth building, then launch it",
-      "summaryZh": "找到一个值得构建的目录创意，然后启动它",
-      "descriptionZh": "大多数目录还没赚到一美元就死了：没人搜索它们，大网站占据着谷歌，或者企业不愿付费。Directory Ideas 用真实的谷歌数据（搜索量、趋势、排名难度、广告价格）检验每一个想法，并给出诚实的评分。然后它帮你启动：今天谁在排名、该收多少钱、一份 SEO 计划、本地细分领域的真实起步条目，以及一个 7 天计划。支持 12 个国家，并可在 Claude 和 ChatGPT 内使用。",
-      "description": "Most directories die before they make a dollar: nobody searches for them, big sites own Google, or businesses won't pay. Directory Ideas checks every idea against real Google data (searches, trend, ranking difficulty, ad prices) and gives it an honest score. Then it helps you launch: who ranks today, what to charge, an SEO plan, real starter listings for local niches, and a 7-day plan. Works in 12 countries, and inside Claude and ChatGPT.",
-      "thumbnail": "https://ph-files.imgix.net/639aeda6-a453-40f0-97e7-080e6a1bb022.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/dd75f8af-ef09-4aa7-86a1-92ef9a5b68fb/e260e1b97cd8df4c7082c0beec30bc88c83c56142c88f70b8220ae28c1dc6f5d.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/directoryideas-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/V6HIVMSI5WXMKM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 6,
-      "comments": 3,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 74,
-      "topics": [
-        "SEO",
-        "SaaS",
-        "Maker Tools"
-      ],
-      "buckets": [
         "design"
       ],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     },
     {
-      "name": "CouchClash",
-      "tagline": "Party trivia on your TV. Everyone plays on their phone.",
-      "summaryZh": "电视上玩派对问答，大家用手机参与。",
-      "descriptionZh": "电视上的知识问答之夜。由Apple TV、iPhone或iPad在大屏幕上主持游戏，每个人用自己的手机参与。扫描二维码加入CouchClash应用，或在同一Wi-Fi下用任意浏览器加入，无需安装。畅玩16个内置题库包，开启儿童模式，或在iPhone或iPad上输入任意主题，由AI编写题库包，再由另一个AI进行事实核查。首个AI题库包免费。CouchClash+提供无限AI题库包、派对模式和自建模式。",
-      "description": "Trivia night on your TV. An Apple TV, iPhone or iPad hosts the game on the big screen, and everyone plays on their own phone. Scan the code to join in the CouchClash app, or in any browser on the same Wi-Fi with nothing to install. Play 16 built-in packs, switch on Kids mode, or type any topic on iPhone or iPad and AI writes a pack that a second AI fact-checks. Your first AI pack is free. CouchClash+ adds unlimited AI packs, Party Mode and Make Your Own.",
-      "thumbnail": "https://ph-files.imgix.net/e41ed735-dae3-49bf-8cbe-99eeadbe6308.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/8999655a-f2ef-423e-9d47-133cfd42e403/5831f8a419e2221177647820b4e1e8fbd2ab0cbb0a8eeb127c7230094fb0423d.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/couchclash?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/4UHGFZXH6WS3Q3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 66,
-      "comments": 9,
-      "featured": true,
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "rank": 40,
-      "topics": [
-        "iOS",
-        "Apple TV",
-        "Games"
-      ],
-      "buckets": [],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
-    },
-    {
-      "name": "Hashentic",
-      "tagline": "Let customers verify your products with one tap",
-      "summaryZh": "让客户一键验证您的产品",
-      "descriptionZh": "安全的NFC标签让顾客轻触即可验证产品真伪——无需应用。克隆标签会立即失效。同一次轻触还能打开优惠、忠诚度注册和后续跟进，每次扫描都会为你的分析和欺诈警报提供数据。",
-      "description": "Secure NFC tags that let customers check a product is genuine with one tap — no app needed. Cloned tags fail instantly. The same tap opens offers, loyalty sign-ups and follow-ups, and every scan feeds your analytics and fraud alerts.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/62e3a47f-677b-404c-854f-292ec87cc41d/4439df0317197b4ad97c2d5b021a1076052679ef5fc4ceaa3c9347680ea448fa.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/9e62d1b1-cc28-4dba-aff2-cf617fa238a2/da21f6da53717f0c60bce3d734129a650e4fbf29e06528b8b5a00895414887b2.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/hashentic?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/CXSN7FKS4UUOIZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 12,
-      "comments": 2,
+      "name": "Provenance: Productivity",
+      "tagline": "Plans your day and reminds you of it.",
+      "summaryZh": "规划你的一天并提醒你。",
+      "descriptionZh": "Provenance 将 Obsidian 库变成在你自己的电脑上运行的规划工具。输入“Call Sam fri 3pm 30m”，它就会落到今天的时间线上，紧挨着你的 Google、Outlook 或 iCloud 日历。Plan my day 会把零散任务填入空隙。项目、习惯、目标和人物都存放在你拥有的纯 Markdown 中。提醒通过免费的 ntfy 应用送达你的手机，即使应用已关闭或电脑已关机也不例外。无需账户，无需订阅。提供标准版或 AI 版。",
+      "description": "Provenance turns an Obsidian vault into a planner that runs on your own computer. Type \"Call Sam fri 3pm 30m\" and it lands on today's timeline next to your Google, Outlook or iCloud calendar. Plan my day fits loose tasks into the gaps. Projects, habits, goals and people live in plain Markdown you own. Reminders reach your phone through the free ntfy app, even when the app is closed or your computer is off. No account, no subscription. Standard or AI edition.",
+      "thumbnail": "https://ph-files.imgix.net/f49a72d3-c0b7-4514-ae7b-4dba4afd6e59.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ec2d7642-9d55-4c18-8dfa-68a7c9e4eaf7/bb287092366eacbafc6904f8f7e09e695f0bce6bd577b974d84774739f2134d3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/provenance-productivity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HL47I5BHI5NDV4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 67,
+      "rank": 310,
+      "topics": [
+        "Productivity",
+        "Task Management",
+        "Calendar"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "USure",
+      "tagline": "Know your profit before you flip a console or phone",
+      "summaryZh": "在转卖游戏机或手机之前，先了解你的利润。",
+      "descriptionZh": "USure 是一款为游戏主机和科技产品转卖者打造的 Chrome 扩展程序。在 Facebook Marketplace 或 eBay 上打开商品页面，点击 Scan，即可查看同款商品在 eBay UK 的实际成交价、扣除手续费和邮费后的预计盈亏，以及最高可出价。每一项估价都附有对应的成交记录。对游戏主机、手机、手柄和 Pokémon 卡牌最为准确；当近期成交记录足够多时，也可为笔记本电脑、平板电脑、耳机、LEGO、运动鞋等估价。",
+      "description": "USure is a Chrome extension built for console and tech flippers. Open a listing on Facebook Marketplace or eBay, press Scan, and see what the same item actually sold for on eBay UK, your likely profit or loss after fees and postage, and the most to pay. It shows the sales behind every estimate. Most accurate on consoles, phones, controllers and Pokémon cards; it can also price laptops, tablets, headphones, LEGO, trainers and more when there are enough recent sales.",
+      "thumbnail": "https://ph-files.imgix.net/b0f8be3e-f0c0-4c93-aa3c-6efe6958cb56.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/aee72b2d-705d-48c9-b255-b18384177814/51035c638e85f52f0ff5244a4e87397e1130ad6b1df53ad6468572e8a15ffa8e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/usure?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PI3A454RBTGYU3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 130,
+      "topics": [
+        "Chrome Extensions",
+        "E-Commerce",
+        "Tech",
+        "Shopping"
+      ],
+      "buckets": [],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Sky Roadster",
+      "tagline": "A SkyRoads-style space racer in 5 MB, with no ads",
+      "summaryZh": "一款5 MB的无广告SkyRoads风格太空赛车游戏",
+      "descriptionZh": "Tesla Roadster (2026) 遇上 SkyRoads (1993)。在太空中的漂浮道路上竞速，跃过间隙，点燃推进器，在全球排行榜上追逐最佳时间。100 个关卡和 23 条真实世界赛道。可在浏览器以及 iPhone、iPad、Apple TV 和 Vision Pro 上畅玩。无广告，无需注册。",
+      "description": "Tesla Roadster (2026) meets SkyRoads (1993). Race across floating roads in space, jump the gaps, fire the thrusters, and chase the best time on worldwide leaderboards. 100 stages and 23 real-world circuits. Plays in your browser, and on iPhone, iPad, Apple TV, and Vision Pro. No ads, no sign-up.",
+      "thumbnail": "https://ph-files.imgix.net/1c89378e-adfd-4b3d-b7aa-909b5e54ed01.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c2a54d00-0c6a-4625-b1bc-054d31bb3897.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sky-roadster?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4V547ADFIFMN2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
+      "topics": [
+        "Driving Games",
+        "Indie Games",
+        "Apple Vision Pro"
+      ],
+      "buckets": [],
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
+    },
+    {
+      "name": "Caneta",
+      "tagline": "All your amateur football, pro style.",
+      "summaryZh": "你的业余足球，职业风范。",
+      "descriptionZh": "面向业余足球、周日联赛、5人制和7人制球队的免费移动端与网页应用：一键征召、阵容安排、均衡分队、比分记录、全场最佳投票和赛季数据统计。Caneta免费，目前没有付费方案。",
+      "description": "Free mobile & web app for amateur football, Sunday league, 5-a-side & 7-a-side teams: 1-tap call-ups, lineups, balanced team draw, scores, Man of the Match votes & season stats. Caneta is free. There is no paid plan today.",
+      "thumbnail": "https://ph-files.imgix.net/8d159d61-bacf-44fb-846c-e2e117db14a2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/eb3452dd-5c42-405f-b333-d4968a35f097/cefedb32d76f1650add06894b14feb307f7edc1b4e36d2bdd1821578ddd01268.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/caneta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WA2JDB3XNSUUKM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 310,
       "topics": [
         "Android",
-        "SaaS",
-        "E-Commerce",
-        "Security"
+        "iOS",
+        "Sports",
+        "Soccer"
       ],
       "buckets": [],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     },
     {
-      "name": "TechBro Jobs",
-      "tagline": "Every tech job, straight from the company's own board",
-      "summaryZh": "每个技术岗位，直接来自公司自家招聘板",
-      "descriptionZh": "招聘网站充斥着过期的重复发布和招聘人员的垃圾信息。我们直接从550多家公司的招聘页面抓取软件工程师、产品经理和设计岗位。可按职位、级别、技术栈、行业和工作模式筛选，获取新职位提醒，制作简历并用AI检查，通过浏览器扩展快速申请，跟踪申请进度，分析个人表现，并与社区讨论市场趋势。免费浏览，无需注册。",
-      "description": "Job boards are full of stale reposts and recruiter spam. We pull SWE, PM and design jobs directly from over 550 companies' career pages. Filter by role, level, stack, sector and work model, get alerts for new postings, build your CV and check it with AI, apply quickly with our browser extension, track your applications, analyze your performance and discuss the market trends with the community. Free to browse, no signup needed.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/038ca22c-2b9b-4575-87b2-1a5ba2ad1677/7487b7d46ad1caaaee5d2d3980b6d0616c2b7a6f57b730f2e709fecfb98681bf.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/68dc1351-5ee1-4e8e-b512-c1ce7b181c4f/35839e599e81bf456a715d5320c471f21a664625d570fae4cbca9ef4df8936cb.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/techbro-jobs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/CQ4I3SQK32MNLR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 5,
-      "comments": 3,
+      "name": "Shipico",
+      "tagline": "Track Amazon prices, and alert on \"free shipping\"",
+      "summaryZh": "追踪亚马逊价格，并对“免运费”进行提醒",
+      "descriptionZh": "Shipico 为国际购物者监控亚马逊。粘贴任意亚马逊链接（.com、co.uk、de……），选择你的国家，一旦免费国际配送开放或价格达到你的目标，就会收到邮件。以你的货币查看真实到手成本（价格 + 运费 + 进口费用），比较 Amazon.com 是否比当地商店更划算，并将商品组合进购物车以达到免运费门槛。免费方案；付费方案每月 9 美元起。",
+      "description": "Shipico watches Amazon for international shoppers. Paste any Amazon link (.com,co.uk,de...), pick your country, and get an email the moment free international shipping opens or the price hits your target. See the true landed cost (price + shipping + import fees) in your currency, check if Amazon.com beats your local store, and bundle items into carts that clear free-shipping minimums. Free plan; paid plans from $9/mo.",
+      "thumbnail": "https://ph-files.imgix.net/43d1ba78-ba91-4748-b381-16dc5aa9bca2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/92ef82ed-a5a6-452a-803b-ab9c2f9898e0/5f9652bee9c642a5b80ed6adde5aeaa5133cef0de4ee47dfd862ae67ba985ed5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/shipico?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SKKCTJ6YMASEAJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 75,
+      "rank": 310,
       "topics": [
-        "Browser Extensions",
-        "Hiring",
-        "Career"
+        "Amazon",
+        "E-Commerce",
+        "Shopping"
       ],
       "buckets": [],
-      "date": "2026-12-01",
-      "productHuntDate": "2026-11-30",
-      "lastUpdated": "2026-12-02T06:48:33.394Z"
+      "date": "2026-12-02",
+      "productHuntDate": "2026-12-01",
+      "lastUpdated": "2026-12-02T08:48:59.056Z"
     }
   ]
 }
