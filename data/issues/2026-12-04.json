@@ -1,0 +1,559 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "productHuntDate": "2026-12-03",
+    "lastUpdated": "2026-12-04T17:53:35.634Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "04",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Loupe",
+      "tagline": "Point at your Mac app. Your agent fixes it.",
+      "summaryZh": "指向你的 Mac 应用，你的智能体就能修复它。",
+      "descriptionZh": "Loupe 是一款免费、开源的标注工具，面向使用编码代理的 Mac 开发者。在运行中的应用里指向某个按钮、标签或菜单，写下你想改的内容，你的代理就会收到一条说明，明确指出你指的是哪一个。支持 Claude Code、Codex、Cursor 和 Xcode 的代理。",
+      "description": "Loupe is a free, open source annotation tool for Mac developers who work with a coding agent. Point at a button, label or menu in your running app, write what you want changed, and your agent gets a note that says exactly which one you meant. Works with Claude Code, Codex, Cursor and Xcode's agents.",
+      "thumbnail": "https://ph-files.imgix.net/804b4a13-9ef6-46e9-902b-21ba7de6e824.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/93423709-fcca-481c-9e15-c06e357bcab6/a2f615d02b13a95142ba1e3fa36931a4e23bf8d036717f93bb9453d36e286f35.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/loupe-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UTA5ULP7AFE5CS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 95,
+      "comments": 15,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 8,
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Rho SAFEs",
+      "tagline": "Send a SAFE as fast as your investor said yes",
+      "summaryZh": "以投资人点头的速度发送SAFE",
+      "descriptionZh": "在Rho内创建、签署并发送SAFE。在一个地方收集公司和投资人的签名，投资人签署后会自动获得付款详情，无需再追着要电汇信息。跟踪每份SAFE从起草到签署再到资金到位的全过程。你还可以通过Rho的API和MCP服务器用自然语言查询你的SAFE（“我们哪些SAFE还没到账？”）。",
+      "description": "Create, sign and send SAFEs inside Rho. Collect signatures from the company and the investor in one place, and once the investor signs they get payment details automatically, so you're not chasing wire info. Track every SAFE from drafted to signed to funded. You can also ask about your SAFEs in plain language through Rho's API and MCP server (\"which of our SAFEs are still unfunded?\").",
+      "thumbnail": "https://ph-files.imgix.net/7da5a099-1047-428e-83e1-4eab14279ec2.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4a38f874-25e4-447e-adfa-d10af6e5a216.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rho?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/36RMIYSSYPEVOX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 92,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 10,
+      "topics": [
+        "Fintech",
+        "Tech",
+        "Fundraising"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Trotta Mail",
+      "tagline": "Email for AI agents, screened before they read it",
+      "summaryZh": "AI代理专用邮箱，阅读前先经过筛选",
+      "descriptionZh": "Trotta Mail 会在你的 AI 代理读取每封邮件之前进行筛查。针对 AI 的隐藏指令、钓鱼内容和伪装程序会被拦截或拒收。一次 API 调用即可让代理拥有自己的收件箱，并提供 REST API、MCP 服务器、TypeScript 和 Python SDK 以及 webhook。人类用户则可在浏览器中获得一个邮箱。免费开始使用。",
+      "description": "Trotta Mail screens every email before your AI agent can read it. Hidden instructions for AI, phishing and disguised programs are held or refused. One API call gets an agent its own inbox, with a REST API, an MCP server, TypeScript and Python SDKs and webhooks. Humans get a mailbox in the browser. Free to start.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/61b6d48c-235f-421b-9ce0-07dbf190ec5e/09de126314f200c09d8102e14f210eb3e342b3f377eb4b04ace6ecc8ca3f174b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/fe75b6b8-811b-4b66-b77e-6186607b1ecc/445749a821fd6d49909cc9cb58b6b135b189200b30958c153ccf6c3465bb3719.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/trotta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5JMTYQ5KZFUUH7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 89,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 11,
+      "topics": [
+        "Email",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Propello",
+      "tagline": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+      "summaryZh": "用 Claude、Codex 或 Gemini 构建。每月 8 美元即可发布应用。",
+      "descriptionZh": "将 Propello 连接一次到 Claude、Codex、Gemini 或 Cursor，即可使用你已付费的 AI 订阅构建网站和全栈应用。Propello 为你的 AI 提供云端工作空间，包含登录、数据库、文件存储、实时预览，以及在发布到你的域名前进行自动化设计、SEO、速度和安全检查。免费构建。每个上线应用每月固定 $8（40 构建小时，50 万月访问量）。可随时导出代码，或使用我们的开源模板。",
+      "description": "Connect Propello once to Claude, Codex, Gemini, or Cursor to build websites and full-stack apps using the AI subscription you already pay for. Propello gives your AI a cloud workspace with sign-in, database, file storage, live previews, and automated design, SEO, speed, and security checks before publishing to your domain. Free to build. Flat $8/mo per live app (40 build hours, 500K monthly visits). Export your code anytime, or use our open-source templates.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/07e3f748-95a0-446d-bd6f-4d3d54e4daa5/6e3eff1fb779696b868252b22d6f4f605727cc6c2acaf1e6add81de5a70e6cfd.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/3af9d27d-88e8-404c-a798-58ee77fd9038/d1316f4761eb8787ed7d8e6e88dbf5bdcc242f5fc7b5a18abce8f2193451e345.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ATJZYJDB7RKBK6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 84,
+      "comments": 12,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 12,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "No-Code"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Experiential Observability",
+      "tagline": "Agent first observability",
+      "summaryZh": "代理优先可观测性",
+      "descriptionZh": "我们收购了 Helicone，Observability 现已在所有 Experiential 方案中上线。通过我们开源 AI 网关的每一次调用都会被记录，无需任何设置：成本、延迟、失败、智能体追踪和检查。Claude Code 和 Codex 开箱即显示为完整追踪。",
+      "description": "We acquired Helicone, and Observability is now live on every Experiential plan. Every call through our open-source AI gateway is recorded with zero setup: cost, latency, failures, agent traces and checks. Claude Code and Codex show up as full traces out of the box.",
+      "thumbnail": "https://ph-files.imgix.net/3b04830d-1a08-4f37-befc-6d4633b9e371.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/78d6d0ab-492b-4483-848e-0683d51fcc1d/a5e38207dec0b4ec3d91b764062061f7c7c2919dd7c970e37855639b8314a081.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/experiential-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/V5SRGUJOP5ZIBS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 84,
+      "comments": 8,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 13,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "MacEx",
+      "tagline": "The Pro Finder for your Mac. Find files by describing them!",
+      "summaryZh": "Mac 上的专业查找工具。通过描述来查找文件！",
+      "descriptionZh": "输入“上周超过5 MB的PDF”，MacEx就能找到它们。这是一款原生Mac文件管理器，围绕包含你所有文件的资料库构建：普通文字搜索、一两个窗格、批量重命名、压缩包与标签、预览、从图像中提取文本，以及在文件进入废纸篓前对重复项、旧安装包和大文件进行“释放空间”审查。搜索和文本识别在你的Mac上运行。",
+      "description": "Type \"pdfs from last week over 5 mb\" and MacEx finds them. A native Mac file manager built around a library of all your files: plain-word search, one or two panes, batch rename, zip and tags, previews, text copied out of images, and a Free Up Space review of duplicates, old installers and large files before anything goes to Trash. Search and text recognition run on your Mac.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1235a208-f202-4d8c-98fe-6c4b2d6d90cb/dad3779eab1c729284ed5118b8ec0dc083923c70cc1b5ca8284865e703638301.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/60ef0360-0524-45bf-a45a-25470d4dd963/28986635c1c91983e95063693d5eba21db1765102665c88260efce7bd33d9afe.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/macex?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VPKDT3BSTCPZ3L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 79,
+      "comments": 11,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 19,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "1send",
+      "tagline": "Let your app, or your AI agent, send email in one call",
+      "summaryZh": "让你的应用或 AI 代理通过一次调用发送电子邮件",
+      "descriptionZh": "大约两年前，我亲手编写了这个项目，作为自己的 Resend 替代品，此后它已悄然发送了数万封邮件。现在它完成了。只需一次 API 调用，就能从你的应用发送邮件，或者让 Claude 或 Cursor 通过 MCP 发送。实时查看每封邮件的送达、打开和点击情况；退信和投诉会自动抑制。固定价格，永远没有超额费用：每月 0.99 美元可发送 4,000 封邮件。专为副项目和小型应用打造，而非数百万级规模。",
+      "description": "I started this almost two years ago as my own Resend replacement, hand-coded, and it has quietly sent tens of thousands of emails since. Now it's finished. Send email from your app in one API call, or let Claude or Cursor send it over MCP. Watch every email get delivered, opened and clicked, live; bounces and complaints are suppressed automatically. A fixed price, no overage fees, ever: $0.99 a month for 4,000 emails. Built for side projects and small apps, not millions.",
+      "thumbnail": "https://ph-files.imgix.net/99793758-190f-4e7a-8e4b-00ebcfbeb42a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0259fc9d-55f8-45ab-9407-647651bcc256/88d4e9804fffccc28c7ea3116e8abdeb877a9e9adc694bb4021bba205d413dc6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/1send?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UTBBYOOBQ6574X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 73,
+      "comments": 11,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 23,
+      "topics": [
+        "Email",
+        "API",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Thren",
+      "tagline": "AI agents that reason over your team's real knowledge",
+      "summaryZh": "基于团队真实知识进行推理的AI代理",
+      "descriptionZh": "团队最宝贵的知识散落在 Slack 讨论串、零散的文档和成员的头脑中，AI 无从触及。Thren 解决了这个问题。按范围划分的知识集群将团队的真实上下文汇聚为记忆，智能体能够真正基于这些记忆进行推理。部署可引用来源的智能体，构建带有人工审批环节的工作流，并通过角色和审计日志治理一切。不会在每次对话中重置的团队智能。",
+      "description": "Your team's best knowledge lives in Slack threads, scattered docs and people's heads, invisible to AI. Thren fixes that. Scoped knowledge clusters pool your team's real context into memory that agents actually reason over. Deploy agents that cite sources, build workflows with human approval gates, and govern everything with roles and audit logs. Team intelligence that doesn't reset every conversation.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b084866b-5352-46ce-802a-059e216b875c/fdaeeb3869dc0bc6fab078bd7a6922714c6a38d562d07e06210798ca71770305.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b8b59f0f-58ed-41be-81f8-6a44ea42323f/edad1137b42940670a19fddf2f4c706c32546877765eb1764ab2be27219985b5.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/thren?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QUC6WK2MOT4CQY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 71,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 25,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "Business Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Invio Xero MCP Connector",
+      "tagline": "Xero MCP Connector for Multi-Entity Businesses",
+      "summaryZh": "面向多实体企业的Xero MCP连接器",
+      "descriptionZh": "将你授权的每个 Xero 组织连接到 ChatGPT、Claude 或 Microsoft Copilot（通过 Copilot Studio）。读取操作直接执行。写入操作会保留为草稿，直到获得批准：发票和联系人可在 Invio 中或通过告知助手处理，付款和薪资只能由人员在 Invio 中处理。套餐每月 A$119 起，最多支持 5 个组织。最多 2 个组织可免费试用 7 天，无需信用卡。",
+      "description": "Connects every Xero organisation you authorise to ChatGPT, Claude or Microsoft Copilot (via Copilot Studio). Reads run straight through. Writes are held as drafts until approved: invoices and contacts in Invio or by telling the assistant, payments and payroll only by a person in Invio. Plans from A$119 a month for up to 5 organisations. 7 days free on up to 2 organisations, no card.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/fd52e7da-df8e-4039-98ae-00876ec451a4/4ec62d1e0a2841a7d5c1a495291f3b3c4e73ada7edc5ce5e170d4ee51fd61cb9.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/d974721b-968e-4b6f-a653-ff980c24d81a/ea81047d4e79caed19aafe9ef9fec233cdee0e0796b843507d3828dc28e2ead1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/invio-xero-mcp-connector?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YOHP2PSXXYZQHE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 62,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 34,
+      "topics": [
+        "Artificial Intelligence",
+        "Accounting"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Heatglass",
+      "tagline": "See where your Mac is hot, and which app is behind it",
+      "summaryZh": "查看你的 Mac 哪里发热，以及是哪个应用导致的",
+      "descriptionZh": "你的 Mac 会发热，而 macOS 不会告诉你原因。Heatglass 会告诉你热量来自哪里：内部部件的实时 3D 图，按你 Mac 自身传感器的数据着色。还能在刘海区域直接显示哪个应用占用资源最多。免费版无时间限制：3D 热力图、全部传感器、电池健康、菜单栏读数。Pro 版一次性买断：刘海显示、30 天热度历史、降速提醒、包内警报。只读：不控制风扇，不需要管理员密码，不需要账户。支持 Apple 芯片，macOS 14 及以上。",
+      "description": "Your Mac gets hot, and macOS doesn't tell you why. Heatglass shows where: a live 3D drawing of the parts inside, colored by your Mac's own sensors. And which app is working it hardest, right in the notch. Free, no time limit: 3D heat map, every sensor, battery health, menu bar reading. Pro, one-time purchase: notch display, 30 days of heat history, slowdown alerts, bag alarm. Read-only: no fan control, no admin password, no account. Apple silicon, macOS 14+.",
+      "thumbnail": "https://ph-files.imgix.net/ea23a43c-e366-481d-8b6b-0a4959b24ec5.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/23b48aac-4daf-426e-b3a4-0f90a3a65ee3/fdab7a8841bd80358662117c40ca3a2a6c8655a59b98aa7f0b65a097be74f17c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/heatglass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/LHJYE5H5GG7ENB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 62,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "rank": 36,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Team Quiz",
+      "tagline": "Host an online team quiz in under a minute",
+      "summaryZh": "不到一分钟即可举办一场在线团队问答",
+      "descriptionZh": "Team Quiz 能在不到一分钟内将任何主题变成一场实时团队问答。选择一个模板，或让 AI 起草问题，分享链接，参与者无需注册即可作为访客通过任意设备加入。分数和排行榜实时更新。智能问答会先向参与者提几个问题，再围绕团队本身生成知识问答，因此非常适合远程团建、入职培训和节日派对。支持英语、德语和匈牙利语。最多 6 名玩家免费，付费方案最多支持 100 人。",
+      "description": "Team Quiz turns any topic into a live team quiz in under a minute. Pick a template or let AI draft the questions, share a link, and players join on any device as guests, no sign-up needed. Scores and the leaderboard update live. Smart quizzes ask players a few questions first, then build trivia about the team itself, which makes them great for remote team building, onboarding and holiday parties. Available in English, German and Hungarian. Free for up to 6 players, paid plans up to 100.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/356f76d9-a43f-41d0-9bf6-c938d2a404d9/2779a6b95a58a75a267788dfd8b375e9e2f283eecf9c5cc88563fd09250fd369.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/648f4801-7db8-4026-9cc6-7cc06c5559dd/dfe8a4b1632219456a04dfcbbe9c07937617ccbfffece7371bf163e378ee776c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/team-quiz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VCMVUJG4PH6TFF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 55,
+      "topics": [
+        "Artificial Intelligence",
+        "Games",
+        "Remote Work"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "ElkDesk",
+      "tagline": "AI support inbox for founders who find Zendesk overkill",
+      "summaryZh": "为觉得Zendesk过于繁琐的创始人打造的AI支持收件箱",
+      "descriptionZh": "大多数帮助台是为拥有支持团队和相应预算的公司打造的，按坐席收费。ElkDesk 面向的是自己做支持的创始人。转发你的支持邮箱，每封邮件到达时都已总结、打上标签并划分优先级，还附带一份根据你自己知识库起草的回复，使用客户的语言。你审阅后点击发送。iOS 和 Android 应用也支持离线使用。",
+      "description": "Most help desks are built for companies with a support team and a budget to match, priced per seat. ElkDesk is for founders who do their own support. Forward your support address, and every email arrives summarized, tagged and prioritized, with a reply already drafted from your own knowledge base, in the customer's language. You review it and hit send. The iOS and Android apps work offline too.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/cff5408a-6e1b-4f03-99d6-9a418cac01ef/c4cd7c206cc9220c141b9b120e55051d68a21b2f1d7d783136818e00a03ef6e3.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/bb28a599-116e-4ba1-a6b1-953274d4db17/21088c10beb8ade1f9f0e53f257a783791956cc8e9f604b60a89e0ba3c822745.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/elkdesk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WXCKXCJUBVXBOJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Android",
+        "Email",
+        "Customer Success",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "IT.med",
+      "tagline": "Concorso SSM and title-recognition prep for Italy",
+      "summaryZh": "意大利SSM竞赛及职称认证备考",
+      "descriptionZh": "IT.med 帮助希望在意大利执业的医生为学历认证、Concorso SSM（含140题、210分钟模拟考试）和Esame di Stato 做准备，并提供针对 misura compensativa 及通往 Ordine 路径的 AI 临床模拟。可免费开始使用；Pro 为可选。支持 Web、iOS 和 Android。",
+      "description": "IT.med helps doctors seeking to practise in Italy prepare for recognition of their title, the Concorso SSM (including a 140-question, 210-minute mock) and Esame di Stato, plus AI clinical simulations for the misura compensativa and the route to the Ordine. Free to start; Pro is optional. Web, iOS and Android.",
+      "thumbnail": "https://ph-files.imgix.net/a1f8e3de-77d2-4dcc-9ce4-d02890e7f4fb.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ceb21b3b-7192-4cb4-b9f9-b4e9a3eb68b7/3c559cbea464288b1cb44fd205a6466bee78fe59a781959c7e1c04be5de3faa8.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/it-med?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/OCHJOFLPNK4VYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Android",
+        "Education",
+        "Artificial Intelligence",
+        "Medical"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Jade Hosting",
+      "tagline": "You write the code, Jade puts it online",
+      "summaryZh": "你写代码，Jade 负责上线",
+      "descriptionZh": "把可用的应用交给 Jade，它会读取项目、安装依赖并完成全部设置。无论是 Web 应用、API、机器人、静态站点还是编译后的二进制文件。你的编码代理可以通过 MCP 与 Jade 通信。免费方案，无需信用卡。",
+      "description": "Hand Jade a working app and it reads the project, installs dependencies and sets everything up. Web apps, APIs, bots, static sites or compiled binaries. Your coding agent can talk to Jade over MCP. Free plan, no card needed.",
+      "thumbnail": "https://ph-files.imgix.net/b564557f-af7b-4909-86a6-f8c3bc0fe4d1.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/faad74f8-c485-4b17-9701-1f4606130ef3/999dcd631518d8e1c81a34f117ad36976105a85d7ad80fa25c62ea95ceb57614.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/jade-hosting?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UDTMFJ274WBM3B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Pillowfort by Google Labs",
+      "tagline": "Your creative canvas for game creation.",
+      "summaryZh": "你的游戏创作创意画布。",
+      "descriptionZh": "Pillowfort 是 Google Labs 推出的实验性画布，用于构建、迭代和导出可玩的 2D 和 3D 游戏。它基于 Gemini 4 构建，负责处理环境搭建和代码生成，同时让你在屏幕上编辑、实时试玩，并保持完全的创作控制权。",
+      "description": "Pillowfort is an experimental canvas from Google Labs for building, iterating on, and exporting playable 2D and 3D games. Built with Gemini 4, it handles setup and code generation while letting you edit on screen, playtest in real time, and keep full creative control.",
+      "thumbnail": "https://ph-files.imgix.net/26a97369-ea92-4ede-84c5-2d92fccc6de5.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/cf0bb462-68d8-4b3b-93d1-6ef32265082d.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/pillowfort?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BPPR6AR5TFRVZT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 97,
+      "topics": [
+        "Artificial Intelligence",
+        "Games",
+        "No-Code"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "World Domination",
+      "tagline": "Free multiplayer strategy game on a real world map",
+      "summaryZh": "真实世界地图上的免费多人策略游戏",
+      "descriptionZh": "《世界征服》是一款免费的浏览器策略游戏，在真实世界地图上进行。选择一个国家，发展经济，建立军队，结成联盟，并在限时世界中与其他玩家争夺全球霸权，或在单人模式和私人世界中练习。新世界为每个国家提供平等的起始条件，因此决定胜负的是技巧，而非运气或速度。付费内容仅限外观，不存在付费获胜。",
+      "description": "WORLD DOMINATION is a free browser strategy game played on a real world map. Pick a country, grow its economy, build an army, form alliances and fight for global dominance against other players in timed worlds, or practise in single player and private worlds. New worlds give every nation equal starting conditions, so skill decides, not luck or speed. Premium is cosmetic only, no pay-to-win.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/ccbb07b4-cb6e-42e6-b87f-3033eccea486/43cd5b118194c9365cf7759d092c9c485b9843dc1d62adae961bc5a7fec8d87c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/2bc75cd0-566a-437e-8446-1cc9e3cc0172/9f9a0a83fda0e10c04fd4deb1b3b28bd94a3abe3e0d3bb269df4ca5ccabc1721.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/world-domination?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/D24U3FGJAPMOSA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 60,
+      "topics": [
+        "Strategy Games"
+      ],
+      "buckets": [],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Nearer",
+      "tagline": "The prayer app that calls you",
+      "summaryZh": "那个给你打电话的祈祷应用",
+      "descriptionZh": "Nearer 是一款免费的祈祷应用，会在你选定的时间像真实来电一样让你的手机响起。接听后，你可以用自己的话大声向上帝祈祷，如果不知说什么，会有温和的提示。录音和文字记录保留在你的手机上。每日心情打卡、可搜索的祈祷日志、已应允的祈祷和连续记录。免费，无广告。现已在 iPhone 上线，Android 即将推出。",
+      "description": "Nearer is a free prayer app that rings your phone at the time you pick, like a real call. Answer and talk to God out loud, in your own words, with gentle prompts if you get stuck. Recordings and transcripts stay on your phone. Daily mood check-ins, a searchable prayer journal, answered prayers and streaks. Free, no ads. On iPhone now, Android coming soon.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6f5a733a-7760-4fa5-9d71-496047bdc8f8/6697dc782592b7da83933bc35d50cd0ccac901ebc762c9d081b4139a42f6488e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/bfeb8070-8f8d-4d84-998d-039117265249/2f80af8a98613d64ce2ab8cde639b37f8469cca49e0b44a875b3e9402d716874.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/nearer-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EUIS6KBUFF7AHR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 64,
+      "topics": [
+        "iOS",
+        "Meditation",
+        "Spirituality"
+      ],
+      "buckets": [],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "gumiday",
+      "tagline": "Tell close friends you're alive, without texting",
+      "summaryZh": "告诉亲近的朋友你还活着，不用发短信",
+      "descriptionZh": "gumiday是一款面向几位密友的应用。发一颗“gummy”，展示你当下的状态（刚醒来、准备出门、有点无聊、累坏了），你房间里的朋友就知道你还好。无需回复，不用照片或长消息，没有连续打卡，不共享位置，也没有公开帖子：只有房间成员能看到你发的内容。iPhone和Android免费使用，支持英语、日语和韩语。",
+      "description": "gumiday is an app for a few close friends. Drop one \"gummy\" that shows how you're doing (woke up, heading out, bored, worn out) and the friends in your room know you're alive. No reply needed. No photo or long message required, no streaks, no location, and no public posts: only the members of a room see what you drop. Free on iPhone and Android, in English, Japanese and Korean.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7455bf90-a8c8-4bb1-bb5e-854c11b6e7e8/c74d5a768ca82c4e3982a6e4d12be1e180145489b3ce8e1ed3b0682fd9f84125.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/5bde7e0b-e2f5-4cff-a2b1-d21f75b86d3f/074e5f5dce74267001b42a5e9fc92bc93dde231029139a52204da1395e463b36.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/gumiday?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VQEVAVQMGDLIGZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Android",
+        "iOS",
+        "Social Networking"
+      ],
+      "buckets": [],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "Renewal360",
+      "tagline": "Your AI copilot for SaaS renewals",
+      "summaryZh": "你的SaaS续约AI助手",
+      "descriptionZh": "Renewal360 帮助客户成功团队以更少的事务性工作续约更多客户。每天早晨，你可以看到谁在等待回复、哪些续约存在风险及其原因，以及下一步该做什么。向 Nuva 询问任何客户账户，几秒内即可获得直白的答案。常规续约邮件会为你起草，AI 自主处理的程度由你决定。可与 Salesforce、HubSpot、Gmail 和 Slack 配合使用。立即开始你的 7 天试点。",
+      "description": "Renewal360 helps customer success teams renew more customers with less busywork. Every morning you see who is waiting on a reply, which renewals are at risk and why, and what to do next. Ask Nuva about any account and get a plain answer in seconds. Routine renewal emails are drafted for you, and you decide how much the AI does on its own. Works with Salesforce, HubSpot, Gmail and Slack. Start your 7-day pilot today.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/dd97db5a-45b8-49c9-9d5e-6de416f11ab9/848b8503b56d83e8874ab9dab748973161836cff962c0e9ca65de3c72d6b4357.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/47a86a4a-4d0c-47d0-957e-3728029fee1f/084514f2228d5e3991bbb9261bee89d3a346fbc777e651f6bdfab506bcf3616c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/renewal360?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BRJJ47YTC4AT3D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Customer Success",
+        "SaaS",
+        "CRM"
+      ],
+      "buckets": [],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    },
+    {
+      "name": "ZerreSpace",
+      "tagline": "Tax-aware portfolio rebalancing & tax-loss harvesting",
+      "summaryZh": "税务感知的投资组合再平衡与税损收割",
+      "descriptionZh": "通过税务感知交易计划、批次级税损收割以及跨账户/IRA洗售筛查，重新平衡多账户投资组合。上传匿名化CSV（无需券商登录或PII），导出2页PDF报告+健康评分。仅分析。",
+      "description": "Rebalance multi-account portfolios with tax-aware trade plans, lot-level tax-loss harvesting, and cross-account/IRA wash-sale screening. Upload anonymized CSVs (no broker login or PII) and export a 2-page PDF report + health score. Analysis-only.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/080169ca-25cf-4ec2-a365-00b99e896b8c/fe221c4d083b94046847094a2edc640018811e8265772247831e34f1faf1182a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c88e5d2a-392b-408e-badf-f0d0cfbd80f2/fa35e8818d275c94e6901b249d622db63fb07622d6073f18ccb14bff0fe9885a.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/zerrespace?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FZ3Q5HZ7F4YEE3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 93,
+      "topics": [
+        "Fintech",
+        "Investing",
+        "Personal Finance"
+      ],
+      "buckets": [],
+      "date": "2026-12-04",
+      "productHuntDate": "2026-12-03",
+      "lastUpdated": "2026-12-04T17:53:35.634Z"
+    }
+  ]
+}
