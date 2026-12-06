@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "productHuntDate": "2026-12-05",
+    "lastUpdated": "2026-12-06T17:48:42.149Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "06",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "PandaProbe",
+      "tagline": "Help your agents make fewer mistakes.",
+      "summaryZh": "帮助您的客服人员减少错误。",
+      "descriptionZh": "PandaProbe 记录发生的情况，评估哪些做法有效，并通过提出对自身运行规则的修订建议，帮助你的智能体从错误中学习，而由你的检查决定它保留哪些内容。",
+      "description": "PandaProbe records what happened, evaluates what worked, and helps your agent learn from mistakes by proposing revisions to its own operating rules, while your checks decide what it keeps.",
+      "thumbnail": "https://ph-files.imgix.net/f5339686-1109-41f4-b263-628fb64ebad6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9221cdee-4263-4f77-b36b-bf0ee851c935/716ac0c55c878f7e4db3039c92f09c4723626612e27debf4f1a4b0907d57e3e9.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CAWWOERL57BZO5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 174,
+      "comments": 29,
+      "featured": true,
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "rank": 3,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Vitrine",
+      "tagline": "The moodboard your AI can see",
+      "summaryZh": "你的AI能看到的情绪板",
+      "descriptionZh": "Claude Code 和 Codex 构建得不错，但带着它们自己的品味，因为它们从未见过你的。Vitrine 是一个 Mac 情绪板，它们可以查看。双击右侧 ⌘ 保存参考，粘贴链接（整个页面，或帖子中的视频），或拖放。把它们放到板上，并附上为何保存的笔记。你的智能体会查看图片、阅读笔记和代码参考的来源，然后进行构建。你的库保留在你的 Mac 上。",
+      "description": "Claude Code and Codex build well, but in their own taste, because they've never seen yours. Vitrine is a Mac moodboard they can look at. Save references with a double-press of the right ⌘, a pasted link (a whole page, or the video from a post) or drag and drop. Put them on boards with notes on why you saved them. Your agent looks at the pictures, reads the notes and the source of code references, then builds. Your library stays on your Mac.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4864bacc-9d24-493e-ad0e-2f6411dcf6bc/8f16e3257b92ce7397085d51d079e7b33506b6128c35f024333557e5e9ccf818.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c83aa257-7be6-428c-97b5-baa0bf214e1a/10280e1ac209555ab022d86be6afd5c8ec465aa307e18fd594a3f98599c49062.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/vitrine-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6FQ5KQ5QFIFMT5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 6,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 26,
+      "topics": [
+        "Design Tools",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "blankspace",
+      "tagline": "Get paid when AI agents read your content",
+      "summaryZh": "当AI代理阅读你的内容时获得报酬",
+      "descriptionZh": "blankspace 位于 CDN 边缘，向发布者展示哪些 AI 爬虫和实时搜索代理读取了他们的页面。它针对这些流量进行实时竞价，人类读者对此无感知。分析功能可免费访问，没有最低流量要求。",
+      "description": "blankspace sits at the CDN edge and shows publishers which AI crawlers and live search agents read their pages. It runs a real-time auction for that traffic, invisible to human readers. Analytics are free to access, with no minimum traffic.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/bb95ddde-5287-41c9-b913-86e5b06062f0/c8f5fdcbd2a2bf2a7f5b8c60c285cc6e546ab19c7abcdb08fe18060c58f8e415.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9ef3ec3a-2d2c-4afb-91a2-b1662f1b6354/4fcb4d4d8f782f030d555f954e8a1aca6d1db0b5736674bcbb25b0379673637a.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/blankspace-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ADANIIVKV4YPPH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 32,
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Square Town",
+      "tagline": "A 3D town of favicons. $1 a square, double to evict.",
+      "summaryZh": "一个由网站图标构成的3D小镇。每平方1美元，驱逐则翻倍。",
+      "descriptionZh": "Square Town 是一个由网站构成的实时 3D 城镇。每个方格只需支付 1 美元即可一次性认领：粘贴你的网址和邮箱，我们会抓取你的网站图标，然后由你挑选格子。没有尺寸限制，没有订阅，无需账户。关键在于：任何人都可以支付你所付金额的两倍（2 美元、4 美元、8 美元……）将你驱逐，因此位置就是一切。Kisses 能让你的塔更高，中央的 4×4 Throne 起价 100 美元，没有网站图标的网站会落入 Hall of Clowns，一次性支付 5 美元即可解锁每日分析。",
+      "description": "Square Town is a live 3D town built from websites. A square costs $1 to claim, once: paste your URL and an email, we grab your favicon, and you pick the cell. No sizes, no subscription, no account. The catch: anyone can evict you by paying double what you paid ($2, $4, $8…), so location is the whole game. Kisses make your tower taller, the 4×4 Throne in the centre starts at $100, sites without a favicon land in the Hall of Clowns, and $5 once unlocks daily analytics.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/67f3cb34-a785-42e6-a1e5-6cc39a33739b/747363fdca16c36f078e855c45ec9802144b6be8e568358b6be6caa45b70312f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/06af90f7-0931-4453-960e-d47284f5981b/24a5d28434ce546b7c71a5c9b431743230bac631b8ee6a1b5e458872217b5bf8.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/square-town?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NS3ASURTAK5T4B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 34,
+      "topics": [
+        "Web App",
+        "Marketing",
+        "Games"
+      ],
+      "buckets": [
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "PaaSOut",
+      "tagline": "Get off your PaaS. Keep the app, lose the bill.",
+      "summaryZh": "摆脱你的PaaS。保留应用，省下账单。",
+      "descriptionZh": "PaaSOut 可将你的应用从 Heroku、Render、Railway、Fly.io、Vercel、Netlify 或 App Platform 迁移到你控制的服务器上。它会规划每一步，并给出迁移前后的成本；你批准后，它便迁移应用及其数据。免费、开源，提供 CLI 或浏览器 GUI。",
+      "description": "PaaSOut moves your app off Heroku, Render, Railway, Fly.io, Vercel, Netlify or App Platform onto a server you control. It plans every step with the cost before and after; you approve; it moves the app and its data. Free, open source, CLI or browser GUI.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f5e96e88-b824-47fc-aacd-ac5752a2d61b/a3bb2c0cc3f5d58921dc062578fe6fa99d3d0aa60df558ca65cd0dedac835de4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1fa8de34-2de1-456c-a4df-97cda1073e0c/1fb99994b096e11c6bd687a1805793695dbcee95c9035948dc8e468f38fe96c0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/paasout?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/JGXMKHNWAMA5ID?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 36,
+      "topics": [
+        "Open Source",
+        "Software Engineering",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "TaskEvals",
+      "tagline": "Compare AI models on real tasks, side by side",
+      "summaryZh": "在真实任务上并排比较AI模型",
+      "descriptionZh": "创建一次性提示词，附上真实文件，并在顶级AI模型上并排运行。检查交互式HTML、Markdown报告和实时E2B应用，然后分享公开链接供社区投票。每天可免费运行10次，或使用自带FreeRouter密钥。",
+      "description": "Create a one-shot prompt, attach real files, and run it across top AI models side by side. Inspect interactive HTML, Markdown reports, and live E2B apps, then share a public link for community voting. Start with 10 free runs/day or BYO FreeRouter key.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/787b9d32-91e9-446d-80bb-d563e00ba1d7/bb27bd06a1fe2e48d9c986e7061ac188dbf38968230e3d83c0063754a08c1e12.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/facabf46-a740-440a-a1be-021ca3f5419d/ac655f8899ea0485c20ecc5952cfb3b7ee610af1dc6b8e31408eb476e8b65ec9.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/taskevals?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/OINCNR4RZJHIH2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 36,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "NotchFox",
+      "tagline": "Coding agents, file shelf and clipboard in your Mac's notch",
+      "summaryZh": "Mac 刘海中的编码代理、文件架和剪贴板",
+      "descriptionZh": "NotchFox 把 MacBook 的刘海变成你的编码代理、文件和剪贴板的归宿。在刘海处批准 Claude Code、Codex 和 OpenCode，查看差异并回答问题，终端也会同步显示；点击会话即可跳转到对应标签页。将任意文件拖到置物架，即可把图片和文档转换为 PNG、JPEG、WebP、PDF、Word 或 Markdown。搜索、筛选并固定你复制的所有内容。还有音乐、通知、计时器和笔记。一次性 $9.99，无订阅。",
+      "description": "NotchFox turns your MacBook's notch into a home for your coding agents, your files and your clipboard. Approve Claude Code, Codex and OpenCode, see diffs and answer questions in the notch while the terminal shows them too, and click a session to jump to its tab. Drop any file on the shelf and convert images and documents to PNG, JPEG, WebP, PDF, Word or Markdown. Search, filter and pin everything you copy. Music, notifications, a timer and notes too. $9.99 once, no subscription.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/e50dfeec-9ff6-4fac-9bb7-8970b7da21ba/927e095e2aec45283065c71efdcddd8a0383961f0a72d407cf2503f0f7055a53.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/07168d87-0442-4e56-8e2f-9020a1af21d4/030fc57142c025db3c1c8bfe886a82a680028c8c7f6ccc9a308d84e1f8b548e8.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/notchfox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5XZH7RTF5T3A7U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 4,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 41,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Gweneth",
+      "tagline": "Private, Offline AI Companion for Your Mac",
+      "summaryZh": "为你的 Mac 打造的私密离线 AI 伴侣",
+      "descriptionZh": "Gweneth 是一款完全在你的 Mac 上运行的 AI 聊天应用。你只需下载一次开放权重的 Qwen3.5 模型，之后每条回复都由 llama.cpp 在你的机器上生成——无需云端、无需账户、无分析追踪，断网也能用。模型可选 0.8B 到 9B，或选择拒绝率低得多的 abliterated 版本。支持用 Whisper 听写、语音朗读回复、展示图片、用触控 ID 锁定文件夹，并可通过 JavaScript 脚本扩展。一次性付费 9 美元，含 7 天免费试用。",
+      "description": "Gweneth is an AI chat app that runs entirely on your Mac. You download an open-weight Qwen3.5 model once, and every reply is generated on your machine with llama.cpp - no cloud, no account, no analytics, and it works with Wi-Fi off. Pick a model from 0.8B to 9B, or an abliterated version that declines far less often. Dictate with Whisper, hear replies spoken, show it images, lock folders with Touch ID, and extend it with JavaScript scripts. $9 once, with a 7-day free trial.",
+      "thumbnail": "https://ph-files.imgix.net/34a3289c-ef41-4c64-a44f-41b94db1b31b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/6492e3cf-bebd-4a81-aa99-9469afdf8d3a/fd509604f3be748c5621207eb514046e4b6dd9a47d6fd8947f6a20fe19ff81b3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/gweneth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5WVTKDDDLGFFDT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 50,
+      "topics": [
+        "Mac",
+        "Privacy",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Awesome GovTech Open Source",
+      "tagline": "Open source software governments run to deliver services",
+      "summaryZh": "政府运行用于提供服务的开源软件",
+      "descriptionZh": "一份精选清单，收录了150个由公共机构运行以提供服务的开源项目：设计系统、表单、开放数据、许可审批、交通、卫生、福利、采购、法院、选举、应急管理和地理信息系统。覆盖范围遍及全球，其中对美国联邦、州和地方政府的覆盖最为深入。每个条目均处于维护状态、采用开放许可并已投入实际使用。",
+      "description": "A curated list of 150 open source projects that public bodies run to deliver services: design systems, forms, open data, permitting, transportation, health, benefits, procurement, courts, elections, emergency management and GIS. Coverage is global, with the deepest coverage of US federal, state and local government. Every entry is maintained, openly licensed and in real use.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a8852340-bc76-42a9-ab3e-ec03ec71de1b/da39a2b621524ad168eae21fe90ad59659903f156d0b916fdc972d8c1d94a9b1.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/281f1464-3bca-4e1d-8e1a-08eb343e41bb.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/awesome-govtech-open-source?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/IMYTQO2F56IIOO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 50,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Numa",
+      "tagline": "The AI brain that turns company knowledge into action",
+      "summaryZh": "将公司知识转化为行动的AI大脑",
+      "descriptionZh": "Numa 通过你使用的工具了解你的目标、交易、决策和团队，然后提出推动事情向前发展的工作建议。你批准后，它便执行。它对事实、规则和决策的记忆也可通过 MCP 供其他 AI 工具使用。免费开始使用。",
+      "description": "Numa learns your goals, deals, decisions and team from the tools you use, then proposes the work that moves things forward. You approve, it executes. Its memory of facts, rules and decisions is also available to other AI tools through MCP. Free to start.",
+      "thumbnail": "https://ph-files.imgix.net/15344871-f2b3-42d9-a678-8012bcd7d565.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ec204c7c-da47-4309-8d6a-593a2492cbbc/236e46c4db08320e1d54214b3395c41c256ebffa400a86bd66571cbde9ce490b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/numa-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/X5AKTZR47EBTD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 50,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Mailset",
+      "tagline": "Email for your team and your product, in one inbox",
+      "summaryZh": "为团队和产品打造的电子邮件，尽在一个收件箱",
+      "descriptionZh": "Mailset 是运行在自有域名上的商务邮箱。每个地址都有团队可共享的真实邮箱，AI 可对邮件分类、汇总长邮件线程并起草回复。你的应用通过同一账户发送登录验证码和收据，提供 7 种语言的 SDK 以及可由你的 agent 运行的 CLI。你使用通行密钥登录，因此没有密码可供钓鱼。",
+      "description": "Mailset is business email on your own domain. Every address gets a real mailbox your team can share, AI sorts mail, sums up long threads and drafts replies. Your app sends its sign-in codes and receipts from the same account, with SDKs in 7 languages and a CLI your agent can run. You sign in with a passkey, so there's no password to phish.",
+      "thumbnail": "https://ph-files.imgix.net/12921e6c-2ddb-4888-85b5-79e9602c6b61.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/b86b29f9-06d5-46b3-af9e-7f038786c43e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/mailset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HJDBGFJCUSEONQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 50,
+      "topics": [
+        "Email",
+        "Productivity",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Pangkas Byte",
+      "tagline": "Open-source disk analyzer with safe cleanup receipts",
+      "summaryZh": "开源磁盘分析器，提供安全清理凭据",
+      "descriptionZh": "Pangkas Byte 是一款 100% 本地运行的开源（MIT/Apache-2.0）磁盘使用分析与安全清理工具，支持 macOS、Linux 和 Windows。它由并行 Rust 扫描器和基于磁盘的 SQLite 存储驱动，将 TreeSize 风格的资源管理器与同心圆环图和矩形树图相结合。每个“可安全清理”或“需先检查”的判定都会显示透明的评分依据，对受保护/云文件夹和运行中的应用设有硬性否决，并提供优先移入废纸篓的批量清理及一键恢复。",
+      "description": "Pangkas Byte is a 100% local, open-source (MIT/Apache-2.0) disk usage analyzer and safe cleanup utility for macOS, Linux, and Windows. Powered by a parallel Rust scanner and disk-backed SQLite store, it pairs a TreeSize-style Explorer with concentric Rings and Treemap charts. Every Safe to clean or Review first verdict shows a transparent scoring receipt, hard vetoes for protected/cloud folders and running apps, and Trash-first batch cleanup with one-click restore.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c40d8ec9-95e3-4e17-afa8-8b76128fd669/45c55b437702a99e40d05690e5c5c913bfc2cb7e4ac6c8557126504ff133cc1d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/cd319c9e-81ab-463f-9e0d-b9059962f28d/40ab192a814776dc3c783f32c656786c50b368cac7e50f924c2cb874f538e022.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/pangkas-byte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/222S4T5WTUQQA4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 71,
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "SavedThat",
+      "tagline": "Make doomscrolling pay off: AI uses every video you saved",
+      "summaryZh": "让刷屏有所回报：AI利用你保存的每一个视频",
+      "descriptionZh": "你的AI终于能用上你保存的Reels了。SavedThat会记住你保存的每一条Reels、TikTok和YouTube视频中的每一个字。用平实的语言提问，它就能打开视频并定位到精确的那一秒。只需连接一次Claude或ChatGPT，你的AI就能从你保存的所有内容中提取信息，并附上对应时间点的链接。支持iPhone、Android、网页和Chrome。",
+      "description": "Your AI can finally use the reels you save. SavedThat remembers every word of the Reels, TikToks and YouTube videos you save. Ask in plain words and it opens the video on the exact second. Connect it once to Claude or ChatGPT and your AI pulls from everything you saved, with a link to the moment. iPhone, Android, web and Chrome.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3e56d53c-9a93-4759-a41e-315f22fcd25a/001496812130e79d93eb907a9c383e74d7ebe7239d28a37c49b5be9803393437.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ee864a27-d942-441e-9835-27205882e27a/9f530c04bb4ba0fb5682cc077b5803ce70b9b5a3d378566882a391c59c71ba27.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/savedthat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/Z53RWETUXAXJEQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 77,
+      "topics": [
+        "Android",
+        "Chrome Extensions",
+        "Productivity",
+        "Instagram",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "OrbTorrent",
+      "tagline": "Free Mac torrent app that stays on your VPN and stops fakes",
+      "summaryZh": "免费的Mac种子应用，保持VPN连接并阻止假冒内容",
+      "descriptionZh": "OrbTorrent 是一款免费、开源的 macOS 种子应用，基于 qBittorrent 的引擎构建。它驻留在菜单栏中，一个圆球会随下载进度填充，需要时可打开完整的资源库窗口。它让下载始终走 VPN：如果 VPN 断开，下载就会停止，直到 VPN 恢复。它还会在下载内容到达之前进行检查，拦截任何看起来虚假的内容，比如一个包含程序的影片文件。这些检查是任何人都可以用 TypeScript 编写的扩展。",
+      "description": "OrbTorrent is a free, open-source torrent app for macOS, built on qBittorrent's engine. It lives in your menu bar, where an orb fills as your downloads progress, with a full library window when you want one. It keeps downloads on your VPN: if the VPN drops, downloading stops until it's back. And it checks a download before any of it arrives, holding anything that looks fake, like a film that contains a program. The checks are extensions anyone can write in TypeScript.",
+      "thumbnail": "https://ph-files.imgix.net/1ceb8519-824b-457f-9266-6f2a6c28faca.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b5e9728a-94c6-4b1e-9469-c8dc95df396a/274efe09d5ef87ee6f92fe64f8b850c180d03cc7cee571ee7eb98d3dec49457d.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/orbtorrent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UXRZENFLR7O6G2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 84,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "Privacy",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Ferry",
+      "tagline": "Stop emailing yourself notes: sticky notes on every screen",
+      "summaryZh": "别再给自己发邮件记笔记了：每块屏幕上都贴便签",
+      "descriptionZh": "Ferry 是跨设备的便签工具：在 Windows、Mac 和 Linux 上是浮动便签，在 iPhone、iPad 和 Android 上是小组件，还支持 Apple Watch 和 Wear OS、网页，以及 Chrome、Edge、Firefox、Opera 和 Safari。其 MCP 服务器让 Claude、ChatGPT、Cursor 等 AI 代理能够写入、读取和勾选你的便签，片刻之后它们就会出现在每一块屏幕上。每台设备上均可免费使用，无需账户；Pro 版可同步所有便签，免费试用 30 天。",
+      "description": "Ferry is sticky notes on every device: floating notes on Windows, Mac and Linux, widgets on iPhone, iPad and Android, Apple Watch and Wear OS, the web, and Chrome, Edge, Firefox, Opera and Safari. Its MCP server lets Claude, ChatGPT, Cursor and other AI agents write, read and check off your notes, and they're on every screen a moment later. Free on each device with no account; Pro syncs them all, with 30 days free.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/680c0506-d94e-4375-b590-8d066560760d/5005114a57293808d169e0f006eeb043674828e3b58bbe6bb957ef227677cd59.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1b89171f-f1cc-4f41-809d-50d1f22edf42/67de061d8cbb2bbfc7f846732c2dee2dafa2ead4308c23007a7377e713ece4cc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ferry-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/K5QVBIPTQ4RIGP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Android",
+        "Chrome Extensions",
+        "Productivity",
+        "Notes",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "RsyncBrowser",
+      "tagline": "Free SSH file manager for your website, on Mac and Windows",
+      "summaryZh": "适用于您网站的免费SSH文件管理器，支持Mac和Windows系统",
+      "descriptionZh": "RsyncBrowser 像管理电脑上的文件一样管理 Web 服务器上的文件：通过 SSH，无需命令行。双向拖放文件，用你自己的编辑器编辑（每次保存都会同步回去），获取每个文件的网址，并在查看将要发送或删除的内容后，用 rsync 同步本地文件夹。删除的文件会进入服务器上的回收站，可以撤销。密码保存在系统钥匙串中，SSH 密钥为你自动创建。Mac 和 Windows 原生应用。免费，无需账户，无广告。",
+      "description": "RsyncBrowser handles the files of your web server like those of your computer: over SSH, no command line. Drag files both ways, edit them in your own editor (every save goes back), get the web address of each file, and sync a local folder with rsync after seeing what will be sent or deleted. Deletions go to a Trash on the server and can be undone. Passwords in the system's keychain, your SSH key created for you. Native on Mac and Windows. Free, no account, no ads.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c9e409bd-5b11-4ad2-91a2-89db6e153a5a/7eb0b041a3df58475a5e4f40c83d56cd60930abdad5d6b34816cfde146724670.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/2180b4cf-5065-48ae-96c0-2f73b99dce5d/d57a645bcdbbdae770273712095d7228e5e90c64e3b953aeddd43c889e3b0243.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rsyncbrowser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4A5ZCRBMHMLVJZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Windows",
+        "Mac",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "SiftHappens",
+      "tagline": "Your messy photo folder, sorted in seconds",
+      "summaryZh": "杂乱的图片文件夹，几秒内整理有序",
+      "descriptionZh": "SiftHappens 将杂乱的照片文件夹整理到井然有序的分类中：重复项、屏幕截图、收据、转发与垃圾，以及其他所有内容，另外最多还可按你自己的规则创建两个分类。你可以勾选任意项目、移动任意项目，然后将每个分类放入各自的文件夹。你可以移动或复制，让原始文件保持原位，并且随时可以撤销。它完全在你的 Windows PC 上运行：无需账户、不进行跟踪，也绝不会删除任何内容。",
+      "description": "SiftHappens sorts a messy photo folder into tidy buckets: Duplicates, Screenshots, Receipts, Forwards & Junk and Everything Else, plus up to two buckets with your own rules. Check anything, move anything, then put each bucket into its own folder. Move, or copy so your originals stay put, and undo any time. It runs entirely on your Windows PC: no account, no tracking, and nothing is ever deleted.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/54286d03-42b9-4dcd-a143-e3f62f203d3b/355072b2252e11cd4d53a343dbfd467db1c6058dce7d0d49b9c261c29eb39d14.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/ce4e2a1a-a941-406b-b30e-600c1c55840b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sifthappens?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KP2JQHCFK6VY4B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Windows",
+        "Productivity",
+        "Photography"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Portico Planner",
+      "tagline": "Where your day comes together",
+      "summaryZh": "你的一天在此汇聚",
+      "descriptionZh": "Portico Planner 将你的 Google、iCloud 和 Outlook 日历、任务和笔记集中在一个“今日”页面上。用简单的文字输入任务，为任何事件添加专属笔记，并保持一份自动计时的每日日志。无 AI。适用于 iPhone、Android 和网页端。",
+      "description": "Portico Planner puts your Google, iCloud and Outlook calendars, your tasks and your notes on one Today page. Type tasks in plain words, give any event its own notes, and keep a daily log that times itself. No AI. On iPhone, Android and the web.",
+      "thumbnail": "https://ph-files.imgix.net/6cab415f-4da5-456b-8e19-e3193fbd8242.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/bb16330b-b6df-47f5-aefe-5469d6c327b9.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/portico-planner?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QUPXDUE4PHZTHA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Productivity",
+        "Task Management",
+        "Calendar"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "TwentyFun",
+      "tagline": "Play classic psychology experiments in your browser",
+      "summaryZh": "在浏览器中玩经典心理学实验。",
+      "descriptionZh": "选择一个实验，玩两分钟，然后看看它揭示了什么。你会跟随一个明显错误的群体吗？会为你从未做过的选择辩护吗？每项结果都会与其他玩家以及原始研究进行比较。浏览器内免费使用，无需注册。",
+      "description": "Pick an experiment, play for two minutes, then see what it revealed. Will you follow a group that's clearly wrong? Defend a choice you never made? Every result is compared with other players and the original study. Free in your browser, no sign-up.",
+      "thumbnail": "https://ph-files.imgix.net/a56d5ab4-0c9b-4799-8a58-647e2d26b398.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/35b10a67-5735-4e6e-a918-36521e826e80.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/twentyfun?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GSBGJCX7WHYMLV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Web App",
+        "Funny",
+        "Science"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    },
+    {
+      "name": "Pet Passport",
+      "tagline": "A private passport for your pet's whole life",
+      "summaryZh": "一份伴随宠物一生的私人护照",
+      "descriptionZh": "为你的宠物提供一个私密空间，存放身份信息、疫苗记录、兽医文件和它的生活故事。每本护照配有一个项圈二维码：发现者用任意手机摄像头扫描后即可给你发消息，且看不到你的微芯片号码或地址。一只宠物免费。",
+      "description": "One private home for your pet's identity, vaccines, vet documents and life story. Each passport gets a collar QR code: a finder scans it with any phone camera and messages you, without seeing your microchip number or address. Free for one pet.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/87c5d60e-c760-4cdf-9ff8-470fa58eb8af/cd904ef0455935be3712ea0dd209fe7552cbc0e686b5a843dd22f4ae85782e78.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/6a6f1301-c238-49a9-815f-464e6756a59d/1b1f976c638a1b83b280bd1a38909f23e9abec7c4493098bd0a514b99e772fd7.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/pet-passport?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/72XEZ4FZUCUUTR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 128,
+      "topics": [
+        "Health & Fitness",
+        "Pets",
+        "Privacy"
+      ],
+      "buckets": [],
+      "date": "2026-12-06",
+      "productHuntDate": "2026-12-05",
+      "lastUpdated": "2026-12-06T17:48:42.149Z"
+    }
+  ]
+}
