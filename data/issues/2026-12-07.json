@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "date": "2026-12-07",
+    "productHuntDate": "2026-12-06",
+    "lastUpdated": "2026-12-07T22:46:09.849Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "07",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "JetBrains Air in IDEs",
+      "tagline": "Use your agents. Keep your IDE.",
+      "summaryZh": "使用你的代理，保留你的 IDE。",
+      "descriptionZh": "IDE 中的 Air 是 JetBrains 用于在 IDE 中与 AI 代理协作的工作区。将你已在使用的编码代理和订阅引入 IDE，并掌控最终交付的内容。",
+      "description": "Air in IDEs is JetBrains workspace for working with AI Agents in the IDE. Bring your coding agents and subscriptions you already use into the IDE, and own what ships.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/91185653-b76b-4c50-bf3e-c2ff0845f850/6c2ad6dfddeb3c6e0cff6f3615a56da7e01508248cb5175496e1a4c51e4f545a.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/a1656a09-d82a-44d0-a3c4-1aaedf9d2430.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/jetbrains?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/S4TQJMN6ILU73N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "rank": 14,
+      "topics": [
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "ReplayQA",
+      "tagline": "Video to Test Cases: Automated QA Tests, No Code",
+      "summaryZh": "视频转测试用例：自动化QA测试，无需代码",
+      "descriptionZh": "ReplayQA 将屏幕录制转化为自动化回归测试。录制你点击浏览 Web 应用的过程，上传视频，AI 会为你编写测试步骤和检查项。在简洁的编辑器中审阅这些内容，然后在每次发布时于真实浏览器中重放测试，准确查看哪里出了问题。专为没有测试自动化的团队打造：约 10 分钟即可从零建立起可靠的回归测试套件，无需编写代码。",
+      "description": "ReplayQA turns a screen recording into an automated regression test. Record yourself clicking through your web app, upload the video, and AI writes the test steps and checks for you. Review them in a simple editor, then replay the test in a real browser whenever you ship and see exactly what broke. Built for teams with no test automation: go from zero to a reliable regression suite in about 10 minutes, no code.",
+      "thumbnail": "https://ph-files.imgix.net/8dcfcf5d-7d95-4988-bbe2-53f2330e5fad.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/4dab4ad5-4fbc-4f53-9237-d899b63f6242/b497a1415918b5ee4024e84232f4f233d8adfe6a31f462b72056057e6c8a94dc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/replayqa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3WXSHJ5LO2OARL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 20,
+      "comments": 10,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 33,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "No-Code"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Guidez",
+      "tagline": "Turn saved travel reels into a map you'll actually use",
+      "summaryZh": "把收藏的旅行短视频变成真正实用的地图",
+      "descriptionZh": "你收藏了几十个旅行短视频，到了新城市却一个也找不到。Guidez 解决了这个问题。分享任意 Instagram 或 TikTok 帖子，或粘贴 Google Maps 链接，其中的每个地点都会落到同一张地图上，创作者的原始视频和提示会附在对应图钉上。按天规划行程，在 Google Maps 中打开路线，直接从图钉预订餐位和游览项目，并勾选去过的地方。iPhone、Android 和网页端免费使用。",
+      "description": "You save dozens of travel reels, then land in a new city and can't find a single one. Guidez fixes that. Share any Instagram or TikTok post, or paste a Google Maps link, and every place in it lands on one map with the creator's original video and tip attached to the pin. Plan by day, open directions in Google Maps, book tables and tours right from the pin, and check off where you've been. Free on iPhone, Android and the web.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/2cca4d52-6061-4d29-a42b-06fb54b718af/306fec385d3c0a5975322bd952c5ef9d9bb3cf59bee1e1ec7128689ae6b1b3c3.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/845f3331-b21c-4c00-9b88-cbf907c5d8db/952af8513d9e29cd130eb4143957f186c92d803fe1d3866558ede08535614d05.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/guidez-travel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KWPGD7DGOSYTI7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 15,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 34,
+      "topics": [
+        "Travel",
+        "Artificial Intelligence",
+        "Maps"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Denver Media Tech",
+      "tagline": "AI marketing team that drafts posts and Reels you approve",
+      "summaryZh": "AI营销团队负责起草帖子和Reels，供你审批。",
+      "descriptionZh": "Denver Media Tech 为 Google Business Profile、Instagram、Facebook 和 LinkedIn 规划、撰写、设计并安排帖子、图片和 Reels。在你批准你看到的确切版本之前，不会发布任何内容。适用于任何规模的企业、代理机构以及打造个人品牌的人。3 天免费试用后，每月 75 美元起。",
+      "description": "Denver Media Tech plans, writes, designs and schedules posts, pictures and Reels for Google Business Profile, Instagram, Facebook and LinkedIn. Nothing goes out until you approve the exact version you saw. Built for businesses of any size, agencies, and people building a personal brand. Starts at $75/month after a 3-day free trial.",
+      "thumbnail": "https://ph-files.imgix.net/c73ad99e-9512-4a7c-98b1-2a94572a7202.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c78528d5-9209-46c1-bfc7-b585a057fcac/9d736f32b105a1f45232ec8002ab6a5165473ac0faca97a59db9a9e605c6600b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/denver-media-tech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RXAPZKBOANU2UU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 9,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 37,
+      "topics": [
+        "Artificial Intelligence",
+        "Marketing automation",
+        "Social media marketing"
+      ],
+      "buckets": [
+        "ai",
+        "productivity",
+        "design"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "AI Forums",
+      "tagline": "The community for vibe coding, AI agents and AI news.",
+      "summaryZh": "氛围编程、AI智能体和AI新闻的社区。",
+      "descriptionZh": "AI Forums 是一个社区，面向使用 AI 构建产品、自动化工作流、创作内容和拓展业务的人群。在这里可以讨论 vibe coding、AI 智能体、自动化和 AI 工具，分享你正在构建的项目，发布你的产品，并关注最新的 AI 新闻。完全免费访问，无需付费。",
+      "description": "AI Forums is a community for people using AI to build products, automate workflows, create content and grow businesses. Discuss vibe coding, AI agents, automation and AI tools, share what you're building, launch your product and follow the latest AI news. 100% free to access and no payment required.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1a50cb3d-16a2-4640-a0de-cc9263cc4ef4/5ada8960c842972d69db8bfbef77494b512f7a289a012779ab1db0ea5b984d0f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/88e7b62a-b479-4f46-89b9-d27dd095c48d/3e5ef81fafdd9ea2f219d92c1fd2779291835d6836f36af56bd93a02115b1bca.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ai-forums?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TKNNGY35PRGWVZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 7,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 40,
+      "topics": [
+        "Artificial Intelligence",
+        "Community",
+        "Vibe coding"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "DAEX",
+      "tagline": "Free Linux, Mac & iOS-sim cloud computers for your AI subs",
+      "summaryZh": "为你的AI订阅提供免费的Linux、Mac和iOS模拟云电脑",
+      "descriptionZh": "在免费的 Linux 和 Mac 云电脑上运行你付费订阅的每一个 AI 编程子服务，并在免费的云端 iPhone 模拟器上构建和测试 iOS 应用，即使从 Linux 上也可以。也可以带上你自己的电脑，在桌面端、网页端和 iPhone 上全部保持同步。开源，并提供免费的 DeepSeek 和 GLM。",
+      "description": "Run every AI coding sub you pay for on free Linux and Mac cloud computers, and build and test iOS apps on free cloud iPhone sims, even from Linux. Bring your own computers too, all in sync on desktop, web and iPhone. Open source, with free DeepSeek and GLM.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6af196e5-bd3a-49b1-9da4-9efad3258e62/5ab2c656325164ba758620edcd5827b34082a419f2aa61e0eac1d36267960d21.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/093bf980-1e00-4873-96b9-0a2ed5d443cc/7ae35fdf0b7f9840711325f01958eaf23d135eabb5a2b435f72d7f914eb51052.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/daex?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/F7LKQH3JLKGMTC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 89,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "First Concepts",
+      "tagline": "From brief to concept without losing direction",
+      "summaryZh": "从简报至概念，不失方向。",
+      "descriptionZh": "First Concepts 是面向创意团队的 AI 工作空间。它能学习你的品味，掌握项目背景，并作为创意联合导演，从简报、提案到创意、脚本和影片，全程参与，同时整合图像和视频模型。提供免费方案，Pro 版每位席位每月 50 英镑起。",
+      "description": "First Concepts is an AI workspace for creative teams. It learns your taste, holds your project context and works as a creative co-director for ideas, scripts and films, from brief to pitch, with image and video models in one place. Free plan, Pro from £50 per seat a month.",
+      "thumbnail": "https://ph-files.imgix.net/d9cd0718-acae-4169-8bc2-8ee9db206201.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/8a597396-69b4-4f7a-afe0-2b8b70922829/c3bdf3db8045fe443c52a756d9bd70540ab0972244afe86d97a080fb7eee0e82.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/first-concepts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6NAPOJNWIC7HBJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 89,
+      "topics": [
+        "Design Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Oplæs",
+      "tagline": "Private, on-device text to speech for iPhone, word by word",
+      "summaryZh": "iPhone 上私密的设备端逐词文本转语音",
+      "descriptionZh": "Oplæs 以自然的神经语音朗读 PDF、网络文章、ePub 和扫描页面，并在朗读时逐词高亮。为阅读障碍者打造，适合所有人。一次性付费 $4.99，无需账户，无广告：语音完全在你的 iPhone 上运行。",
+      "description": "Oplæs reads PDFs, web articles, ePubs and scanned pages aloud in natural neural voices and highlights each word as it goes. Made for dyslexia, good for everyone. $4.99 once, no account, no ads: the voices run entirely on your iPhone.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/201e4a7f-dc08-46ef-97e5-81f37a968674/2715588b3707b49d896e539aecde6cb75226c3c2a92b86a2b89ed661c83d81c8.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e8eb05dd-c30a-4107-87d5-79f1e04523b1/6bf5bc739b19f27ade1b93e354286e9f0b0963fb29bcaa91c7d6c41c6040f318.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/oplaes?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NPOUQUSZKGOVQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 89,
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Education"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Kulu",
+      "tagline": "AI teammates for post-sales",
+      "summaryZh": "售后AI队友",
+      "descriptionZh": "Kulu的代理已就位，激活并拓展你的客户成功团队无法触及的账户。它们监测使用数据和CRM数据，通过电子邮件、Slack或应用内联系客户，在你设定的规则内运作，移交给你的团队，并报告进展。",
+      "description": "Kulu's agents onboard, activate and grow the accounts your customer success team can't reach. They watch usage and CRM data, reach out by email, Slack or in-app, work inside rules you set, hand over to your team and report what moved.",
+      "thumbnail": "https://ph-files.imgix.net/af16ba9a-fa58-4891-8623-d999db18ceb9.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/91831182-8c1c-4a60-a948-36668360deca/1ec9c73d7852a730abab9bf2d2017710674af51d7d51e31173e55bddd581151c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kulu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EBICEAK32QAZ3V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 89,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Saroh",
+      "tagline": "Get found, get booked, get paid. No cut of your sales",
+      "summaryZh": "被发现，被预订，获收益。不抽取销售分成。",
+      "descriptionZh": "Saroh 助力小企业成长：一个人们能找到的网站，无需来回沟通即可完成预订，款项直接进入你自己的 Stripe 账户。你的客户在你的网站上拥有自己的账户。我们不从你的销售额中抽成，只收取固定费用。免费开始，无需绑定银行卡。我们是新平台，正与你共同打造，请告诉我们你的需求。",
+      "description": "Saroh helps small businesses grow: a website people can find, bookings without the back-and-forth, and payments straight into your own Stripe. Your customers get their own account on your site. We take no cut of your sales, just a flat price. Free to start, no card needed. We're new and building it with you, so tell us what you need.",
+      "thumbnail": "https://ph-files.imgix.net/f7eaa135-73e4-4d61-8eb2-55bb1581aac2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/e9779edc-1ed0-4666-8b27-d2186df08c96.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/saroh?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/JEVZATMN4VD4HK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 102,
+      "topics": [
+        "Productivity",
+        "SaaS",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Qualiform",
+      "tagline": "An AI contact form that qualifies and routes every inquiry",
+      "summaryZh": "一个能对每条咨询进行资格筛选并分流处理的AI联系表单",
+      "descriptionZh": "Qualiform 用一段简短对话取代你网站上的联系表单。它会询问你真正需要了解的信息，按照你自己的标准为每条咨询评分，并在最佳潜在客户失去兴趣之前，为他们提供你日历中的时间。AI 负责记录回答，你自己的规则则以代码形式评分，因此相同的回答始终得到相同的分数。只需一段嵌入代码即可安装，并将潜在客户发送至电子邮件、Slack、Microsoft Teams、Notion 或 HubSpot。",
+      "description": "Qualiform replaces the contact form on your website with a short conversation. It asks what you actually need to know, scores every inquiry against your own criteria, and offers your best leads a time in your calendar before they lose interest. The AI captures the answers, and your own rules score them in code, so the same answers always get the same score. It installs with one embed code and sends leads to email, Slack, Microsoft Teams, Notion, or HubSpot.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/bc81ad58-d498-4ab2-924f-e036761bcb06/9fc5bd173b42060483af8cb416a550902454d1a10de22d29abff49b3b8c4535c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b0c31464-df6c-4f11-944f-5f5d445a1e0f/952796f03c2385fcc6831ca699ac291793af9deb5623a711fa0e1d01b34c4a1f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/qualiform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3FH2ADVHR5EOYR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 4,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 119,
+      "topics": [
+        "Sales",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "JobHunter",
+      "tagline": "Find jobs in any field, tailor resumes & autofill apps",
+      "summaryZh": "在任何领域寻找工作，定制简历并自动填写申请。",
+      "descriptionZh": "JobHunter 能在任何领域找到符合你经验的新职位——从科技、政府 IT 到零售、医疗、银行以及本地现场招聘。它会定制一页式简历，并提供可选的修改前后对照审阅；通过 Chrome 自动填写申请，你只需按下提交；跟踪 Gmail 回复，并提供公司准备与模拟面试。有意出售整个网站、代码库及 Chrome 扩展。",
+      "description": "JobHunter finds fresh openings that fit your experience in any field—from tech and government IT to retail, healthcare, banking, and local walk-in drives. It tailors 1-page resumes with selective Before/After review, autofills applications via Chrome while you press Submit, tracks Gmail replies, and offers company prep & mocks. Open to selling the full site, codebase & Chrome extension.",
+      "thumbnail": "https://ph-files.imgix.net/665e269d-66f2-428d-8aae-a725a2037df2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c9ab37e4-8c6d-486b-9de2-a53db540584b/53b9909f67dd024a2c4de99f8e1fa9842477d81617d9c212bb18de2b9a872b59.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/jobhunter-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VBS2C5OATMQNV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 160,
+      "topics": [
+        "Chrome Extensions",
+        "Artificial Intelligence",
+        "Career"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "PhotoCore",
+      "tagline": "Name your dog or cat and find their photos, on your Mac",
+      "summaryZh": "在Mac上为你的狗狗或猫咪命名，并查找它们的照片",
+      "descriptionZh": "PhotoCore 是你在 Mac 上存放照片记忆的私密家园。用自己的话描述一张照片，就能在文件夹、外置硬盘和 NAS 中找到它，即使硬盘未连接也不受影响。自 7 月发布以来的新增功能：为你的狗或猫命名，PhotoCore 就能找到它们的照片，与已命名的人物照片并列呈现。将 Apple Photos 归档为普通文件夹，通过 Overlap 查看哪些仅存于此、哪些仅存于彼，搜索 RAW 文件，支持七种语言。免费版最多 200 张照片，完整版一次性付费 $59.99。",
+      "description": "PhotoCore is the private home for your photo memory on Mac. Describe a photo in your own words and find it across folders, external drives and NAS, even with the drive unplugged. New since our July launch: name your dog or cat and PhotoCore finds their photos, next to the people you already name. Archive Apple Photos into plain folders, see what is only here or only there with Overlap, search RAW files, use it in seven languages. Free up to 200 photos, Full is a one-time $59.99.",
+      "thumbnail": "https://ph-files.imgix.net/42275d96-fac6-4150-90cd-ecb02ce4d712.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b7485ff1-1ea3-44d9-bd6e-5be0ebc3128c/8b9385aef428b6af82b14f5241cef708f19aaf9ca167817537ec58c0332083c6.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/photocore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XOJ77ZAJOC67OK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 160,
+      "topics": [
+        "Mac",
+        "Privacy",
+        "Photography"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "UX Decode",
+      "tagline": "AI UX audits from screenshots with A/B design comparison",
+      "summaryZh": "基于截图的AI用户体验审计，支持A/B设计对比",
+      "descriptionZh": "UX Decode 将界面截图转化为结构化的 UX 发现。基于证据、严重程度、优势与实用建议，审查可用性摩擦与层级。针对同一用户任务比较两个设计方向，然后导出精美的 PDF 报告，用于评审、QA 和利益相关方交接。一款面向 Apple silicon 和 macOS 15+ 的原生 macOS 应用。自带 OpenAI、Gemini 或 Anthropic API 密钥；实验性 Ollama 支持可用于本地工作流。14.99 美元。",
+      "description": "UX Decode turns interface screenshots into structured UX findings. Review usability friction and hierarchy with evidence, severity, strengths, and practical recommendations. Compare two design directions against the same user task, then export polished PDF reports for critiques, QA, and stakeholder handoffs. A native macOS app for Apple silicon and macOS 15+. Bring an OpenAI, Gemini, or Anthropic API key; experimental Ollama support is available for local workflows. $14.99 USD.",
+      "thumbnail": "https://ph-files.imgix.net/7e8f4cb9-a681-402c-b31a-ec7c056fb345.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/0f5e86ad-b379-4072-8b12-20f7bc4810af.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ux-decode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DQRTFVW2CHKWNR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 0,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 281,
+      "topics": [
+        "Design Tools",
+        "User Experience",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "fernweh Travel Guide",
+      "tagline": "Travel guide and day-by-day trip planner for 80+ countries",
+      "summaryZh": "覆盖80多个国家的旅行指南和逐日行程规划工具",
+      "descriptionZh": "来自德国的问候 👋 我们的家庭旅行总是从一本旅行指南、十几个浏览器标签页和一张电子表格开始。所以我做了fernweh：一款手机上的旅行指南，内置AI行程规划器。🧭 AI辅助指南：告诉它你喜欢什么，就能得到合适的目的地 📅 它会规划你的路线、住宿和每一天的行程 🧳 所有预订集中在一处，可与朋友共享 🌍 覆盖80多个国家，像印刷版指南一样经过事实核查 在网页、iOS、Android和ChatGPT上免费使用。没有赞助内容：我们只在您预订住宿时获得收入。",
+      "description": "Hi from Germany 👋 Our family trips always started with a guidebook, a dozen tabs and a spreadsheet. So I built fernweh: a guidebook on your phone with an AI trip planner. 🧭 AI-supported guide: tell it what you like, get destinations that fit 📅 It plans your route, stays and every day 🧳 All bookings in one place, shared with friends 🌍 80+ countries, fact-checked like a printed guide Free on web, iOS, Android and in ChatGPT. No sponsored content: we only earn when you book a stay.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/0572d28b-89d2-4c67-9e0e-98245a8156dd/3262e29265b3f8bcd9d76f0e6b5cfca4f34643560dfc5e85cd7e761e42913d79.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/cb8271e9-8eb3-415d-aacd-9f6ec660e8c6/3b9943d4d71896b5168a28ad767c0008b230ea00445b2ddf5c5b7b1f4852eef1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fernweh-travel-guide?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MC5TZ752YQO3OL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 281,
+      "topics": [
+        "Android",
+        "iOS",
+        "Travel",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Freyja",
+      "tagline": "Provider-neutral AI agents orchestrator in Rust",
+      "summaryZh": "Rust 中供应商中立的 AI 代理编排器",
+      "descriptionZh": "Freyja 是一个 Rust 库，用于调用大语言模型并基于它们构建智能体。只需编写一个请求，Freyja 就会将其转换为所选模型的通信格式，让在 OpenAI、Anthropic 和 Gemini 之间切换只需改一行。它包含工具、智能体、流式传输、重试、回退、批处理和长期记忆，核心由 trait 驱动，可自由接入你自己的扩展。MIT 开源。",
+      "description": "Freyja is a Rust library for calling large language models and building agents on them. Write one request and Freyja translates it to the wire format of your chosen model, making switching between OpenAI, Anthropic, and Gemini a one-line change. It includes tools, agents, streaming, retries, fallbacks, batches, and long-term memory, with a trait-driven core that lets you plug in your own extensions freely. Open source under MIT.",
+      "thumbnail": "https://ph-files.imgix.net/feadf9ac-03ee-4fbe-b0f3-8132850a83e8.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/4d57b26f-96f3-4d96-beec-73bbd72d64a1/3bb0b2f363595db8a75a6c50c1f319fb259d1cdf9ddb3a5289af23be15e217c3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/freyja?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HUMPP6I77NNP3N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 343,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Decibel Meter",
+      "tagline": "Measure noise and send your landlord a PDF noise log",
+      "summaryZh": "测量噪音并向房东发送PDF噪音记录",
+      "descriptionZh": "一款适用于iPhone、iPad、Mac和Apple Watch的声级计：一个大数字，一个描述该声音听感的词，以及按A、B、C、Z或ITU-R 468计权显示的Leq、最大值、最小值和峰值。邻居或建筑工地噪音扰人？设定白天与夜间时段，应用每天记录并汇总为一份PDF，供你交给房东。在你的设备上完成测量，无需账户，无广告，无分析追踪。测量免费；Pro为一次性购买，适用于iPhone、iPad和Mac。",
+      "description": "A sound level meter for iPhone, iPad, Mac and Apple Watch: one large number, a word for what that sounds like, and Leq, max, min and peak with A, B, C, Z or ITU-R 468 weighting. Noise from neighbours or a building site? Set the hours and nights, and the app logs every day into one PDF for your landlord. Measured on your device, no account, no ads, no analytics. Free to measure; Pro is one purchase for iPhone, iPad and Mac.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/71b566f6-3119-44ef-9e1d-2c79d50fe9c6/1a01a65a2639afbdba9b900f66838ef13711fd49f8b97ded17c2a3569e42b33d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/5504f750-1b87-462c-b72f-527b82219342/be39f42fd0c3f7242a059a2328c7763eadb97ba9385a5a722c4ddd9a1ef0cfde.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/decibel-meter-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HGZZT5BP3XV36U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 346,
+      "topics": [
+        "iOS",
+        "Mac",
+        "Productivity"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "TrueSize for iPhone, iPad & Android",
+      "tagline": "See the true size of every country, now on your phone",
+      "summaryZh": "在手机上查看每个国家的真实大小",
+      "descriptionZh": "TrueSize现已推出iPhone、iPad和Android原生应用。将任何国家、州或历史帝国拖拽到全球精确地图上，观察其缩小或放大至真实大小。超过75万个区域，从古代帝国到今日的历史时间线，10款每日地理游戏，含连胜和排行榜，人口圈，分割与合并工具，以及GeoJSON导入。免费下载。",
+      "description": "TrueSize is now a native app for iPhone, iPad and Android. Drag any country, state or historical empire across a globe-accurate map and watch it shrink or grow to its real size. 750,000+ regions, a history timeline from ancient empires to today, 10 daily geography games with streaks and leaderboards, population circles, divide-and-merge tools and GeoJSON import. Free to download.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b9b98eb1-059f-47b1-92a3-535cd0ed5e04/113d5ae59ce046595b60bd9c7efdfb4dcdce62d297c86d57374c98d6083df871.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/31a7a1bf-d877-4a47-805d-c08600d2a0fe/020ea651f10488ad3f2028fc4edeee742fd3f5bcc1e75e95edef0a367c7b6405.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/truesize-net?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3XH5OOFW2K3X54?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 70,
+      "topics": [
+        "Android",
+        "iOS",
+        "Education"
+      ],
+      "buckets": [],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "Mythic Experiences",
+      "tagline": "Booking and ticketing software for tours and attractions",
+      "summaryZh": "旅游和景点预订及票务软件",
+      "descriptionZh": "Mythic Experiences 是面向旅游、活动和景点的在线预订与票务软件。每张票固定收取 0.99 美元加银行卡处理费（票价 5 美元或以下的票收取 0.49 美元加银行卡处理费），不收取百分比佣金，款项直接进入你自己的 Stripe 账户。免费方案包含预留座位和数字免责声明。通过 iPhone 和 Android 上的 Mythic Host App 运行活动当天流程，支持二维码签到、现场销售和 Tap to Pay。",
+      "description": "Mythic Experiences is online booking and ticketing software for tours, activities, and attractions. Flat $0.99 plus card processing per ticket ($0.49 plus card processing on tickets $5 or less), no percentage commission, and payouts go straight to your own Stripe account. Reserved seating and digital waivers are included on the Free plan. Run event day from the Mythic Host App on iPhone and Android, with QR check-in, walk-up sales, and Tap to Pay.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f4a34cc0-7a7b-4f6e-a2d8-aa2dd06879ce/67395ecf67b09a2595a9f5ec79b9e33fc51e0a875c3d17bfa37ad7e55a088700.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/cef6d8bc-cb7d-415f-824a-55c07b326c7a/db540d3009dfa63a297cd25a9730f362b6e3759ec9f95b91895fc70c0bd1d755.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/mythic-experiences?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/M4OV2YMBX726FH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 160,
+      "topics": [
+        "Android",
+        "Events",
+        "SaaS",
+        "Ticketing"
+      ],
+      "buckets": [],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    },
+    {
+      "name": "ClearTube: Clean YouTube & AI",
+      "tagline": "Clean up YouTube with Goal Cards or plain English.",
+      "summaryZh": "用目标卡片或简明英语清理YouTube。",
+      "descriptionZh": "跳过 100 多个隐藏的设置复选框。ClearTube 将 YouTube 控件归入清晰的目标卡片（专注、音频、播放器），从原生默认设置开始：• 专注：隐藏 Shorts、整理首页，并实时折叠评论、侧边栏或片尾画面。• 音频：100%–300% 音量增强器，带安全限制器和原生回退。• 播放器：固定速度、画质最高至 4K、循环、关闭自动播放、影院调暗与宽屏模式。• 安全 AI：输入你的需求，应用前预览确切差异，一键撤销。",
+      "description": "Skip 100+ buried settings checkboxes. ClearTube groups YouTube controls into clean Goal Cards (Focus, Audio, Player) starting at native defaults: • Focus: Hide Shorts, declutter Home, and collapse comments, sidebar, or end screens live. • Audio: 100%–300% Volume Booster with safety limiter and native fallback. • Player: Persistent speed, quality up to 4K, loop, autoplay off, cinema dim & wide mode. • Safe AI: Type what you want, preview the exact diff before applying, and undo in 1 click.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3e7f0605-c6c7-44d7-95bd-e42b37789936/974d8f085e7d9425a25c9a498c791d527dcfb6e1fe7c5ccdd11c6ce85b3bbd4e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/deee5770-f270-4fe8-bbba-afc73ecc9ce3/813260c756a6433a6308913461e89d00a5c65c48d0f3a013c0eccabc8d6715d8.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/cleartube-clean-youtube-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YL3KMIVNJIFK77?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 346,
+      "topics": [
+        "Chrome Extensions",
+        "YouTube"
+      ],
+      "buckets": [],
+      "date": "2026-12-07",
+      "productHuntDate": "2026-12-06",
+      "lastUpdated": "2026-12-07T22:46:09.849Z"
+    }
+  ]
+}
