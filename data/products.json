@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-09",
-    "productHuntDate": "2026-12-08",
-    "lastUpdated": "2026-12-10T00:00:05.651Z",
+    "date": "2026-12-10",
+    "productHuntDate": "2026-12-09",
+    "lastUpdated": "2026-12-11T02:31:29.732Z",
     "status": "live",
     "source": "producthunt-api-v2",
     "timezone": "Asia/Shanghai",
@@ -11,556 +11,536 @@
     "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
     "issues": [
       {
-        "day": "09",
+        "day": "10",
         "title": "产品灵感日报 · 20 个新品"
       }
     ]
   },
   "products": [
     {
-      "name": "Lenz",
-      "tagline": "The second pair of eyes for your ChatGPT & Claude work",
-      "summaryZh": "为你的ChatGPT和Claude工作提供第二双眼睛",
-      "descriptionZh": "在分享你在 AI 聊天中起草的文本之前，请确保事实和引用准确无误。Lenz 是 ChatGPT 和 Claude 中的第二双眼睛：让它复核草稿，它会对照独立来源核查数字、日期和引用，打开你引用的来源以确认其内容与你的说法一致，并附上证据指出需要再次查看的地方。独立于撰写草稿的模型。可作为官方 ChatGPT 和 Claude 应用使用。",
-      "description": "Before you share a text you drafted in your AI chat, make sure the facts and citations are right. Lenz is the second pair of eyes inside ChatGPT and Claude: ask it to double-check a draft and it checks the figures, dates and citations against independent sources, opens the sources you cite to confirm they say what you claim, and points you to what needs a second look, with the evidence. Independent of the model that wrote your draft. Available as an official ChatGPT and Claude app.",
-      "thumbnail": "https://ph-files.imgix.net/6f1eb86c-4a66-4f2d-9876-c5e6f354aa49.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/53e5dc22-f2ed-4a6e-b95c-b457958f0810/3285a69a8632e58a7e8991665917ff3d69a52bf47bbeb49b37e9244f635c0d6f.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/372WIPOGYPJYS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 263,
-      "comments": 64,
-      "featured": true,
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "rank": 2,
+      "name": "Kebab Profitable",
+      "tagline": "Quit your job, reach €270 MRR before the cash runs out",
+      "summaryZh": "辞职，在资金耗尽前达到270欧元月经常性收入",
+      "descriptionZh": "一款关于独立开发的免费浏览器游戏。你有1500欧元、里尔的一间工作室、楼下的烤肉店，以及一个目标：270欧元的MRR，也就是每天一个烤肉卷的价格。写代码、发布、发帖、冷邮件和转型，每天三个时段，而房租和URSSAF会来掏你的现金。所有人每天玩同一局种子运行，排行榜会在服务器上回放每一场胜利。无需账号，支持英语和法语，开源。",
+      "description": "A free browser game about indie hacking. You have €1,500, a studio in Lille, a kebab shop downstairs and one goal: €270 of MRR, the price of a kebab a day. Code, ship, post, cold-email and pivot, three slots a day, while rent and URSSAF come for your cash. Everyone plays the same seeded run each day, and the leaderboard replays every win on the server. No account, in English and French, open source.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8ce05b06-2874-4461-9295-f20b0261cdb5/1985932dd8670f797e6160ee3a498d3936ce0e4a697d039c01b4b5a7b301f5bd.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0634aadd-ddc5-4633-95d8-5f52dda47e7c/a0590b9f422fa845f9dcb01daa9fe12f7c2ba26a93381a05ef7ada7f39d36ade.gif?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kebab-profitable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TYYMDVJE3P6S5J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 7,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 42,
       "topics": [
-        "Productivity",
-        "Writing",
-        "Artificial Intelligence"
+        "Open Source",
+        "Indie Games",
+        "Simulation Games",
+        "GitHub"
       ],
       "buckets": [
-        "ai",
-        "productivity"
+        "developer"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "Vevos",
-      "tagline": "Give your AI agents a playbook, and proof they followed it",
-      "summaryZh": "给你的AI代理一份行动手册，并证明它们遵循了它。",
-      "descriptionZh": "Vevos 是 AI 智能体的流程层。描述一个流程，或上传文档或录音，Vevos 便会构建操作手册：流程地图、规则及文档。任何具备 MCP 能力的智能体在行动前都会通过 Unison 进行检查，每次检查都会在防篡改的 Unison Record 上被引用。Automation 根据你的操作手册构建智能体和完整应用，扫描每次构建，并允许你下载代码和导出数据库。",
-      "description": "Vevos is the process layer for AI agents. Describe a process, or upload a document or recording, and Vevos builds the playbook: the process map, its rules and the documentation. Any MCP-capable agent checks it through Unison before it acts, and every check is cited on the tamper-evident Unison Record. Automation builds agents and full applications from your playbook, scans every build, and lets you download the code and export the database.",
-      "thumbnail": "https://ph-files.imgix.net/42fdf7de-c884-4365-b86f-c3e1a39c2457.svg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/084bcf8e-2f6e-4f05-844c-d3840f33dd9b.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/vevos-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/DB3X5I6D5FDYZS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 124,
-      "comments": 16,
-      "featured": true,
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "rank": 7,
+      "name": "1Task",
+      "tagline": "A focus timer and task board for one task at a time",
+      "summaryZh": "一次专注一项任务的专注计时器和任务板",
+      "descriptionZh": "选择最重要的任务，开启定时专注时段，并在简洁的看板上跟踪进度。用 Free Mind 记录分心事项，之后再决定如何处理。从一项任务开始，以 25、45 或 60 分钟为一个时间块工作，看看你实际完成了多少专注工作。",
+      "description": "Pick the task that matters most, start a timed focus session, and track your progress on a simple Kanban board. Use Free Mind to capture distractions and decide what to do with them later. Start with one task, work in a 25-, 45-, or 60-minute block, and see how much focused work you actually did.",
+      "thumbnail": "https://ph-files.imgix.net/b85b118b-456d-4b64-b3af-59e1580337eb.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/46ace531-6c1c-4de4-bcf4-2a2189516211/b2efb09a6820e6d6337a3207fafdf996740d92424295fe04c270a5fe39c225e9.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/1task?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/LGE2GNMZK7BTJ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 91,
       "topics": [
         "Productivity",
-        "Developer Tools",
-        "Artificial Intelligence"
+        "Task Management"
       ],
       "buckets": [
-        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Nstatxt",
+      "tagline": "Files in, link out. No signup, auto-deletes.",
+      "summaryZh": "文件传入，链接传出。无需注册，自动删除。",
+      "descriptionZh": "nstatxt 是最简单的分享方式。拖入文件、图片或 PDF，可附上备注，然后复制一个链接。任何拿到链接的人都能在浏览器中查看文档，并实时看到它更新。你和分享对象都无需注册，也无需提供邮箱地址。你可以选择保留时长，从 1 到 30 天或永久；默认是 3 天，之后所有内容都会被删除。支持最大 5 GB 的文件、提供公共 API，并且完全免费：没有付费方案，也没有广告。",
+      "description": "nstatxt is the simplest way to share. Drag in files, images or PDFs, add a note if you like, and copy one link. Anyone with the link sees the document in their browser and watches it update in real time. No sign-up and no email address, for you or for the person you share with. You choose how long it stays, from 1 to 30 days or never; the default is 3 days, then everything is deleted. Files up to 5 GB, a public API, and completely free: no paid plan, no ads.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f00ff1b8-64fd-4413-88de-426d43441795/24586be58097bd9ddbeaa615d5a7fdd2f4145fbcd74b60e36eef3b467cb2fc64.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/2e5a4779-a6e0-4f4e-b7a0-7445a755f89d/58a3d4c686151c6bfb6cb43bfebb2caaa57365f2a828b193ad2afdba807448f1.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/nstatxt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/626NJGZGOFUICO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 91,
+      "topics": [
+        "Web App",
+        "Productivity",
+        "Privacy"
+      ],
+      "buckets": [
         "developer",
         "productivity"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "Whalesync Workflows",
-      "tagline": "Your AI agent builds automations. Whalesync runs them.",
-      "summaryZh": "你的 AI 代理构建自动化流程，Whalesync 负责运行。",
-      "descriptionZh": "带上你自己的 AI agent，把繁琐事务自动化。告诉 Claude、ChatGPT 或任何通过 MCP 连接的 agent 你想自动化什么，比如“当有 demo 被预订时，创建 HubSpot 交易并在 Slack 中提醒销售团队”。你的 agent 会在 Whalesync 中构建工作流。我们按计划、通过 webhook 或按需运行它，并向你展示每次运行的每一步。适用于任何有 API key 的应用。无需点击构建器，无需照看脚本。免费开始。",
-      "description": "Bring your own AI agent and automate the busywork. Tell Claude, ChatGPT, or any agent that connects through MCP what you want automated, like “when a demo gets booked, create the HubSpot deal and give sales a heads-up in Slack.” Your agent builds the workflow in Whalesync. We run it on a schedule, from a webhook, or on demand, and show you every step of every run. Works with any app that has an API key. No builder to click through, no script to babysit. Free to start.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4eb47d48-4d24-418b-ab5f-f4c5bba58271/cd6be2e0b3b33968b3a9790284d02cf4e8dcb7795f966c627c2a41f6d82a5e1f.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/b47f6aa9-e293-4a29-9cd0-fbc43b771287/a6b6884514168b06120bd5b3989394ddec3c05de1995590d69bb4c6bddfc7a5e.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/whalesync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/WHIJKFRWKJ5B34?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 113,
-      "comments": 18,
-      "featured": true,
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "rank": 10,
-      "topics": [
-        "Productivity",
-        "SaaS",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "Citable",
-      "tagline": "Your performance marketer to win buyers who decide in AI",
-      "summaryZh": "你的绩效营销专家，赢得在AI中做决策的买家",
-      "descriptionZh": "你的客户现在借助 AI 做决策，但没有任何现成方法能将其转化为可重复的销售。Citable 能在几分钟内为你构建可衡量的 AI 增长策略，融合客户洞察、竞品研究和 AI 可见度营销活动设计。连接 MCP，让你的智能体运行自我进化的营销活动，以达成你的营收目标。",
-      "description": "Your customers now decide with AI, but no playbook can turn it into repeatable sales. Citable builds your measurable AI growth strategy in minutes, combining customer insights, competitor research, and AI-visibility campaign designs. Connect MCP so your agent can run self-evolving campaigns to hit your revenue goal.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8651ad38-aa7c-4c86-9fd4-a0a5ca7f927e/30a0faa41d5d9c22c339171547254cf5cdf51a02aaf5bb72146391e50cba39dc.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/a82058c4-e936-495c-8b27-a73be1a752f4/3093618038ffe1266702dd8c0821d309c8dfef5b85e277a783b45cedfd3a70c8.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/citable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/3NMBSZP5HR4JBU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 82,
-      "comments": 5,
-      "featured": true,
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "rank": 17,
-      "topics": [
-        "Analytics",
-        "Marketing",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "design"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "MacFader",
-      "tagline": "Trackpad edge controls for brightness and volume on Mac",
-      "summaryZh": "Mac 触控板边缘控制亮度和音量",
-      "descriptionZh": "MacFader 将 Mac 触控板的边缘和角落变为控制区。滑动右边缘调节音量，左边缘调节亮度（外接显示器同样适用），顶部调节键盘背光，底部轻扫切换曲目。任意操作均可分配到任意边缘，角落可用于快进、切换应用或运行快捷指令。触觉反馈、防误触和按应用设置让它不干扰你的使用。无追踪。$2.99，一次买断。",
-      "description": "MacFader turns your Mac trackpad's edges and corners into controls. Slide the right edge for volume, the left for brightness (external monitors too), the top for the keyboard backlight, and swipe the bottom to skip tracks. Any action works on any edge, and corners can seek, switch apps or run your shortcuts. Haptic feedback, palm rejection and per-app settings keep it out of your way. No tracking. $2.99, pay once.",
-      "thumbnail": "https://ph-files.imgix.net/d78f49d8-359b-4329-9e22-8b334c1ad2ab.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/6b9530ce-ed79-4fee-a874-399a7a5dbab0.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/macfader?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/N3TQT4WO4QJ3SD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 12,
+      "name": "DriveDex",
+      "tagline": "Fuel, costs & maintenance for every vehicle",
+      "summaryZh": "每辆车的燃料、成本与维护",
+      "descriptionZh": "DriveDex 追踪你的汽车、自行车或船只的实际消耗与成本。记录加油、开支、保养和行程，在保养到期前收到提醒，并查看每次行程的成本。2.6 版新增：拍摄燃油收据、发票或骑行记录，DriveDex 即可在你的设备上填写条目，将收据照片与每条记录一同保存，并按当日汇率换算境外费用。",
+      "description": "DriveDex tracks what your car, bike or boat really consumes and costs. Log refuels, expenses, maintenance and trips, get reminders before service is due and see costs per trip. New in 2.6: photograph a fuel receipt, invoice or bike ride and DriveDex fills in the entry on your device, keeps the receipt photo with every entry and converts costs abroad at that day's exchange rate.",
+      "thumbnail": "https://ph-files.imgix.net/ce774e15-4d9c-432f-962a-7be6a0ddff8d.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/1cc28af9-8b7a-4715-b790-0e3beef82dc6.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/drivedex-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/2Y2GJ4N3TWB4WG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 53,
-      "topics": [
-        "Mac",
-        "Productivity",
-        "Menu Bar Apps"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "ressource.social",
-      "tagline": "Save links for yourself, share them with your friends",
-      "summaryZh": "为自己保存链接，与朋友分享",
-      "descriptionZh": "ressource.social 集书签库与社交信息流于一体。粘贴链接，它便成为带预览的源，可播放专辑、预告片、播客。与你的社群分享，每次转发都会标注最初发现者。每个社群为每条链接设有独立讨论串。当一条链接值得的不只是点赞，就把它变成一场 rendez-vous：提议日期、投票、见面。支持从浏览器、Pocket、Raindrop、Pinboard、Instapaper、Diigo、Pearltrees 导入。提供 MCP 服务器和开放 API。",
-      "description": "ressource.social is a bookmark library and a social feed in one. Paste a link and it becomes a source with a preview that plays: the album, the trailer, the podcast. Share it with your communities, where every re-share credits whoever found it first. Each community has its own thread per link. When a link deserves more than a like, turn it into a rendez-vous: propose dates, vote, meet. Imports from browsers, Pocket, Raindrop, Pinboard, Instapaper, Diigo, Pearltrees. MCP server, open API.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7e6c4d40-592c-4726-9e28-73924823d944/3ca0afeb18a71bdfc1237f21eece0b152b2cb5989420ff73c9ab0e314e99759f.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/56b28a9a-821d-4b0d-9838-6fcebc1e72ff/a6d998ceb4c0b9736a798b8e750c6ccb0c85479a9d69e5198c5b87ac967844b4.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/ressource-social?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/3BMK6L2REBKAXC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 9,
-      "comments": 5,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 57,
-      "topics": [
-        "Chrome Extensions",
-        "Productivity",
-        "Social Networking"
-      ],
-      "buckets": [
-        "productivity"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "SaaS AI Tools",
-      "tagline": "Join 2,000+ AI and SaaS builders in one free community.",
-      "summaryZh": "加入一个免费社区，与2000多名AI和SaaS构建者同行。",
-      "descriptionZh": "SaaS AI Tools 是一个免费社区，汇聚了 2,000 多名 AI 和 SaaS 构建者、创始人和创作者。在这里，你可以自我介绍、提问、分享正在构建的项目、发布优惠和上线信息，并在市场中进行买卖，旁边还有 4,500 多种 AI 工具目录。完全免费访问，无需付款。",
-      "description": "SaaS AI Tools is a free community of 2,000+ AI and SaaS builders, founders and makers. Introduce yourself, ask questions, share what you're building, post your deals and launches, and buy or sell in the marketplace, right next to a directory of 4,500+ AI tools. 100% free to access and no payment required.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/2884b30d-c3ce-413a-b3c7-ad6f4eb3b52c/624598de20098423c69144a556b59b2edc776b0763a770bf2ddf6fb776a7f577.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/749540a7-c3f4-4e3a-bf13-9ec47e637b9c/b9470b1689c8978dd8f0355557c1e722eeea9530cf4cd5958c573c168285bf02.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/saas-ai-tools?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/JKJACE76ERKP7J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 8,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 61,
-      "topics": [
-        "SaaS",
-        "Artificial Intelligence",
-        "Community"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "Glimt",
-      "tagline": "Your child's year film, from the videos you already took",
-      "summaryZh": "你孩子的年度影片，用你已拍摄的视频制作",
-      "descriptionZh": "Glimt 从你已拍摄的视频和实况照片中，每天选取一秒制成短片。它会找出当天最精彩的一秒，优先选择孩子出镜的片段，并用相机胶卷填补你忘记拍摄的日子。日历呈现每一天，月度或年度短片在每一秒上标注日期，且无水印。一切都在你的 iPhone 上完成。一次性付费 1.99 美元，无需账户，无订阅。",
-      "description": "Glimt makes a film of one second from every day, from the videos and Live Photos you already took. It finds the day's best second, prefers the seconds where your child is in the picture, and fills the days you forgot to film from your camera roll. A calendar shows every day, and films of a month or a year get the date on every second, with no watermark. Everything happens on your iPhone. $1.99 once, no account, no subscription.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/30e6fa35-5e6b-425e-b268-2935b259fed5/2241d992c1f98f28fadd9f92228cdd0ad366fb380eac1e07aa42b782501cdf1e.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/2923363e-5a15-463e-a1df-21345b70a2b2/48382e8665eab4a17356dcae3211c64789b2117df2d2af6aa8a4b502d0c66dd0.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/glimt-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/SS7RKL4UHNEFFP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 4,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 99,
+      "rank": 132,
       "topics": [
         "iOS",
-        "Kids & Parenting",
-        "Video"
-      ],
-      "buckets": [
-        "design"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "BiteDraft",
-      "tagline": "Rewrite any message in 100+ tones, professional to unhinged",
-      "summaryZh": "将任何消息改写成100种以上语气，从专业到癫狂。",
-      "descriptionZh": "BiteDraft能以114种语气和个性改写并回复任何消息，从专业果断到小气刻薄、企业黑话实习生，应有尽有。粘贴文本或拖入截图，选择一种语气或混合几种，然后复制结果。Analyze Tone会在你回复前告诉你一条消息的真正含义，AI Chat则处理更复杂的对话。它直接在你已经使用的应用内运行。",
-      "description": "BiteDraft rewrites and replies to any message in 114 tones and personalities, from Professional and Assertive to Petty and Corporate Buzzword Intern. Paste a text or drop in a screenshot, pick a voice or blend a few, and copy the result. Analyze Tone tells you what a message really means before you answer, and AI Chat handles the bigger conversations. It works right inside the apps where you already type.",
-      "thumbnail": "https://ph-files.imgix.net/619d8b34-29df-4d69-b094-12bbed0e8617.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/63415fc6-d605-4a43-96ee-b83248464e51.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/bitedraft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/472NKVNWQA5MOZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 3,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 148,
-      "topics": [
         "Productivity",
-        "Writing",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "ResumeSquad AI 2.0",
-      "tagline": "20-agent job search OS that refuses to fabricate metrics",
-      "summaryZh": "20个智能体的求职操作系统，拒绝编造指标",
-      "descriptionZh": "20 个智能体组成的 AI 求职操作系统，基于美国劳工部 O*NET 数据和 36,000 多个真实职位基准。当你的历史记录中缺少某项指标时，智能体会插入可点击的琥珀色空白，而不是编造数字。包含 10 个免费、无需登录的职业工具、6 种职业 ATS 版式、红队 QA、面试防御演练、11 个来源的实时职位发现，以及一次性定价、零订阅。",
-      "description": "20-agent AI job search OS grounded in U.S. DOL O*NET data and 36,000+ real job benchmarks. Whenever a metric is missing from your history, agents insert clickable amber blanks instead of inventing numbers. Includes 10 free zero-login career tools, 6 profession ATS layouts, Red Team QA, Interview Defense Drills, 11-source live job discovery, and one-time pricing with zero subscriptions.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/09cb7624-bb02-47db-80fd-952339b57991/e229ee0979a39da46f5e6351420e5eec343b3f6ed59f7de07ba3d6103f7b77fe.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/a8761619-2b79-441a-8e0f-cfdbe17c5798/df0fe0c4e3696b132671905d305907fb44282f373327ad3ed18d4198fc184247.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/resumesquad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/6ZQSX6MR7TPT7K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 3,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 160,
-      "topics": [
-        "Productivity",
-        "Artificial Intelligence",
-        "Career"
-      ],
-      "buckets": [
-        "ai",
-        "productivity"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "ASCII Paper",
-      "tagline": "Your desktop, drawn in characters",
-      "summaryZh": "你的桌面，以字符描绘",
-      "descriptionZh": "实时 ASCII 壁纸和动态新标签页，包含 160 个场景和 60 种风格。Linux 上免费；Android 上售价 4.99 美元。也适用于 Chrome 和 Firefox。渲染器基于 MIT 许可证开源。",
-      "description": "Live ASCII wallpapers and an animated new tab, with 160 scenes and 60 styles. Free on Linux; $4.99 on Android. Also available for Chrome and Firefox. The renderer is open source under the MIT license.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/45edd1c1-b615-4c14-8c28-71d4344b829b/a2382a42303c073310c35cd5c8f9ac5b7da105f80493c9b3243fef4f42f08420.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/91ef416d-033f-49bf-bab1-0047ef60f9d5/022fac5b1f725a3cc79b24174733c2054de0713f4f21a2f2ab12e6fcbe34cf90.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/ascii-paper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/WCCCXBRKNM6KIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 3,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 163,
-      "topics": [
-        "Android",
-        "Chrome Extensions",
-        "Design Tools",
-        "Open Source",
-        "GitHub",
-        "Wallpaper"
-      ],
-      "buckets": [
-        "developer",
-        "design"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "WorkNXL",
-      "tagline": "AI-Powered Recruitment Software & ATS",
-      "summaryZh": "AI驱动的招聘软件与ATS",
-      "descriptionZh": "WorkNXL 是一款 AI 驱动的招聘软件和 ATS，面向初创公司、小型企业和招聘机构。使用 AI 撰写职位描述，一键发布到多个招聘平台，并通过专属招聘页面而非电子邮件收集申请。AI 解析简历并将其与你的要求匹配，帮助筛选候选人，并建议面试问题。通过 Google Calendar 安排面试，并在你的网站上添加招聘页面。套餐每月 12 美元起，提供一个月免费试用。",
-      "description": "WorkNXL is AI-powered recruitment software and an ATS for startups, small businesses and recruitment agencies. Write job descriptions with AI, publish to multiple job platforms in one click, and collect applications on a dedicated job page instead of email. AI parses and matches resumes to your requirements, helps you shortlist, and suggests interview questions. Schedule interviews with Google Calendar and add a careers page to your website. Plans start at $12/month with a one-month free trial.",
-      "thumbnail": "https://ph-files.imgix.net/2451486b-fc93-471c-9855-9917c11d5a36.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/091aee50-6416-4921-92b8-51b7ca477d95.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/worknxl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/LSCEMFEG2C5SI4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 2,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 200,
-      "topics": [
-        "Hiring",
-        "Artificial Intelligence",
-        "Human Resources"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "Songstead",
-      "tagline": "Home for your song library, always synced on any device",
-      "summaryZh": "你的歌曲库之家，随时在所有设备上同步",
-      "descriptionZh": "所有和弦谱和演出曲目集于一处，为乐队、团队、录音室和独立音乐人打造。Songstead让你的音乐人生活更简单。如果你之前用的是纸质活页夹，你会喜欢上乐谱的全面数字化转型。如果你之前用的是其他应用，你会喜欢上摆脱那些漏洞和在设备或乐队成员间分享时的同步烦恼。免费方案提供无限歌曲。如果你是专业人士需要更多功能，付费方案价格低廉且功能齐全。",
-      "description": "Every chord chart and setlist in one place, for bands, teams, studios, and solo musicians. Songstead makes your life as a musician simpler. If you're coming from a paper binder, you'll enjoy a complete digital transformation of your charts. If you're coming from another app, you'll enjoy being free from the bugs and syncing headaches as you try to share between devices or bandmates. The free plan offers unlimited songs. If you're a pro and need more, paid plans are cheap and full-featured.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/09f0f0f9-d239-4a64-8002-fa8f4c4ec357/8d34c5c5b552c580b9b6fac30b66c7cafbfb0fdb90468bf72a21cba8083f26be.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/5e5a38a5-65af-4ead-b087-2cc4fb21df06/346d92c99e6e7d9f8323191ee521ca3b2c7129dcf42cf622ffca3cd1745347eb.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/songstead?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/2MBMERUFQBFO5I?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 2,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 220,
-      "topics": [
-        "Android",
-        "iPad",
-        "Productivity",
-        "Music"
+        "Travel"
       ],
       "buckets": [
         "productivity"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "LabTools",
-      "tagline": "Turn lab data into figures and papers in one app",
-      "summaryZh": "在一个应用中，将实验室数据转化为图表和论文。",
-      "descriptionZh": "导入CSV或Excel文件，运行统计分析，将结果转化为可直接发表的图表和多面板图。LabTools在共享研究中整合分析、电子实验记录、实验方案和论文写作，使每个图表背后的数据始终与研究工作相伴。桌面应用支持Windows、macOS和Linux。所有功能在免费方案中均可使用，付费选项提供更多云存储空间。",
-      "description": "Import a CSV or Excel file, run statistics, and turn your results into publication-ready plots and multi-panel figures. LabTools brings analysis, electronic lab notebooks, protocols, and manuscript writing together in shared studies, so the data behind each figure stays with the work. The desktop app runs on Windows, macOS, and Linux. Every feature is available on the free plan, with paid options for more cloud storage.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a2f2973a-b93e-49cf-9997-cdb57ea244cd/efbb7aa1d154aeeb5bb6a3bfd8665001986a55d97fced32621abdc5be706b0f8.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/442d1ef3-8b06-4549-9486-5147cd90a226/0b257dda122323b4fce91ff9106225594e7da9420c19b91bfcbedec90f42b4b8.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/labtools?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/SFFL6QX52K2U2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "name": "Tap2Cal",
+      "tagline": "Share one link, everyone taps it into their own calendar",
+      "summaryZh": "分享一个链接，大家点进去就能添加到自己的日历里",
+      "descriptionZh": "创建一个活动，分享一个链接。任何打开链接的人都能一键将活动添加到 Google Calendar、Apple Calendar、Outlook 或其他日历。访客无需安装应用，也无需注册账号。你可以自定义链接、停用之前的链接、添加宣传图，并查看谁接受或拒绝了邀请。此外还提供 MCP 服务器，你可以让 AI 助手为你生成链接：说明活动内容，即可获得一个可分享的链接。",
+      "description": "Create an event, share one link. Whoever opens it adds the event to Google Calendar, Apple Calendar, Outlook or any other calendar with one tap. No app to install and no account for your guests. Pick your own link, switch earlier links off, add a flyer and see who accepted or declined. There is also an MCP server, so you can ask an AI assistant to make the link for you: say what the event is and get back a link you can share.",
+      "thumbnail": "https://ph-files.imgix.net/07e66a55-18d6-459d-b68d-bc33149535fb.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/fc5633ad-bc41-4340-ba0a-3e999174f2b4/c2d7b4708b332b4fd0c67b43dbda77d7890b3bacabba98967c292f77f4380f9c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tap2cal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UEBUSUDZNORWET?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
       "votes": 2,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 242,
+      "rank": 175,
       "topics": [
         "Productivity",
-        "Science",
-        "Data Visualization"
+        "Events",
+        "Calendar"
       ],
       "buckets": [
         "productivity"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "Escadre",
-      "tagline": "Run several coding agents visually, and check their work",
-      "summaryZh": "可视化运行多个编码代理，并检查它们的工作",
-      "descriptionZh": "Escadre 是一款可视化 Mac 应用，可同时运行多个编码代理：Claude Code、Codex 和 Mistral Vibe，并排使用你自己的账户。每个功能都有独立的代理、分支和拉取请求，你可以在一个屏幕上查看所有内容，而无需在多个终端之间来回切换。当代理完成任务后，Escadre 会将你的请求与其实际执行结果并列展示，用直白的语言说明哪些是多余的、哪些是缺失的，并在结果符合要求之前暂不放行。面向 Apple 芯片 Mac 的免费测试版。",
-      "description": "Escadre is a visual Mac app for running several coding agents at once: Claude Code, Codex and Mistral Vibe, side by side, on your own accounts. Each feature gets its own agent, branch and pull request, and you see them all on one screen instead of juggling terminals. When an agent is done, Escadre puts your request next to what it did, says in plain words what's extra or missing, and holds the release until it matches. Free beta for macOS on Apple silicon.",
-      "thumbnail": "https://ph-files.imgix.net/7a367e10-78e0-40d7-8084-0b68b801bab4.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/4441c3ae-8e25-41ff-881e-3c54dfb35d98/b920a0194ece7f6119278637d53596bafeb02c58ff0ff60a99a1665bec21179d.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/escadre?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/BW7NO36NLHPJYK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "name": "Timers & Alarms",
+      "tagline": "Multiple timers for iPhone, iPad and now Apple Watch",
+      "summaryZh": "iPhone、iPad 和现在的 Apple Watch 均支持多个计时器",
+      "descriptionZh": "同时运行多个命名计时器，支持 HIIT、Tabata 和番茄工作法的间隔计时、闹钟和秒表。计时器会显示在锁定屏幕和灵动岛中，通过 iCloud 同步，现在还可在 Apple Watch 上运行。免费、无广告、无跟踪、无需账户。",
+      "description": "Run several named timers at once, with intervals for HIIT, Tabata and Pomodoro, alarms and a stopwatch. Timers show on the Lock Screen and in the Dynamic Island, sync through iCloud and now run on Apple Watch. Free, no ads, no tracking, no account.",
+      "thumbnail": "https://ph-files.imgix.net/23c58554-e773-4dda-a8af-e3be2bee2094.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ef410f13-7785-4a3b-9fcf-1d8701467891/58b9ddbee004a6ef93e9a283873b30afe7671d3e366220ed732382bf9ffe6b7f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/timers-alarms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EFQZKJPI24IAF6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
       "votes": 2,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 242,
+      "rank": 175,
+      "topics": [
+        "Apple Watch",
+        "Health & Fitness",
+        "Productivity"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Open Domain Check",
+      "tagline": "Free domain security check: see what your domain exposes",
+      "summaryZh": "免费域名安全检查：查看你的域名暴露了什么",
+      "descriptionZh": "Open Domain Check 是 Calam Consultancy 推出的一款免费外部攻击面分析工具。它展示域名向互联网暴露的内容及其配置方式，并附有每项观察结果的证据。",
+      "description": "Open Domain Check is a free external attack surface analysis tool by Calam Consultancy. It shows what a domain exposes to the internet and how it is configured, with the evidence for each observation.",
+      "thumbnail": "https://ph-files.imgix.net/50186e34-543a-4179-ac2a-c3fb23e3bd8b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4fb40b82-1130-49a4-abfb-70a7728ea050.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/open-domain-check?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6P72SVHPSHCE7Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 175,
+      "topics": [
+        "Developer Tools",
+        "Security"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "LiquidMail",
+      "tagline": "Native Mac mail that separates people from noise",
+      "summaryZh": "原生 Mac 邮件，将人与噪音分离",
+      "descriptionZh": "LiquidMail 是一款适用于 macOS 26 的原生邮件客户端。Today 视图显示当前需要你处理的事项，Quiet 将新闻简报和自动通知归入独立视图，Files 汇集你的附件。它支持 Gmail、iCloud Mail、Infomaniak 以及任何 IMAP 账户。凭据保存在 macOS 钥匙串中，邮件直接在你的 Mac 与邮件服务商之间传输。单个账户免费。Premium 增加多账户、Quiet、Files 以及一个可选的本地 MCP 服务器，供 AI 代理使用。",
+      "description": "LiquidMail is a native mail client for macOS 26. Today shows what needs you now, Quiet keeps newsletters and automated notifications in their own view, and Files gathers your attachments. It works with Gmail, iCloud Mail, Infomaniak and any IMAP account. Credentials stay in the macOS Keychain and mail goes straight between your Mac and your provider. Free for one account. Premium adds multiple accounts, Quiet, Files and an optional local MCP server for AI agents.",
+      "thumbnail": "https://ph-files.imgix.net/10b87b9b-ea86-41e2-b94e-1aec4826e8a2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/0ed7c812-66ae-4f8a-9258-4ad97ca9fce0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/liquidmail?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DKCDBUIAXQ5U72?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 175,
       "topics": [
         "Mac",
-        "Developer Tools",
-        "Artificial Intelligence"
+        "Email",
+        "Productivity"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Sokki",
+      "tagline": "Meeting notes without a bot. Local, free, open source",
+      "summaryZh": "无需机器人参与会议记录。本地、免费、开源",
+      "descriptionZh": "Sokki 在你的 Mac 上记录会议笔记。无需机器人加入：Sokki 可在会议聊天中发布简短通知，并通过你自己的邮箱将摘要发送给发言者。还支持在任何应用中进行听写。免费、开源、无需账户。",
+      "description": "Sokki writes your meeting notes on your Mac. No bot joins: Sokki can post a short notice in the meeting chat and mails the summary to those who spoke, from your own mailbox. Dictation in any app, too. Free, open source, no account.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/ee847fb6-41c4-438c-b880-08a397a786fc/692648e74570510845f745bf8e431dc2bfba0bf8f450d42cbd74b374dee7ca22.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/bed518d0-1aa4-44d7-99db-38747ac0f12e/0fa031fead03de9f13e18969201d8dc91193dac2f18f3106629fff1ad719fb89.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sokki?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WLSVQDRKH55YSL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 175,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "Meetings",
+        "GitHub"
       ],
       "buckets": [
         "ai",
         "developer"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "ShortDramaDB",
-      "tagline": "Find where to watch any short drama, across every app",
-      "summaryZh": "查找在任何应用上观看任何短剧的途径",
-      "descriptionZh": "ShortDramaDB 是一个免费的短剧目录，让你不必再逐个打开应用去找剧。你可以按题材、情绪或平台搜索，查看某部剧在哪个应用上线，并直接从剧集页面打开；还能浏览演员页面并关注喜欢的演员。会员通过编辑来维护数据的准确性。此外还提供公共 API 和面向 AI 助手的 MCP 服务器。",
-      "description": "ShortDramaDB is a free catalogue of short dramas, so you no longer have to open app after app to find one. Search by trope, mood or platform, see which app has a drama and open it straight from its page, browse cast pages and follow your favorite actors. Members keep the data correct by editing it. There is also a public API and an MCP server for AI assistants.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/15cd2718-cd2a-4f6b-9ae4-e1772e07fa80/f681bf587eb5dc045b63e3d022275f2dcdb81b6a2fcf185d8b55dda0ae4d1fd3.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/e18ecc5e-1fc4-45ae-b2e0-27db906d9efc/55708d8712b090ba3523badcd7da661a4e8fa287b4fab9beae5bd10798987b50.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/shortdramadb?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/PTTIQHPX6U7ZD3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 2,
+      "name": "Salt Badger",
+      "tagline": "Flat-fee rental management",
+      "summaryZh": "固定费用租赁管理",
+      "descriptionZh": "Salt Badger 帮助房东以固定月费管理单户出租房。我们发布房源、筛选申请人、收取租金，并全天候受理维修请求。出现维修时，我们与供应商协调并取得估价供你审批。由你决定谁租你的房子，以及哪些维修继续进行。",
+      "description": "Salt Badger helps landlords manage single-family rentals for a flat monthly fee. We list your rental, screen applicants, collect rent, and take repair requests around the clock. When a repair comes up, we coordinate with the vendor and get an estimate for your approval. You decide who rents your house and which repairs move forward.",
+      "thumbnail": "https://ph-files.imgix.net/57b075b3-d5e3-454f-9d24-f568bb403a69.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/251a3b73-b719-4e7d-a012-88eb9e1f6cc7/97d4ad5e732f26b713918935d09d61d15ebeee0f631f6e79cd631976d10c140e.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/salt-badger?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/426GJHWENL7EWC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 242,
+      "rank": 559,
       "topics": [
-        "Movies",
+        "Task Management",
+        "Home services"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "LemonClerk",
+      "tagline": "Friendly 24/7 AI refunds & claims clerk for D2C brands",
+      "summaryZh": "为D2C品牌提供友好的全天候AI退款与索赔专员",
+      "descriptionZh": "为D2C品牌提供全天候友好型AI退款与索赔专员。0.3秒内拦截AI生成/翻拍照片，消耗0积分。支持11种原生UI语言（含印地语हिन्दी）和11种货币（含印度卢比₹），以及90多种聊天语言（翻译免费）。店铺隔离学习（0%混合），5层雷达实时捕捉并防止付款及多币种金额错误。确定性2页SHA-256 PDF，直接商户付款（零托管），3分钟零代码设置。5个免费案例（无需信用卡）-> 每月29美元。",
+      "description": "Friendly 24/7 AI refunds & claims clerk for D2C brands. Blocks AI/recaptured photos in 0.3s at 0 credits. Supports 11 native UI languages (incl. Hindi हिन्दी) & 11 currencies (incl. INR ₹) + 90+ chat languages ($0 translation). Store-isolated learning (0% mix) + 5-layer radar catches and prevents payout & multi-currency amount errors in real time. Deterministic 2-page SHA-256 PDF, Direct Merchant Payouts (zero escrow), 3-min zero-code setup. 5 free cases (no card) -> $29/mo.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8c3b0f9f-892c-4f6a-b688-c99e0582184a/9adeb544c440652af8d430cd914cd061405736576fa5888fd07fe3c917f6c071.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/8e59c391-30c5-4696-9211-32fbfff18099/c8bff9a63ff88abdd3984203b43420e428a441f0a1938c9e4d979ccec439955c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/lemonclerk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PFADM2YR5FD725?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "E-Commerce"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Suspiro",
+      "tagline": "Talk to the people you miss, in their voice",
+      "summaryZh": "以他们的声音，与你思念的人交谈",
+      "descriptionZh": "Suspiro 将 WhatsApp 聊天、语音消息和文字转化为一个 AI 克隆，你可以实时发消息和通话。它按照他们的写作方式书写，声音像他们，并记住每一次对话。用它来让所爱之人的声音和故事触手可及，或创建你自己的克隆。默认私密，不使用录音训练 AI，免费开始。",
+      "description": "Suspiro turns WhatsApp chats, voice notes and writing into an AI clone you can text and call in real time. It writes the way they wrote, sounds like them, and remembers every conversation. Use it to keep a loved one's voice and stories within reach, or to create a clone of yourself. Private by default, no recordings used to train AI, free to start.",
+      "thumbnail": "https://ph-files.imgix.net/e1761d18-919c-4225-bbcc-20ec2da797f7.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0ddd3b8f-728b-4f9c-beb9-318f93e295d3/d092d5adf1882d9c71f84a08db165a58005431b3dc942279f94351abc721a552.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/suspiro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/F3S4ODAVZAMDIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "CalTody",
+      "tagline": "Smart scheduling, team routing and HD video meetings.",
+      "summaryZh": "智能日程安排、团队路由和高清视频会议。",
+      "descriptionZh": "CalTody 是一个集日程安排、视频和创作者变现于一体的平台。可分享时区准确的预约链接，通过轮询分配团队通话，使用内置高清视频会议和协作白板，并通过 CalTody Pay by Whop（pay.caltody.com）接受付费预约，支持 15 分钟时段锁定和零前置 KYC。包含 AI 日程助手，并原生支持 MCP，适用于 Claude、Cursor 和 AI 代理。",
+      "description": "CalTody is an all-in-one scheduling, video, and creator monetization platform. Share timezone-accurate booking links, route team calls with round-robin, host built-in HD video meetings with collaborative whiteboards, and accept paid bookings via CalTody Pay by Whop (pay.caltody.com) with 15-minute slot locks and zero upfront KYC. Includes an AI scheduling assistant and native MCP support for Claude, Cursor, and AI agents.",
+      "thumbnail": "https://ph-files.imgix.net/88d704b5-15a7-4f63-8562-1cff8c70bd0c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/29f7230c-ab2f-458c-94ba-b5f2ae598fa6/27c6e825b49678a76d6b9b6c322bbc5fcff1746c1f8830e4d1da8c043e68fe6d.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/caltody?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FAMKHOWA5FYJQU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "Productivity",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "RitmoWorks",
+      "tagline": "Freedom. Endless instrumental radios, no ads, no vocals.",
+      "summaryZh": "自由。无尽的器乐电台，无广告，无人声。",
+      "descriptionZh": "2800多个由AI生成、经我们调校的器乐电台。选一个，按下播放，就不会停。适合工作、学习、阅读或放慢节奏时收听，当寂静太安静、歌词又让你分心。无广告、无人声、无语言。现已在网页、App Store和Google Play免费提供。",
+      "description": "2800+ instrumental music radios made with AI, shaped by us. Pick one, press play, and it doesn't stop. For working, studying, reading or slowing down, when silence is too quiet and lyrics pull you away. No ads, no vocals, no language. Free right now, on the web, App Store and Google Play.",
+      "thumbnail": "https://ph-files.imgix.net/5fd40f14-db60-4574-bccd-8bacfc1d0f07.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/b7ee3625-f203-41dc-a389-e79e12171af5/c74b4fa7590c599bf17472754327465fc0e06576f5b762f1ca90fb61fa7ebda4.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ritmoworks?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MENUICCLXXVBES?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "Music",
+        "Artificial Intelligence",
         "Entertainment"
       ],
       "buckets": [
         "ai"
       ],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "Shloka: Gita Verse Feed",
-      "tagline": "Swipe through all 701 Bhagavad Gita verses",
-      "summaryZh": "滑动浏览《薄伽梵歌》全部701节经文",
-      "descriptionZh": "Shloka 是一款《薄伽梵歌》逐节阅读器：滑动浏览全部 701 节经文，每屏一节，梵文对照 Annie Besant 1922 年公有领域英译本。喜欢某节经文可收藏，添加仅保存在设备上的私密笔记，或将其转为可分享的图片卡片。可按译文或梵文搜索，也可跳转至某一章。无需账户，不同步：你收藏、笔记或保存的一切仅存于你的手机。免费下载，无广告。",
-      "description": "Shloka is a verse-by-verse reader for the Bhagavad Gita: swipe through all 701 verses, one per screen, Sanskrit alongside Annie Besant's public-domain 1922 English translation. Like a verse to keep it, add a private note that stays on your device, or turn it into a shareable image card. Search by translation or Sanskrit, or jump to a chapter. No account and no sync: everything you like, note or keep lives only on your phone. Free to download, no ads.",
-      "thumbnail": "https://ph-files.imgix.net/caa8b1d1-4983-4abb-9c62-f4a69500ec31.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/286664dc-5817-4772-9272-830393fb71d2.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/shloka-gita-verse-feed?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/UXFBAOQXCAEM6L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 4,
+      "name": "Interdental",
+      "tagline": "Track every interdental brush size, gap by gap",
+      "summaryZh": "逐隙追踪每一款牙缝刷的尺寸",
+      "descriptionZh": "是否觉得难以记住哪个牙缝该用哪种尺寸的牙间刷？Interdental 能为每个牙缝追踪合适的牙间刷——适合全家人使用。您的个性化牙缝地图——在一张简单的地图上查看牙齿间的每个缝隙。每个缝隙显示您所用牙间刷品牌的颜色和尺寸，让您始终清楚该用哪支刷。家庭档案——为每位家庭成员创建档案。每个人都有自己的口腔地图、牙间刷品牌和清洁记录。",
+      "description": "Find it difficult to keep track of which size interdental brush to use in which gap? Interdental tracks the right interdental brush for every gap — for your whole family. YOUR PERSONAL GAP MAP - See every space between your teeth on a simple map. Each gap shows your brush brand's colour and size, so you always know which brush to use. FAMILY PROFILES - Create a profile for each family member. Everyone gets their own mouth map, brush brand, and cleaning history.",
+      "thumbnail": "https://ph-files.imgix.net/d2c54fe9-10b1-4e84-9ae0-b50f75232574.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4d47ef31-0667-4cf7-a335-c316eadb78a5.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/interdental?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZTOQCUZONVOFVK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 99,
+      "rank": 91,
+      "topics": [
+        "Health & Fitness"
+      ],
+      "buckets": [],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Ayah: Daily Quran Reader",
+      "tagline": "Read the Quran one ayah at a time, no account needed",
+      "summaryZh": "逐节阅读《古兰经》，无需账户",
+      "descriptionZh": "Ayah 是一种平静、专注的《古兰经》阅读方式，一次一节。可以按经典顺序通读，也可以通过搜索跳转到任意一章。每节经文都显示阿拉伯文，并配有清晰的英文译文（M. M. Pickthall，1930 年，公有领域）。轻点一节经文，即可结合上下文研读并写下私密笔记。收藏打动你的经文，调整文字大小，分享经文。阅读可离线进行，无需账户、无需登录、无广告。免费下载。",
+      "description": "Ayah is a calm, focused way to read the Quran, one ayah at a time. Read straight through in canonical order, or jump to any surah with search. Every verse shows Arabic alongside a clear English translation (M. M. Pickthall, 1930, public domain). Tap a verse to study it in context and write a private note. Keep verses that move you, adjust text size, share a verse. Reading works offline, no account, no sign-in, no ads. Free to download.",
+      "thumbnail": "https://ph-files.imgix.net/c95b2b4a-8666-465e-9d17-01316575166c.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/75101c90-6bfd-4c3b-909b-64fbd64b768e.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ayah-daily-quran-reader?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EA6EQG6UQCQVDN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 91,
       "topics": [
         "iOS",
         "Lifestyle",
         "Spirituality"
       ],
       "buckets": [],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "Aleph: Hebrew & Greek Bible",
-      "tagline": "Read the Hebrew and Greek Bible word by word",
-      "summaryZh": "逐词阅读希伯来文和希腊文圣经",
-      "descriptionZh": "离线阅读希伯来文和希腊文圣经，逐词对照，配有词典（BDB、Abbott-Smith）、语法解析、音频和间隔重复词汇。免费，无需账户，无广告。适用于 iOS 和 Android。",
-      "description": "Read the Hebrew and Greek Bible offline, word by word, with lexicons (BDB, Abbott-Smith), parsing, audio and spaced-repetition vocabulary. Free, with no account and no ads. Available on iOS and Android.",
-      "thumbnail": "https://ph-files.imgix.net/b9313d25-66b5-407c-9159-8d86c678708a.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/2eae5770-1653-407e-ad49-a72b598ff745.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/aleph-hebrew-greek-bible?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/TDUOTNVDBG5SKW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 3,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 163,
-      "topics": [
-        "Android",
-        "Education",
-        "Languages",
-        "Books"
-      ],
-      "buckets": [],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
-    },
-    {
-      "name": "Budgy",
-      "tagline": "Compare letting agents near you, like for like, inc VAT",
-      "summaryZh": "比较你附近的房屋中介，同类对比，含增值税",
-      "descriptionZh": "Budgy向英格兰的私人房东展示附近租赁代理的收费，同类服务含增值税对比。输入您的房产地址，即可查看当地代理在租客寻找、租金收取和全面管理方面的费用，以及一年的总成本。随后我们可以代表您向代理询价，或为您引荐您选中的代理。未经您同意，任何信息都不会发送给代理。代理向Budgy支付营销费。房东无需付费，且这不会影响您的报告。",
-      "description": "Budgy shows private landlords in England what letting agents near you charge, like for like, inc VAT. Enter your property address to see local agents' fees for tenant find, rent collection and full management, plus the all-in cost a year. We can then ask agents for quotes on your behalf, or introduce you to the ones you pick. Nothing goes to an agent without your sign-off. Agents pay Budgy a marketing fee. Landlords never pay, and it doesn't change your report.",
-      "thumbnail": "https://ph-files.imgix.net/28fad78a-3021-4e09-a254-5ef3ecf37601.svg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/de4a5271-eae0-4c54-b624-e8dc87c2547c.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/budgy-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/I6MVZOKDEDFC5Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "name": "CityDiscoverGuide",
+      "tagline": "Discover, compare and explore 34,000+ American cities",
+      "summaryZh": "发现、比较并探索34,000多座美国城市",
+      "descriptionZh": "CityDiscoverGuide 是一个以家庭为先的城市情报与搬迁平台，覆盖 34,000 多个美国社区。探索街区、比较城市、了解住房成本、学校、本地商家、活动和景点。无论您是搬迁、购房、规划退休，还是探索新的目的地，CityDiscoverGuide 都将重要的社区信息汇聚于一个强大的平台。",
+      "description": "CityDiscoverGuide is a family-first city intelligence and relocation platform covering 34,000+ American communities. Discover neighborhoods, compare cities, explore housing costs, schools, local businesses, events and attractions. Whether you're moving, buying a home, planning retirement or exploring new destinations, CityDiscoverGuide brings essential community information together in one powerful platform.",
+      "thumbnail": "https://ph-files.imgix.net/76e15063-af36-4b6f-b5b5-fa40e3612d3c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7e54b394-00d2-4993-b3ad-d72fdf4c8552.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/citydiscoverguide?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EVYZJST23RUI6L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
       "votes": 2,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 242,
+      "rank": 175,
       "topics": [
-        "Tech",
-        "Finance"
+        "Home",
+        "Travel",
+        "Data & Analytics"
       ],
       "buckets": [],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     },
     {
-      "name": "PoemShip: Poems by Mood",
-      "tagline": "Poetry instead of brain rot. A feed with a destination.",
-      "summaryZh": "以诗代替脑腐。一个有目的地的信息流。",
-      "descriptionZh": "两种情绪之间的诗歌流：你当前的情绪，以及你从八种情绪中选择的一种。Flow 将诗歌从一种情绪过渡到另一种，并根据你的反馈进行调整。智能搜索为你描述的感受找到诗歌，并解释每首选择的原因。",
-      "description": "A poetry feed between two moods: the one you're in and one of eight you pick. Flow sequences poems from one to the other, adapting to your feedback. Smart Search finds poems for a feeling you describe and explains each pick.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/ce97ad38-da42-4280-9aaa-b714fd812d27/e4c7a2517157bc49d834f2ca6c060880e4fb0d5e92dc81b359b690da80d4fe03.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/7aaad162-6b3a-45e1-855d-10abde72a15b/c7fb88d8ad2c562032e83a8fce9e76fa2e7313a726a22c8f7120e3fecb42762b.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/poemship-poems-by-mood?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/GF542TPVTMMKNM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 2,
+      "name": "Lyrii",
+      "tagline": "Post a song with the lyric that hits you",
+      "summaryZh": "发布一首歌词触动你的歌",
+      "descriptionZh": "Lyrii 是一款音乐社交应用，你可以发布一首歌，并附上最打动你的那句歌词。点开帖子即可播放，跟随同步歌词一起唱。发起 Jam 实时一起听，把常听歌曲留在个人主页，将发现收藏到音乐库和播放列表。iPhone 上免费公测，支持 Apple Music。Android 和 Spotify 版本即将推出。",
+      "description": "Lyrii is a music social app where you post a song with the one lyric that hits you. Tap a post to play it and sing along with synced lyrics. Start a Jam to listen together live, keep your On Repeat songs on your profile, and save finds to your library and playlists. Free public beta on iPhone with Apple Music. Android and Spotify are next.",
+      "thumbnail": "https://ph-files.imgix.net/080d7b6b-61c0-407a-8c67-9b2c284f1d86.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/eb1bc628-aede-424b-a623-803ad0f8da3e/d169abb3430c52278ff88c48ac8653fb7fac075a47ccef6055ecb917ac0100e2.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/lyrii?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6ZH3RIBWHOJLDK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 242,
+      "rank": 559,
       "topics": [
-        "Android",
         "iOS",
-        "Books"
+        "Music",
+        "Social Network"
       ],
       "buckets": [],
-      "date": "2026-12-09",
-      "productHuntDate": "2026-12-08",
-      "lastUpdated": "2026-12-10T00:00:05.651Z"
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "StealthVPN",
+      "tagline": "Compare VPN renewal prices, logs and ownership",
+      "summaryZh": "比较VPN续费价格、日志和所有权",
+      "descriptionZh": "StealthVPN 对比 10 家 VPN 服务商，比较实际支付费用（入门价、预付账单和续费）、设备数量限制、各服务商的日志记录内容、所有权归属以及有记录的法律案件。Metascores 综合 28 份已发布评测的评分，调查将日志记录声明追溯至法庭记录，指南则解释隐蔽（混淆）VPN 模式及免费开源选项。所有说法均有来源；该网站不声称进行过实际测试。",
+      "description": "StealthVPN compares 10 VPN providers on what you actually pay (intro price, upfront bill and renewal), device limits, what each one logs, who owns it and the legal cases on record. Metascores combine 28 published review ratings, investigations follow logging claims into court records, and guides explain stealth (obfuscated) VPN modes and free open-source options. Every claim is sourced; the site does not claim hands-on tests.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f0cdf179-8901-46e6-b0ee-1d85006a7a05/0a76692d71d087cb65c27902ddc5439ef55a2f70453b0d1d961c9a4e9aecdc74.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0f4ad6ce-be60-4a28-991b-c94958eb1f0a/979bc64c042182568f01d536229668bd506d1fcbc437b9522534ad9c7666f2c6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/stealthvpn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/JUZXBWWFERJ2ZD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "Privacy",
+        "VPN"
+      ],
+      "buckets": [],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
+    },
+    {
+      "name": "Cukkoo",
+      "tagline": "Alarm Clock App for Heavy Sleepers (No Snooze)",
+      "summaryZh": "适合沉睡者的闹钟应用（无贪睡功能）",
+      "descriptionZh": "Cukkoo 是一款面向沉睡者的 Android 闹钟应用。它在响铃前会自我锁定，直到你完成一个真正的唤醒任务才会停止——没有小睡，没有关闭。",
+      "description": "Cukkoo is an Android alarm clock app for heavy sleepers. It locks itself before it rings and won't stop until you complete a real wake-up mission — no snooze, no dismiss.",
+      "thumbnail": "https://ph-files.imgix.net/9a7a6ab6-93bd-40bf-86cf-557bf4e7c893.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/f73884a4-413a-4766-8d1d-cd56464c55c6/9fcc80936833cc0722937f76004351e954f545d5e609e3fb149010c6b99339fc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/cukkoo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CWE46OWX2FRIDT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 559,
+      "topics": [
+        "Android",
+        "iOS"
+      ],
+      "buckets": [],
+      "date": "2026-12-10",
+      "productHuntDate": "2026-12-09",
+      "lastUpdated": "2026-12-11T02:31:29.732Z"
     }
   ]
 }
