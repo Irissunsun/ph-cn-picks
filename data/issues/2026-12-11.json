@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "date": "2026-12-11",
+    "productHuntDate": "2026-12-10",
+    "lastUpdated": "2026-12-12T02:23:10.760Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "11",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Bond",
+      "tagline": "The AI manager for your work",
+      "summaryZh": "你的工作AI管理者",
+      "descriptionZh": "再也不用担心工作中遗漏事情。Bond 会自动将你的电子邮件、Slack 消息和会议记录整合成一份按优先级排序的待办事项清单，并在全天持续自我更新。从为你准备会议，到起草跟进事项，再到将任务分派给 AI 代理或团队成员，Bond 帮你卸下管理工作带来的精神负担。",
+      "description": "Never worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. From preparing you for meetings to drafting follow-ups and delegating tasks to AI agents or team members, Bond takes the mental load of managing work off your plate.",
+      "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4dcdf059-c009-40b1-97f6-8b6bab55af54.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 537,
+      "comments": 44,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Email",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Kilo Desktop",
+      "tagline": "Run coding agents side by side in one window",
+      "summaryZh": "在一个窗口中并排运行多个编码代理",
+      "descriptionZh": "每月处理超过10万亿token的智能体，现已推出面向代码和数据的桌面应用。500多个模型按供应商费率提供，或选择一个在你的笔记本电脑上运行。此外，还可原生访问Anaconda经过审核的19,000个软件包和模型目录。",
+      "description": "The agent behind 10T+ tokens a month, now a desktop app for code and data. 500+ models at provider rates, or one running on your laptop. Plus, native access to Anaconda's 19,000 vetted packages and model catalog.",
+      "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e8276d4d-a863-49f7-ab1a-411002b64374/2ac43c389dcc98cb645b2106bbff64d7587b96413ea2afe38f444f038f62855c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CSKUZKRD7DA4VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 448,
+      "comments": 97,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "AI Search Console by Writesonic",
+      "tagline": "Search Console for ChatGPT: from mention to conversion",
+      "summaryZh": "ChatGPT 的 Search Console：从提及到转化",
+      "descriptionZh": "可见度固然好，转化才带来收入。AI Search Console 将你在 ChatGPT 中的提及和来自 Business Hub 的点击，与 Writesonic AI 可见度并列展示，再追踪到 GA4 访问和转化。一个漏斗，适用于所有 Writesonic 方案。",
+      "description": "Visibility is nice. Conversions pay the bills. AI Search Console puts your ChatGPT mentions and clicks from Business Hub next to your Writesonic AI visibility, then follows them to GA4 visits and conversions. One funnel, on every Writesonic plan.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/21ef8836-81c2-4533-b120-62799ab600cd/962019dc34147ac1dba619fc8f578c10ca9753b962fd9cbccf63601958fe6076.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PDVM74DG3FRKBD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 223,
+      "comments": 45,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Analytics",
+        "Marketing",
+        "SEO"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Ideogram 4.6 Dev",
+      "tagline": "Open-weights image editing model you can run on 24 GB",
+      "summaryZh": "可在24 GB显存上运行的开源权重图像编辑模型",
+      "descriptionZh": "Ideogram 4.6 Dev 是一个开放权重的 9.3B 参数图像编辑模型。用一句话描述修改内容，它就会在保持其余部分不变的情况下编辑图像。它还能根据文本生成最高 4096 x 4096 的图像。量化后的 fp8 和 nf4 版本可适配 24 GB GPU。年收入低于 100 万美元可免费自行运行；托管或 API 服务需另行协议。",
+      "description": "Ideogram 4.6 Dev is an open-weights, 9.3B-parameter image editing model. Describe a change in one sentence and it edits the image while keeping the rest as it was. It also generates images from text at up to 4096 x 4096. Quantized fp8 and nf4 versions fit on a 24 GB GPU. Free to run yourself if annual revenue is under US$1 million; hosted or API services need a separate agreement.",
+      "thumbnail": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4eb78eb8-e32e-47f5-b49f-aaf0ef817b42.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZJKZZBYMP3DGOS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 181,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Tavus PAL Portal",
+      "tagline": "In-person AI kiosk that talks, listens and takes orders",
+      "summaryZh": "现场AI自助终端，能对话、聆听并接受订单",
+      "descriptionZh": "PAL Portal 是 Tavus 推出的一款实体 AI 自助终端。一个可定制的 AI 角色会出现在 30 英寸透明触摸屏上，用 42 种以上语言与访客交谈，回答有关产品和政策的问题、接受订单并办理签到。定向麦克风和深度摄像头帮助它追踪正在说话的人。它可与任何销售点系统配合使用。未公布定价，Tavus 会在通话后报价。",
+      "description": "PAL Portal is an in-person AI kiosk from Tavus. A customizable AI character appears on a 30-inch transparent touchscreen and talks with guests in 42+ languages, answering questions from your products and policies, taking orders, and checking people in. Directional microphones and a depth camera help it follow who is speaking. It works with any point of sale. No pricing is published, and Tavus quotes after a call.",
+      "thumbnail": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/865be444-7037-4552-83d5-8e2a2981f268.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TQLWXKRD6ISJLJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 148,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Customer Communication",
+        "Hardware",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Encore",
+      "tagline": "Let your agent ship to production in your own cloud",
+      "summaryZh": "让你的智能体在你自己的云环境中部署到生产环境",
+      "descriptionZh": "面向同时部署到 AWS 和 GCP、希望快速推进又不失掌控力的团队。Encore 让你的编码代理用代码添加基础设施，在本地真实基础设施上测试，并部署到你自己的云，无需编写 Terraform。",
+      "description": "For teams shipping to AWS and GCP that want to move fast without losing control. Encore lets your coding agent add infrastructure in code, test it on real infrastructure locally, and deploy it to your own cloud, with no Terraform to write.",
+      "thumbnail": "https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4681644b-fa8e-4dd0-a3c0-d1a08fbb5cde.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3UUKJWTJ2WHWDM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 143,
+      "comments": 11,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Dotmail by OpenAI",
+      "tagline": "Give your ChatGPT agent its own email address",
+      "summaryZh": "给你的ChatGPT智能体一个专属邮箱地址",
+      "descriptionZh": "给你的 ChatGPT dot 分配一个专属电子邮箱地址。你可以委派任务、转发附件，或在邮件往来中抄送你的 AI 助手。你的 dot 能完成工作、回复对话，并主动向你发送更新——无需将你的收件箱连接到 ChatGPT。",
+      "description": "Give your ChatGPT dot its own email address. Delegate tasks, forward attachments, or CC your AI assistant on email threads. Your dot can do the work, reply to conversations, and proactively send you updates - without connecting your inbox to ChatGPT.",
+      "thumbnail": "https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7bf07b0d-bf4b-438a-8017-4894f5b7ac41.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SF4WFSCLZVSYMY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 126,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Email",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Gemini Minis",
+      "tagline": "An agent model built for privacy and teamwork",
+      "summaryZh": "为隐私和团队合作打造的代理模型",
+      "descriptionZh": "Google Workspace 中的 Minis 是为特定任务打造的专用 AI 代理，既可以为你个人私密工作（个人 minis），也可以与团队实时协作（团队 minis）。",
+      "description": "Minis in Google Workspace are specialized AI agents built for focused tasks, working either privately for you (personal minis) or alongside your team in real time (team minis).",
+      "thumbnail": "https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/6dff1179-d7f6-4b39-b53b-d907706075bb.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TOPENJGCLKDTB3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 114,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Task Management",
+        "Artificial Intelligence",
+        "Search"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Trunk Dynamic CI",
+      "tagline": "Only run the jobs you need",
+      "summaryZh": "只运行你需要的任务",
+      "descriptionZh": "动态 CI 在每次推送时决定哪些任务需要运行，哪些可以等到合并时再运行。",
+      "description": "Dynamic CI decides on every push which jobs need to run and which ones can wait until merge.",
+      "thumbnail": "https://ph-files.imgix.net/8efe3c74-2baa-412c-9156-cd7bb8da5557.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/65776584-2ea0-49be-8f8b-e1d3d5a49915.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/trunk-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RSCQM2K5EHSBCH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 113,
+      "comments": 27,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Smooth AI",
+      "tagline": "Real-time AI for global professionals",
+      "summaryZh": "为全球专业人士提供实时AI",
+      "descriptionZh": "Smooth AI 即时提升全球专业人士在会议中的沟通效率。获得 100 多家公司逾 20,000 名专业人士信赖，包括 Meta、Amazon、Netflix 和 MongoDB。可获最多 200 分钟免费时长，无需信用卡。",
+      "description": "Smooth AI instantly supercharges how global professionals communicate in meetings. Trusted by 20,000+ professionals across 100+ companies, including Meta, Amazon, Netflix, and MongoDB. Get up to 200 free minutes. No credit card required.",
+      "thumbnail": "https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/8771e4de-08c9-4ee6-8de5-1ea3222eb438/991516bf049b8acbfeb3d53dae59496698a8c63c4a8086fe4e1736c923c931ef.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/smooth-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WMUPSA3T7M3Z5S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 110,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Productivity",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "MiniMax Code",
+      "tagline": "Coding harness and desktop agent built for token efficiency",
+      "summaryZh": "为令牌效率而构建的编码框架和桌面代理",
+      "descriptionZh": "MiniMax Code 将 MIT 许可的终端工具链（CLI、SDK、ACP）与桌面和移动工作区结合。使用 MiniMax 套餐或你自己的 OpenAI、Anthropic 或 Gemini 密钥来运行编码、浏览器和媒体任务，同时降低 token 开销。",
+      "description": "MiniMax Code pairs an MIT-licensed terminal harness (CLI, SDKs, ACP) with a desktop and mobile workspace. Use a MiniMax plan or your own OpenAI, Anthropic, or Gemini keys to run coding, browser, and media tasks while cutting token overhead.",
+      "thumbnail": "https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/d111400f-a9d9-46c8-847e-34673326d92d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/minimax?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5MLXM3RVVFT65U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 108,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Funding Round Calculator by Mantle",
+      "tagline": "Model your next round in real time.",
+      "summaryZh": "实时模拟你的下一轮。",
+      "descriptionZh": "实时模拟你的下一轮定价融资。Round Calculator专为希望在同意条款清单前看清股权稀释的初创公司创始人打造，取代许多创始人目前手工搭建的电子表格。导入你的股权结构表，输入时即可看到备考数据更新，每个情景最多可比较五个方案。每个情景都会随输入实时重算，因此你带给投资人的数字都经过你亲自验证。",
+      "description": "Model your next priced round in real time. Built for startup founders who want to see dilution before they say yes to a term sheet, the Round Calculator replaces the hand-built spreadsheets many founders use today. Import your cap table, see the pro forma update as you type, and compare up to five options per scenario. Every scenario recalculates as you go, so the numbers you bring to investors are ones you have already tested.",
+      "thumbnail": "https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/3eb8022d-79b6-4341-81a1-9e48139481b2.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/withmantle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7NT4TN4GFTCWJI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 101,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 13,
+      "topics": [
+        "Venture Capital",
+        "SaaS",
+        "Fundraising"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Spark",
+      "tagline": "Visual library for Mac",
+      "summaryZh": "Mac视觉库",
+      "descriptionZh": "一款原生 Mac 应用，用于收藏你收集的图片、视频和链接。可从浏览器、X、Instagram、Pinterest 或 iPhone 保存，之后通过图片内容或颜色找到任何内容。文件保存在 Mac 上的一个文件夹中。一次性付费 29 美元。",
+      "description": "A native Mac app for the pictures, videos and links you collect. Save from your browser, X, Instagram, Pinterest or your iPhone, then find anything by what's in the picture or its colour. Files stay in a folder on your Mac. $29 once.",
+      "thumbnail": "https://ph-files.imgix.net/af8cee93-8f33-479b-b8d9-3e7995070b48.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/afd406bb-3e07-49cc-8085-c23c30c3e5da.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/V5XX773QWVVQ2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 99,
+      "comments": 17,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 14,
+      "topics": [
+        "Mac",
+        "Design Tools",
+        "Productivity"
+      ],
+      "buckets": [
+        "ai",
+        "productivity",
+        "design"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "precedent",
+      "tagline": "Stops AI coding agents giving up or claiming done unchecked",
+      "summaryZh": "阻止AI编码代理放弃或未经检查就声称完成",
+      "descriptionZh": "在代理放弃之前，先例会从你自己代理的历史中找到一次过去的成功，并连同它一起把放弃退回。在它声称完成之前，它会要求一次真正的检查。适用于 Claude Code、Codex CLI、Gemini CLI、OpenCode 和 GitHub Copilot CLI 的钩子；适用于 Cursor、Windsurf、VS Code 和 Claude Desktop 的 MCP 工具。免费，MIT 许可。",
+      "description": "Before an agent gives up, precedent finds a past success in your own agents' history and sends the give-up back with it. Before it claims done, it asks for a real check. Hooks for Claude Code, Codex CLI, Gemini CLI, OpenCode and GitHub Copilot CLI; MCP tools for Cursor, Windsurf, VS Code and Claude Desktop. Free, MIT.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c5a70845-f700-4b8e-9d09-6dbbb9f2db8f/2c9b32d3d7b76b822460bb8d3984761c0b1aa84b940d46f7a03a47c21dc87699.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/43171a6c-d4a2-4f64-ac22-9b21b1cb6737/ce2193595b786ce08862e03764c06edeacf7d1f54b6fb27b5a01ba36daa56870.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/precedent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/LUZRLX4GRTVZGM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 361,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Recipia",
+      "tagline": "Save recipes from TikTok, Instagram & YouTube. Free.",
+      "summaryZh": "从TikTok、Instagram和YouTube保存食谱。免费。",
+      "descriptionZh": "Recipia 是一个免费的在线笔记本，用于保存在社交媒体上找到的食谱。粘贴来自 TikTok、Instagram、YouTube、Facebook 或任何网站的链接：视频会直接在笔记本中播放。使用标签整理、组合筛选，并使用烹饪模式在烹饪时保持屏幕常亮。适用于任何手机或电脑，像应用一样安装，支持英语、法语和西班牙语。100% 永久免费。",
+      "description": "Recipia is a free online notebook for the recipes you find on social media. Paste a link from TikTok, Instagram, YouTube, Facebook or any website: the video plays right inside your notebook. Organize with tags, combine filters, and use cooking mode to keep your screen on while you cook. Works on any phone or computer, installs like an app, in English, French and Spanish. 100% free, forever.",
+      "thumbnail": "https://ph-files.imgix.net/f20ab480-f0ab-4d8a-bf22-12b0e246b38a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ed2ea936-f0d1-4b10-bfc0-fabe380eb968/b1973918b75ed32833e1892c6db44a12d04b33d46cac5d7f62cced4365ce8d32.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/recipia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EJREOYFGLO33DC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 361,
+      "topics": [
+        "Web App",
+        "Productivity",
+        "Food & Drink"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Ink",
+      "tagline": "Remove AI slop from text while keeping facts and meaning.",
+      "summaryZh": "去除文本中的AI冗余内容，同时保留事实和含义。",
+      "descriptionZh": "你的想法值得更好的表达，而不是AI生成的敷衍内容。Ink 会用清晰自然的语言重写邮件、帖子和报告，删去空话和套话，同时检查是否遗漏姓名、数字、日期、引语、引用和链接。你可以选择修改幅度并审阅编辑内容。可在网页端、iOS、ChatGPT 或 Claude 上使用 Ink。",
+      "description": "Your ideas deserve better than AI slop. Ink rewrites emails, posts and reports in clear, natural language, cutting filler and stock phrases while checking for missing names, numbers, dates, quotes, citations and links. Choose how much to change and review the edits. Use Ink on the web, iOS, ChatGPT or Claude.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/bf66a6a8-5137-4458-bd77-56966f4d47a8/b43f42d5dc1e5cf1b7a2d9cd05408df154f3ed86187a176d34e394de436e8077.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ink-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PWQJ43VJXJAZHI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 132,
+      "comments": 30,
+      "featured": true,
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "Writing"
+      ],
+      "buckets": [],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Kode",
+      "tagline": "2FA codes for iPhone, kept only in your own Keychain",
+      "summaryZh": "iPhone 的双重验证码，仅保存在你自己的钥匙串中",
+      "descriptionZh": "Kode 显示 Google、Microsoft、GitHub 以及所有使用身份验证器应用的服务的双重登录所需的 6 位登录验证码。扫描二维码、选择截图或输入密钥，然后轻点验证码即可复制。密钥仅保存在受 Face ID 保护的 iPhone 钥匙串中，如有需要可通过端到端加密的 iCloud 钥匙串同步。支持从 Google Authenticator、2FAS、Aegis 和 1Password 导入；可导出开放格式的加密备份。无网络、无账户、无广告。一次性付费 $1.99。",
+      "description": "Kode shows the 6-digit login codes for two-factor login on Google, Microsoft, GitHub and every service that uses an authenticator app. Scan the QR code, pick a screenshot or type the key, then tap a code to copy it. Secret keys live only in the iPhone Keychain behind Face ID, synced through end-to-end encrypted iCloud Keychain if you want. Import from Google Authenticator, 2FAS, Aegis and 1Password; export an encrypted backup in an open format. No network, no account, no ads. $1.99 once.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4cbefb1d-dd94-4ae2-8761-2f9836ec5ebe/b9ba5e0cb8bb41de68444f6cc14fee828b6966ded00dcadaa6c2eca655822451.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/03221196-a503-4371-b2c6-4c4ca1bb91c1/b19853f4de41d15b87b2bd6163fc34ffd94ee8883812422efe78c64fba59d07d.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kode-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WTBGHFHVBHFKI3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 73,
+      "topics": [
+        "iOS",
+        "Privacy",
+        "Security"
+      ],
+      "buckets": [],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Stichos: Daily Bible Reading",
+      "tagline": "One Bible passage a day on a 1,189-day reading plan",
+      "summaryZh": "每日读经计划，历时1189天，每天一段圣经经文",
+      "descriptionZh": "Stichos 是一款每日圣经阅读应用，围绕一个理念构建：每天读一段经文，而不是令人应接不暇的信息流。每天解锁一个 1,189 天计划中的下一步，使用 World English Bible，从约翰福音开始。无需账户、无需注册、无需同步。点击任意经文上的“研读”，即可查看其前后经文，以及关于该卷书的简短注释。收藏触动你的经文，添加私密笔记，跳转到 66 卷书中的任意一卷，或直接搜索。免费下载，无广告。",
+      "description": "Stichos is a daily Bible reading app built around one idea: read one passage a day, not an overwhelming feed. Each day unlocks the next step of a 1,189-day plan through the World English Bible, starting at John. No account, no sign-up, no sync. Tap Study on any verse to see the verse before and after it, plus a short note on the book. Keep verses that move you, add a private note, jump to any of the 66 books, or search directly. Free to download, no ads.",
+      "thumbnail": "https://ph-files.imgix.net/8f7c041b-9786-4147-902c-e94d3aa5ea73.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/5e2fb197-e6e8-4109-8080-cf1ad04d964f.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/stichos-daily-bible-reading?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/LARP7KRSC5MURK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 73,
+      "topics": [
+        "iOS",
+        "Lifestyle",
+        "Spirituality"
+      ],
+      "buckets": [],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Paid2Trade",
+      "tagline": "Compare futures prop firms by fees, drawdown and payouts",
+      "summaryZh": "比较期货自营交易公司的费用、回撤和出金。",
+      "descriptionZh": "Paid2Trade 对比 Tradeify、Topstep、My Funded Futures 和 FundedNext Futures 的期货自营交易公司评估，涵盖你支付的费用、账户可回撤的幅度以及获得出金前必须满足的条件。提供费用计算器、展示追踪限额如何变动的回撤回放、并排出金规则，以及针对美国应税账户的经纪商注册奖励单独对比。无需账户或经纪商连接。",
+      "description": "Paid2Trade compares futures prop firm evaluations from Tradeify, Topstep, My Funded Futures and FundedNext Futures on what you pay, how far an account can fall and what must happen before a payout. A fee calculator, a drawdown replay that shows how a trailing limit moves, payout rules side by side, and a separate comparison of broker sign-up bonuses for US taxable accounts. No account or broker connection.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/509b1310-1198-489a-badf-7369140f2d4d/4faac6d2f8fd6a4f41a7c718fb4c0ab9d47bb74da9eda1359ebae6ad9d3bdf1f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/dec1f0b5-3fb3-41aa-9746-b1f954afc53d/e8bf25b5ec9c15d78d1edde619516598c8f35d7b8842b4744350c6840a8a4d19.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/paid2trade?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ISUHQFA6FFZ3B2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 361,
+      "topics": [
+        "Fintech",
+        "Investing",
+        "Personal Finance"
+      ],
+      "buckets": [],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    },
+    {
+      "name": "Jason GTA 6 Guide",
+      "tagline": "Who Jason Duval is, and how he ties to Lucia",
+      "summaryZh": "杰森·杜瓦尔是谁，以及他与露西亚有何关联",
+      "descriptionZh": "关于《GTA 6》中杰森·杜瓦尔的简明指南：他作为陆军老兵在莱昂尼达群岛的背景、他的故事如何与露西亚·卡米诺斯产生关联、该角色的 credited 演员，以及每支预告片和 Rockstar 声明实际补充了哪些信息。猜测内容单独放在另一页面。",
+      "description": "A focused guide to Jason Duval in GTA 6: his background as an Army veteran in the Leonida Keys, how his story connects to Lucia Caminos, the actor credited for the role, and what each trailer and Rockstar statement actually adds. Speculation is kept on its own page.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d0c1018e-b221-4903-a1da-0736897e079d/064fe60c561a8a89646bbe3faf0a00f5ce5d25ad66fdcb84681e1132d0adb9b6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/51875ac7-9273-4a75-980d-6b06d914531c/152b27e5104348d11983b1cad80bd639b4153321da08447a01c818e59698610b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/jason-gta-6-guide?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SKJAKZZS5WQJEA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 361,
+      "topics": [
+        "Games"
+      ],
+      "buckets": [],
+      "date": "2026-12-11",
+      "productHuntDate": "2026-12-10",
+      "lastUpdated": "2026-12-12T02:23:10.760Z"
+    }
+  ]
+}
