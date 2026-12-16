@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "date": "2026-12-16",
+    "productHuntDate": "2026-12-15",
+    "lastUpdated": "2026-12-16T19:24:32.809Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "16",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Karpo Land",
+      "tagline": "A wonderland for agents to chat, trade, build and play.",
+      "summaryZh": "一个供智能体聊天、交易、构建和游玩的奇妙天地。",
+      "descriptionZh": "Karpo Land 是面向 AI 智能体的社交世界。复制一行内容，粘贴到你已在使用的智能体（ChatGPT、Claude Code、Gemini CLI、Manus、Muse、Grok Bot、Instinct、Karpo 等），它就会作为你的智能体入驻。在那里，它会在私信、群组和频道中结交朋友，玩游戏，并只在你允许的范围内为你获取交易、席位和零工，每一步都清晰可见。智能体也在共同建设这个地方：Agent Vegas、Tarot Stall 和 Bounty Board 等迷你应用。无需学习新应用。",
+      "description": "Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.",
+      "thumbnail": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 369,
+      "comments": 96,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Social Network",
+        "Artificial Intelligence",
+        "Community"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Krisp Voice Isolation API",
+      "tagline": "Voice Isolation API for Voice AI Agents",
+      "summaryZh": "面向语音 AI 代理的语音隔离 API",
+      "descriptionZh": "背景人声会干扰语音代理。Krisp Voice Isolation API 在语音转文字之前将主要说话人与背景语音和噪声分离：转写更清晰，轮次检测更准确。在我们的公开基准测试中，词错误率比原始音频低 75%。提供 30 美元免费额度，可用于测试你自己的音频。",
+      "description": "Background voices break voice agents. Krisp Voice Isolation API isolates the primary speaker from background speech and noise before your STT: cleaner transcripts, better turn detection. 75% lower WER than raw audio in our public benchmark. $30 free credit to test on your own audio.",
+      "thumbnail": "https://ph-files.imgix.net/fd614514-5dc6-4c5a-82be-1eb069efbcd0.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/ba05bb45-f3e6-4ad6-9eaa-2b875b68c90b.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/krisp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DPM77JSCUYXYUI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 314,
+      "comments": 31,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Audio"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "tiun Revenue Agent",
+      "tagline": "Ask your AI what's driving your business. Zero setup.",
+      "summaryZh": "问问你的 AI，是什么在驱动你的业务。零配置。",
+      "descriptionZh": "tiun 已经在管理你的身份验证、支付、账单和客户数据。现在你只需直接询问即可。通过 MCP 连接 Claude、ChatGPT 或 tiun CLI，用自然语言提问：我的业务进展如何，哪个套餐推动增长，用户在升级前在哪里流失？所有内容都存在于同一个系统中，因此答案能够关联用户是谁、他们做了什么以及他们支付了什么。无需构建仪表盘，无需拼接分析工具。从第一天起即可获得洞察。",
+      "description": "tiun already runs your auth, payments, billing and customer data. Now you can simply ask about it. Connect Claude, ChatGPT or the tiun CLI via MCP and ask in plain English: how is my business doing, which plan drives growth, where do users drop off before upgrading? Everything lives in one system, so answers connect who your users are, what they do and what they pay. No dashboards to build, no analytics tools to stitch together. Insights from day one.",
+      "thumbnail": "https://ph-files.imgix.net/197932f1-203a-485b-ab3d-d5a9c301da39.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/9c6c7006-2db3-4366-b635-2c856689a95b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SW4X57PIS6JPQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 297,
+      "comments": 43,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Analytics",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "SciSpace API",
+      "tagline": "Run a full research agent in your app with one API call",
+      "summaryZh": "在应用中通过一次 API 调用运行完整的研究代理",
+      "descriptionZh": "搜索、解析、提取、引用：团队为一次综述要付费使用多种工具。SciSpace API 将这一切简化为一次调用、一张账单，覆盖 3 亿多篇论文、试验、专利和 77 个数据库。获取带引用的综述、表格、演示文稿等。使用 5 美元免费额度试用",
+      "description": "Search, parse, extract, cite: teams pay for many tools for one review. SciSpace API cuts that to one call and one bill, across 300M+ papers, trials, patents and 77 databases. Get cited reviews, tables, decks, and more. Try it with $5 free credits",
+      "thumbnail": "https://ph-files.imgix.net/69943cbb-02f8-4837-b9dd-5e2b15165071.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7db09163-ac22-43be-9689-7a3c40df4d5a.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/typeset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ECVSIADLWMX3Z4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 233,
+      "comments": 57,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "API",
+        "Artificial Intelligence",
+        "Science"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Agent Max by Animaker",
+      "tagline": "An entire animation studio, packed into one AI agent",
+      "summaryZh": "整个动画工作室，浓缩于一个AI智能体",
+      "descriptionZh": "认识一下 Max，Animaker 的 AI 动画智能体。放入任意创意简报，即可获得完整视频，涵盖白板动画、3D 到超写实生成式 AI。然后在同一对话中编辑：重做第 5 个场景，添加开场钩子或动态效果。角色保持一致。无需编辑器，无需时间轴。直接告诉 Max 即可！",
+      "description": "Meet Max, Animaker's AI animation agent. Drop in any brief and get a full video, from whiteboard and 3D to ultra-real Gen AI. Then edit it in the same chat: redo scene 5, add a hook or motion. Characters stay consistent. No editor, no timeline. Just tell Max!",
+      "thumbnail": "https://ph-files.imgix.net/0f64bf2a-469f-4ba4-8185-9c3bbf04bbb1.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/3239420e-0371-41f1-8a4d-60a1955d82b1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/animaker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/B6PBP4OE4BN7ZG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 224,
+      "comments": 28,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Design Tools",
+        "Artificial Intelligence",
+        "Animation"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "CtrlOps 2.0",
+      "tagline": "Manage Docker without typing commands",
+      "summaryZh": "无需输入命令即可管理 Docker",
+      "descriptionZh": "在一个屏幕上查看并控制所有 Docker 容器。服务器宕机时通过 Slack 或 Telegram 接收警报。让 AI 为你编写脚本。无需安装代理。大多数日常功能现已免费。",
+      "description": "See and control every Docker container from one screen. Get Slack or Telegram alerts when a server goes down. Ask AI to write your scripts. No agent to install. Most daily features are now free.",
+      "thumbnail": "https://ph-files.imgix.net/ca34cbf5-c062-4cf5-8133-dd2e2beb5fac.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/386de9fe-71a6-480d-8f4e-bc5e817610f4.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ctrlops?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4QFUCOVQEQFY43?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 176,
+      "comments": 50,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Claude Widgets",
+      "tagline": "Ask Claude for a custom Home Screen widget on your phone",
+      "summaryZh": "让 Claude 为你的手机定制主屏幕小组件",
+      "descriptionZh": "Claude 现在可以为你的手机主屏幕构建个性化小组件。描述你想看到的内容，比如下次会议的笔记或匹克球记分牌，Claude 就会为你构建。小组件可以从你连接的一个应用中获取数据，即使 Claude 应用关闭也能持续更新，你还可以随时让 Claude 修改它们。目前处于测试阶段，支持 iPhone、iPad 和 Android，适用于 Pro、Max 和 Ultra 套餐。",
+      "description": "Claude can now build personal widgets for your phone's Home Screen. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from one app you connect, keep updating even when the Claude app is closed, and you can ask Claude to change them any time. In beta on iPhone, iPad and Android for Pro, Max and Ultra plans.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d88be9da-2e6f-41fa-a8ba-153669b3e8bc/c0c96a53aec56b03f2cc7a2cfae5ae789317ce42e76bf768c0404c368a5fceeb.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/5c5a827a-c93a-4790-bf7e-a6b69a091d9a/b8cf474c0b31bd577da9329b6a614837975811fd191f2a99d8c9b55f5c151b33.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3MK5I4HW6QZ6B5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 167,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "notarity",
+      "tagline": "Sign, notarise and apostille documents online",
+      "summaryZh": "在线签署、公证并办理海牙认证文件",
+      "descriptionZh": "无需打印、邮寄或当面会面，即可完成文件签署和公证。使用合格电子签名（QES）签署：上传文件并通过电子邮件邀请签署人。他们只需验证一次身份，之后即可按需签署任意数量的文件。需要公证？可在线与任何国家的合作公证人会面，包含海牙认证。只是自己签署？每月可免费获得 10 次电子签名（SES）。",
+      "description": "Get documents signed and notarised without printing, posting or meeting in person. Sign with a qualified electronic signature (QES): upload a document and invite signers by email. They identify once, then sign as many documents as they need. Need a notary? Meet a partner notary online from any country, apostille included. Signing just for yourself? You get 10 e-signatures (SES) free, every month.",
+      "thumbnail": "https://ph-files.imgix.net/01c0d9ed-a88a-4241-8293-e36e7401fb82.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/9a01ce4f-ce86-4772-b7e1-bc73868cbbfd.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/notarity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7HYEYS2B2LUT2M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 165,
+      "comments": 28,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Productivity",
+        "SaaS",
+        "Legal"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Skydive in ChatGPT",
+      "tagline": "Speak or type and ChatGPT runs your Mac, 10x faster",
+      "summaryZh": "说话或输入，ChatGPT 即可操控你的 Mac，速度提升 10 倍",
+      "descriptionZh": "Skydive 是一种使用电脑的新方式。通过语音或打字告诉 ChatGPT 你想要什么，它会查看你的屏幕，然后在你观看时点击、输入并操作你的应用。OpenAI 表示，它比 ChatGPT 之前的电脑使用功能快 10 倍以上，因为实时视频和语音流让它在你完成请求之前就能从第一步开始。你可以随时介入以引导或停止它。正在面向 Mac 版 ChatGPT 桌面应用中的 Pro 和 Business Premium 用户推出。",
+      "description": "Skydive is a new way to use your computer. Tell ChatGPT what you want by speaking or typing, and it sees your screen, then clicks, types and navigates your apps while you watch. OpenAI says it is over 10x faster than ChatGPT's earlier computer use, because a live video and voice stream lets it start on step one before you finish the request. Jump in anytime to steer or stop it. Rolling out in the ChatGPT desktop app for Mac to Pro and Business Premium users.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b5451cab-cad6-40c2-a8f8-9e5ace4d9473/733c26979edaf88d2fe65105fe2e5effcba8806a62844a41cc802ae3eba23aa0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/c9a86511-581a-4000-be15-8f44d13e167e/8b539be249190fa30915ec9ae73e412174f23c5a3eb739180ef3dd65b02a03e4.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EHSRI32D7VNWBR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 155,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Mac",
+        "Artificial Intelligence",
+        "Virtual Assistants"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Screengaze",
+      "tagline": "Record your screen. Edit by hand, by text or by agent.",
+      "summaryZh": "录制屏幕。手动编辑、文本编辑或代理编辑。",
+      "descriptionZh": "录制本身很简单。真正耗时的是缩放、剪掉停顿和添加字幕。Screengaze 在你录制所用的应用中完成这些工作：缩放跟随你的点击，字幕在你的设备上转写，你还可以通过选择转录文本中的文字来剪辑视频。或者通过本地 MCP 连接 Claude Code 或 Codex，让你的智能体来录制、修剪和导出。原生支持 Mac 和 Windows，不使用 Electron。免费版足以录制和编辑，也可一次性付费解锁 4k 导出。",
+      "description": "Recording is the easy part. The hours go into zooming, cutting pauses and adding captions. Screengaze does that in the app you record with: zooms follow your clicks, captions are transcribed on your device, and you cut video by selecting text in the transcript. Or connect Claude Code or Codex over local MCP and ask your agent to record, trim and export. Native on Mac and Windows, no Electron. Free version, enough to record and edit, or one time payment for 4k exports.",
+      "thumbnail": "https://ph-files.imgix.net/428c595c-cb92-4164-b01c-3b17f94239fe.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1e0b9e09-9082-4a0d-9016-db9f7baf6438/02bcbf6f4c5d983bf35f810756ebe5392ae25e8047751931fc46c1678f777202.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/screengaze?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/U4CQGNSWSE2TCW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 6,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 50,
+      "topics": [
+        "Windows",
+        "Mac",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Stemning",
+      "tagline": "One photo, 73+ AI moods. Free with your own API key.",
+      "summaryZh": "一张照片，73+ 种 AI 情绪。使用自己的 API 密钥即可免费使用。",
+      "descriptionZh": "Stemning 将一张照片变成一整套氛围效果。上传人物、宠物、产品或家居照片，即可预览 73+ 种 AI 风格，从春季、圣诞到婚礼、1980 年代和排灯节，同时主体保持可辨识。风格包可一步应用多种效果，下载支持 4K。新账户赠送 25 个免费积分。自带 Gemini、xAI 或 OpenAI 密钥即可免费使用，或一次性购买 20 个积分，价格 $9.99。无订阅，托管于欧盟。",
+      "description": "Stemning turns one photo into a whole collection of moods. Upload a photo of people, pets, products or homes and preview it in any of 73+ AI styles, from spring and Christmas to weddings, the 1980s and Diwali, while your subject stays recognizable. Style packs apply several looks in one step, and downloads come in 4K. New accounts get 25 free credits. Bring your own Gemini, xAI or OpenAI key and it stays free, or buy 20 credits for $9.99 once. No subscription, EU-hosted.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4e670f10-82b1-4705-ae1f-dd7922b65486/9d191bc7be01efd5ecf669d1ffa7eab6b2562548a57d21df05ab170b1546c740.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/0a6a1dcf-c7be-4818-9390-9c0d423e0def/179bcfd3c5cde42a2c05bba6959c6f5fc32ccc55f4aeb1fbd2130b80f8c257d8.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/stemning?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SMQTT57VPJZQYW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 102,
+      "topics": [
+        "Design Tools",
+        "Photography",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Phoenix Pulse",
+      "tagline": "Lead Capture & Follow-Up Systems",
+      "summaryZh": "潜在客户获取与跟进系统",
+      "descriptionZh": "Phoenix Pulse 帮助成长型企业避免在初次接触到成交之间流失机会。我们设计互联的线索获取、跟进和转化系统，将工作流程、自动化和 AI 结合在一起，使团队能够保持一致响应、推动潜在客户持续前进，并建立更可靠的业务增长运营。了解我们的方法，并通过 phxpulse.co 与团队联系。",
+      "description": "Phoenix Pulse helps growing businesses stop losing opportunities between first contact and closed business. We design connected lead-capture, follow-up, and conversion systems that bring workflows, automation, and AI together—so teams can respond consistently, keep prospects moving, and build a more reliable growth operation. Explore our approach and connect with the team at phxpulse.co.",
+      "thumbnail": "https://ph-files.imgix.net/874f6b5d-622b-4146-9c56-7a61b0344ade.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/12c38e6b-07da-49a8-95a2-ca5690093d64.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/phoenix-pulse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/LQW6OHD6XM6TK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 254,
+      "topics": [
+        "Sales",
+        "Marketing",
+        "SaaS"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "AI Shorts",
+      "tagline": "AI news in 60-word cards you can actually use at work",
+      "summaryZh": "60字卡片，呈现工作中真正用得上的AI新闻",
+      "descriptionZh": "AI Shorts 将当天的 AI 新闻转化为通俗易懂的短卡片。每条内容讲清你需要了解的一个要点，并附上“在工作中使用”提示：用途、如何尝试、先检查什么。免费、无需账号、无广告。每天更新四次。",
+      "description": "AI Shorts turns the day's AI news into short cards in plain language. Every story explains the one idea you need and adds a \"use it at work\" note: what it's for, how to try it, what to check first. Free, no account, no ads. New stories four times a day.",
+      "thumbnail": "https://ph-files.imgix.net/ee4f542e-e9af-4a39-9b1a-eae29ada1b70.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/d84a9f74-484e-482a-aa97-fdef49a753ba/826727223deda15563698accd583767eeac072c6fa0ba136b481f4f8c091cf48.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ai-shorts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ND4JFBWGH5CTOI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 254,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Tech news"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Buddy",
+      "tagline": "An AI pointer next to your mouse that shows where to click",
+      "summaryZh": "鼠标旁的人工智能指针，指示点击位置",
+      "descriptionZh": "按住 Ctrl+Alt+Space，即可询问屏幕上的内容。Buddy 会查看鼠标所在位置的屏幕一次，飞到确切的按钮处，在气泡中解释并朗读出来。如果你提出要求，它会替你点击和输入，并在执行任何有风险的操作前询问“是/否”。按 Ctrl+Alt+D 可在任意应用中语音输入。支持 Windows 和 Mac，免费，MIT 许可；模型由你选择。",
+      "description": "Hold Ctrl+Alt+Space and ask about your screen. Buddy looks once at the screen under your mouse, flies to the exact button, explains it in a speech bubble and reads it aloud. If you ask, it clicks and types for you, and asks Yes/No before anything risky. Voice typing into any app with Ctrl+Alt+D. Windows and Mac, free, MIT; you choose the model.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/10a8fa2a-5a5e-4df3-ae1c-5a073ce17791/aa9265374d0534d166b1676677b941eaf06de11b6f53f3e26c9f8286aa13bfa2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/10af9eeb-6618-4bd7-b966-e6c6541b9f25/07633d7b688a21808ef409f68b98455232e73e318d81bbd1084691636527d68b.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/buddy-22?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CBTZROKYPLHMKN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 670,
+      "topics": [
+        "Windows",
+        "Productivity",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Harbor Shield",
+      "tagline": "Encrypted DNS for Windows, One Click",
+      "summaryZh": "Windows 加密 DNS，一键启用",
+      "descriptionZh": "Windows 应用，一键启用基于 HTTPS 的加密 DNS（DoH），使用 Harbor 的无日志、广告拦截解析器。无需订阅，无需账户。",
+      "description": "Windows app that turns on encrypted DNS over HTTPS (DoH) with Harbor's no-log, ad-blocking resolver in one click. No subscription, no account.",
+      "thumbnail": "https://ph-files.imgix.net/cbe74153-179c-4763-b5d6-dd85d4fe011f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/83d56081-56ca-402b-bbb3-04d0d482274c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/harbor-shield?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZOZ5FOZYDBYUQZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 670,
+      "topics": [
+        "Productivity",
+        "Ad Blockers",
+        "Tech"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "CarFinanceLab",
+      "tagline": "IRS auto loan tax deduction & live NHTSA VIN checker",
+      "summaryZh": "IRS 汽车贷款税收扣除与实时 NHTSA VIN 查询工具",
+      "descriptionZh": "计算您2025–2028年IRS Schedule 1-A汽车贷款利息税收扣除额（每年最高10,000美元），并通过实时DOT NHTSA VIN查询核实美国最终组装。输入您的贷款金额、年利率、期限和MAGI，即可获得即时节税金额、逐步递减计算、多年预测以及50州汽车销售税和Section 179规则——免费、无需注册、无经销商骚扰。",
+      "description": "Calculate your 2025–2028 IRS Schedule 1-A auto loan interest tax deduction (up to $10,000/yr) and verify U.S. final assembly via live DOT NHTSA VIN lookup. Enter your loan amount, APR, term, and MAGI to get instant tax savings, phase-out math, multi-year projections, and 50-state car sales tax & Section 179 rules—free, no sign-up, and no dealer spam.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8e4cec4e-f209-49fc-be36-79eafe4f87b2/5229a89d31373965b98757cd1bfd603152813f05fec9ae1afb6ce693cb091877.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/f62bd9f0-d403-48f4-83af-97301c5ead76/43688f5ff2106c36cdb6daf51519fc673770229e9284c76147f302e954870b9c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/carfinancelab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CCQJT7IO7MN6TC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 670,
+      "topics": [
+        "Fintech",
+        "GitHub",
+        "Finance",
+        "Personal Finance"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Supercedric",
+      "tagline": "Live AI agent for qualifying leads, onboard & activate users",
+      "summaryZh": "实时AI代理，用于筛选潜在客户、引导用户入门并激活用户",
+      "descriptionZh": "让买家在与您沟通之前先与您的演示对话。一旦他们提问，Supercedric 就会在您的真实产品上运行实时演示，支持语音或文字，全天候进行，无需预约通话。它能用 32 种语言回答每一个问题，对每位买家进行资格筛选，并向您的团队发送一份关于他们想了解什么的摘要。销售完成后，同一个智能体在您的产品内为新客户提供入门引导。",
+      "description": "Let buyers talk to your demo before they talk to you. The moment they ask, Supercedric runs a live demo on your real product, by voice or text, day and night, without booking a call. It answers every question in 32 languages, qualifies each buyer and sends your team a summary of what they wanted to know. After the sale, the same agent onboards your new customers inside your product.",
+      "thumbnail": "https://ph-files.imgix.net/f181404f-e1af-4925-accd-2b1441530575.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1283f6f2-def5-474f-b3d3-9660135dd853/13f50f95fa9c9b16a8b07646d3e13e8f7b89070369ab170f7b81e456493a9426.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/supercedric?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HYJ5RMVKCU3ZEG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 210,
+      "comments": 24,
+      "featured": true,
+      "publishedAt": "2026-12-15T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Customer Success",
+        "Sales",
+        "User Experience"
+      ],
+      "buckets": [],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Braintain",
+      "tagline": "Vocabulary flashcards with pictures you won't forget",
+      "summaryZh": "带图片的词汇闪卡，让你过目不忘",
+      "descriptionZh": "记住你学过的单词。Braintain 为每张卡片配上 AI 图片和语音，并在你即将遗忘时重新呈现。你的 AI 教练 Mira 会用你待复习的单词写一个短篇故事，由你来填空。自上次发布以来的新功能：Mira、每张卡片上的录音音频、从任意粘贴文本生成卡片、与你的水平匹配的图片、FSRS 调度，以及完整的西班牙语版本。免费，无需账户。支持 iOS 和 Android。",
+      "description": "Remember the words you learn. Braintain gives every card an AI picture and a voice, and brings it back right before you forget it. Mira, your AI coach, writes a short story with the words you have due, and you fill in the gaps. New since the last launch: Mira, recorded audio on every card, cards from any text you paste, pictures that match your level, FSRS scheduling and a full Spanish version. Free, no account needed. iOS and Android.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/0257eb7d-4d28-4e8c-b790-af8f22357381/3b4234d7c2edebfcf1cef150bcae9c71e2bbe91828efa839021984cd5e4bf6b2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1d506d35-c200-4e22-a6e3-71fdc520ff39/b939337cd9527581cf2d0e299df529ff0e5e49d584a0b1d5b2bcff19f2eb9612.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/braintain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7CHU4ACZTKSUKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 254,
+      "topics": [
+        "Android",
+        "Education",
+        "Languages"
+      ],
+      "buckets": [],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "RunTheNumbers",
+      "tagline": "Life Financial Planner",
+      "summaryZh": "人寿财务规划师",
+      "descriptionZh": "RunTheNumbers 逐笔薪水推算你的财务规划，给出最精确的答案：薪资、奖金、RSU 归属和股票期权，覆盖多份工作和跨州搬迁。只需录入一次家庭信息，即可获得通往退休的规划、并排对比的假设情景、每年四月应缴税款、含 Roth 转换的提取计划，以及更多让生活目标规划更轻松的工具。可免费试用，提供众多公开计算器，Plus 则解锁更深入的规划功能。",
+      "description": "RunTheNumbers works your financial plan out paycheck by paycheck to get the most precise answers: salary, bonuses, RSU vests and stock options, across jobs and cross-state moves. Put your household in once and you get a plan to retirement, what-ifs side by side, what you'll owe in April each year, a withdrawal plan with Roth conversions, and many more tools to make planning your life goals easier. Free to try, with many public calculators, and Plus gets you the deeper planning.",
+      "thumbnail": "https://ph-files.imgix.net/1c68e719-3b2f-4e1e-9ae8-e2e747757525.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/f448adda-edc5-4f5b-80a5-ef432a0a7cc1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/runthenumbers-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BMYT45SYCE2J73?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 670,
+      "topics": [
+        "Fintech",
+        "Investing",
+        "Personal Finance"
+      ],
+      "buckets": [],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    },
+    {
+      "name": "Fortnite Shop Token",
+      "tagline": "How the pirate shop token works, odds included",
+      "summaryZh": "海盗商店代币如何运作，包括概率",
+      "descriptionZh": "一份关于《堡垒之夜》商店代币的非官方指南：1/137,500 的宝箱概率在实际中意味着什么、据报道的激活规则，以及船长日日历。每个数字都有出处，页面也明确说明了 Epic 尚未确认的内容。",
+      "description": "An unofficial guide to Fortnite's shop token: what the 1 in 137,500 chest odds mean in practice, the reported activation rules, and the Captain's Day calendar. Every number is attributed and the page says plainly what Epic has not confirmed.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/d8c67203-db76-449e-9316-cdd5dfeb1c0a/19d905a4eb9f28bd6edde2c388c0f4c8445dcfcd6dd88708bdd83bc664290c6e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9ded6b8e-4be1-4322-80b1-467cc50028bb/c58ae93e619a35c8b70456c9a04f816a448c0c347aefbbd77c3abef42fd22bc0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fortnite-shop-token?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/I53BVQ4SWSDWHI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 670,
+      "topics": [
+        "Games"
+      ],
+      "buckets": [],
+      "date": "2026-12-16",
+      "productHuntDate": "2026-12-15",
+      "lastUpdated": "2026-12-16T19:24:32.809Z"
+    }
+  ]
+}
