@@ -1,0 +1,562 @@
+{
+  "meta": {
+    "date": "2026-12-21",
+    "productHuntDate": "2026-12-20",
+    "lastUpdated": "2026-12-21T18:52:21.000Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "21",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "ZizkaDB",
+      "tagline": "Open-source compliance database for AI agents",
+      "summaryZh": "面向 AI 智能体的开源合规数据库",
+      "descriptionZh": "ZizkaDB 为每个 AI 智能体决策保存防篡改记录。每个事件均以密码学哈希链串联，审计人员可据此验证内容未被更改。支持会话回放，展示每一步背后的证据，并满足欧盟《人工智能法案》、DORA 和 GDPR 的记录保存要求，包括数据删除。提供 Python 和 TypeScript SDK。开源且可自托管，或使用托管于欧盟的云服务。专为银行、医疗和国防领域打造。",
+      "description": "ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.",
+      "thumbnail": "https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 255,
+      "comments": 76,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "summaryZh": "通过询问 Claude 或 ChatGPT 来规划你的一天",
+      "descriptionZh": "Morgen MCP 将 Claude、ChatGPT、Cursor 等 AI 应用连接到你的 Morgen 日历和任务，让你的 AI 能够同时查看并更改你的所有日历（Google、Outlook、iCloud、Fastmail 和 CalDAV），并读取你在 Todoist、Notion、Linear、ClickUp、Google Tasks 和 Microsoft To Do 中的任务。你可以让它根据你的优先事项重新安排一周，或每天早上预留深度工作时间，这些更改会显示在 Morgen 中。",
+      "description": "Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen.",
+      "thumbnail": "https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/501e2a4f-b39e-4db3-aa68-dfa4d6b6287a/abd2719551db88bd1c1dbe559fa181dc8f626c568e604a92557459bd9c814bf0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3YNG5BKDXI2QEB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 213,
+      "comments": 26,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Productivity",
+        "Calendar",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Aureum",
+      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
+      "summaryZh": "与卫星对话。追踪地球上真实发生的一切。",
+      "descriptionZh": "Aureum 卫星情报为你解答关于对你重要的地点——港口、工厂、AI 数据中心等——究竟正在发生什么。其他 AI 只是读取互联网。其他地图只是把原始数据钉在旧影像上，让你自己去挖掘。",
+      "description": "Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging.",
+      "thumbnail": "https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/bcedced5-3f3b-4e43-9d33-cd41967280cc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 164,
+      "comments": 64,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Analytics",
+        "Artificial Intelligence",
+        "Maps"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini ",
+      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
+      "summaryZh": "开放权重全双工语音代理，延迟 77 毫秒",
+      "descriptionZh": "Fish Audio Realtime1-Mini 是一个开放权重的全双工语音智能体栈，面向实时通话构建，将 35B-A3B 音频推理模型（3B 激活参数）与 Fish Audio ATD 配对，可在 10 种语言上实现 320 ms 轮次检测。其 TTFT 为 77-85 ms，在 Artificial Analysis S2S v2.1 上得分 84.9（Big Bench Audio 99.7、τ-Voice 2.0 80.7，均排名第一），并可在单张 H200 上服务 640 个并发 ATD 会话。可在 fish.audio 和 fish.ai 试用，或在 Hugging Face 和 GitHub 获取权重。",
+      "description": "Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live calls, pairing a 35B-A3B audio reasoning model (3B active params) with Fish Audio ATD for 320 ms turn detection across 10 languages. It hits 77-85 ms TTFT, scores 84.9 on Artificial Analysis S2S v2.1 (#1 on Big Bench Audio at 99.7 and τ-Voice 2.0 at 80.7), and serves 640 concurrent ATD sessions on one H200. Try it at fish.audio and fish.ai, or grab the weights on Hugging Face and GitHub.",
+      "thumbnail": "https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/05dc1da7-2ae7-4a37-a779-5d48c76327fb.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fish-speech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/F7WQLDOVQM6IDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 151,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Rebound Mixtape",
+      "tagline": "Make a mixtape for someone, or for the whole world",
+      "summaryZh": "为某人制作一盘混音带，或为全世界制作一盘混音带",
+      "descriptionZh": "歌单可以创建。混音带则是为某个人而做。做一盘真正的磁带，A面和B面。录一段寄语，设计封面。送给重要的人，或者与全世界分享，看着地图上每一次播放亮起。",
+      "description": "Playlists are made. Mixtapes are made for someone. Make a real tape, side A and side B. Record a dedication, design the cover. Give it to someone who matters, or share it with the whole world and watch every play light up on your map.",
+      "thumbnail": "https://ph-files.imgix.net/322779ae-e02a-4366-8a9e-2e2fbf3c3116.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7cffa54f-bd8f-43dd-a656-671cb5221dee.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rebound-mixtape?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/53GQSIUZMFKVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 113,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Design Tools",
+        "Music",
+        "Apple"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "FolderKlick",
+      "tagline": "Click a Finder window and your save dialog jumps there",
+      "summaryZh": "点击访达窗口，保存对话框就会跳到那里",
+      "descriptionZh": "Mac 的打开和存储对话框总是从别处开始，即使你想要的文件夹已经在访达中打开。FolderKlick 解决了这个问题：点击任意访达窗口，对话框就会直接跳转到该窗口。每个对话框下方的文件夹栏会列出你打开的文件夹和收藏项，右键可深入子文件夹，时钟会显示来自各个应用的最近文件夹，而 ⌃⌥O 则可通过键盘完成这一切。免费且原生支持 macOS 15+，无需账户，也不进行追踪。",
+      "description": "Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/ec322ec2-7041-4af7-a0e3-d07d299151eb/ef2a01637ada87212d024fff8451402044409ddf3cb2479226620d0d763f4a71.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/folderklick?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CP4RKBUQY6SH2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 108,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Mac",
+        "Productivity"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Perch",
+      "tagline": "Your AI coding agents, in the Mac notch",
+      "summaryZh": "你的 AI 编程代理，就在 Mac 刘海屏上",
+      "descriptionZh": "Perch 在 MacBook 刘海区域显示正在运行的编码代理。查看 Claude Code 和 Codex 正在做什么、哪一个需要你处理，以及按当前速度每个套餐何时会用尽。它会自动发现十个代理，在两个代理编辑同一文件时发出警告，并回放你离开期间发生的情况。原生 Swift。免费，包含全部功能。无需登录，无分析追踪。",
+      "description": "Perch shows your running coding agents in the MacBook notch. See what Claude Code and Codex are doing, which one needs you, and when each plan will run dry at your current pace. It finds ten agents by itself, warns you when two edit the same file, and replays what happened while you were away. Native Swift. Free, with every feature included. No login needed, no analytics.",
+      "thumbnail": "https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/ffcc8958-ad98-4bb0-92c4-c67592ee04ec.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/perch-15?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MFEAXO3VIF355W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 95,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Upwind",
+      "tagline": "Open-source Next.js runtime for Cloudflare Workers",
+      "summaryZh": "面向 Cloudflare Workers 的开源 Next.js 运行时",
+      "descriptionZh": "无需更改应用代码，即可将 Next.js 应用从 Vercel 迁移到 Cloudflare Workers。保留你的 Next.js 版本和 Turbopack。Cache Components 和 Server Actions 继续正常工作。在本地用 3 条命令试用，或将一条设置提示粘贴到你的编码代理中。",
+      "description": "Move your Next.js app from Vercel to Cloudflare Workers without changing your app code. Keep your Next.js version and Turbopack. Cache Components and Server Actions keep working. Try it locally in 3 commands or paste one setup prompt into your coding agent.",
+      "thumbnail": "https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/d442d99a-7866-4c79-89a7-7dc14f1952de.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/upwind?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WFTQUYEDQQJYLA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 92,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Hue",
+      "tagline": "Test your AI agent in simulated Gmail, Slack and more",
+      "summaryZh": "在模拟的 Gmail、Slack 等环境中测试你的 AI 智能体",
+      "descriptionZh": "Hue 为你的 AI 智能体提供一个模拟世界供其练习。描述一家公司，Hue 就会用数月逼真的数据填充你的智能体所用应用的副本，例如 Gmail、Slack、Notion 和 Salesforce。或者根据智能体的运行轨迹重建真实场景。每次运行都从相同状态开始，因此你可以复现故障、验证修复并比较不同版本，而无需触碰真实账户。访问需通过 Hue 团队。",
+      "description": "Hue gives your AI agent a simulated world to practice in. Describe a company and Hue fills copies of the apps your agent uses, like Gmail, Slack, Notion and Salesforce, with months of realistic data. Or rebuild a real situation from your agent's traces. Every run starts from the same state, so you can reproduce failures, check fixes and compare versions without touching real accounts. Access is through the Hue team.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/872b6d34-73a3-44e1-a657-e7ea59642ac7/084baaf0d30175267cccc7df6cdf7dd7fed071ee02cad7a872b16cc099d68b53.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/hue-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/U6KHICDJCWX734?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 88,
+      "comments": 8,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Helmo",
+      "tagline": "Your coding agents, in the MacBook notch",
+      "summaryZh": "你的编码代理，就在 MacBook 的刘海区域",
+      "descriptionZh": "Helmo 是一款原生 macOS 应用，在 Claude Code、Codex 和 T3 Code 工作时隐藏于 MacBook 刘海区域。当智能体需要你时，一个小翼会滑出并显示数量。你可以直接在刘海区域允许或拒绝请求。",
+      "description": "Helmo is a native macOS app that hides in the MacBook notch while Claude Code, Codex and T3 Code work. When an agent needs you, a small wing slides out with a count. Allow or deny the request right from the notch.",
+      "thumbnail": "https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/340874ea-9e6a-4194-92bf-af7eee5bc783.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/helmo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QLKVK5733UWKMG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 86,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Mac",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Codetik",
+      "tagline": "Small apps for big ideas",
+      "summaryZh": "小应用，大创意",
+      "descriptionZh": "Codetik 让游戏和小型应用成为内容。描述一个想法，AI 智能体几分钟内就能构建出来。发布后，智能信息流会把你的 tik 展示给会喜欢它的人。无需安装，无需应用商店，无需代码，无需营销。",
+      "description": "Codetik is where games and tiny apps become content. Describe an idea and an AI agent builds it in minutes. Publish it, and a smart feed shows your tik to people who will love it. No installs, no app stores, no code, no marketing.",
+      "thumbnail": "https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/de4cc222-0cd6-431b-b790-8445c3d31a30.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/codetik?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BWSFYHNG72XXSU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 86,
+      "comments": 19,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Artificial Intelligence",
+        "Games",
+        "Vibe coding"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Rocky",
+      "tagline": "AI Code Review With Your Own Models & Cloud",
+      "summaryZh": "使用你自己的模型和云进行 AI 代码审查",
+      "descriptionZh": "Rocky 审查 GitHub 拉取请求，并可在沙箱中运行你的应用，以检查浏览器中的变化。选择你的审查模型，使用自己的 API 密钥或预付费额度。在 AWS、Google Cloud、Azure 或 Fly.io 上运行沙箱。",
+      "description": "Rocky reviews GitHub pull requests and can run your app in a sandbox to check what changed in the browser. Choose your review model, bring your own API key or use prepaid credits. Run sandboxes on AWS, Google Cloud, Azure or Fly.io.",
+      "thumbnail": "https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/398daf22-646a-48df-900a-b2e6d51df998.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rocky-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VFWJK6QX2NCFA7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 13,
+      "topics": [
+        "Developer Tools",
+        "GitHub",
+        "Tech"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Tarry",
+      "tagline": "A personal assistant that runs the AI on your own PC",
+      "summaryZh": "在你的个人电脑上运行 AI 的个人助理",
+      "descriptionZh": "在手机上聊天，Tarry 会在你自己的电脑上运行 Claude Code 或 Codex，然后把结果保存为你可以查看的待办事项、书签、日历事件和笔记。一个用户，一台核心电脑。免费且开源（MIT）。即将支持 Ollama。",
+      "description": "Chat from your phone, and Tarry runs Claude Code or Codex on your own PC, then saves the result as todos, bookmarks, calendar events and notes you can see. One user, one core PC. Free and open source (MIT). Ollama support is coming soon.",
+      "thumbnail": "https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/d6d78e7b-659a-4b94-991c-b0bee2e4877e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tarry?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/S7MAVGF7JVTG3T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 81,
+      "comments": 15,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 14,
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Circul",
+      "tagline": "Garbage collection days for 1,600+ cities in Japan",
+      "summaryZh": "日本1,600多个城市的垃圾收集日",
+      "descriptionZh": "Circul 显示日本你所在街区哪天该扔哪种垃圾。选择你的地址即可查看可燃垃圾、塑料、罐类和纸类的收运日，查询某件物品如何分类，并获取提醒。数据来自各市官方来源。网页版和 iPhone 版免费。",
+      "description": "Circul shows which garbage goes out on which day in your neighborhood in Japan. Pick your address to see burnable, plastics, cans and paper days, look up how to sort an item, and get reminders. Built from official city sources. Free on web and iPhone.",
+      "thumbnail": "https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/67ae0e71-41b8-4445-b3a9-ec575bb2506e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/circul?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TEZ7M4LJAQ2UFW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 76,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 15,
+      "topics": [
+        "iOS",
+        "Productivity"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Awake",
+      "tagline": "Keep your Mac awake when you need it",
+      "summaryZh": "在需要时让 Mac 保持唤醒",
+      "descriptionZh": "一款小巧的原生菜单栏应用，可按你的要求让 Mac 保持唤醒。可一直开启、设置日落定时器、选择一天中的某个时间，或保持唤醒直到指定应用退出。可选登录时启动、菜单栏倒计时、显示器睡眠，以及使用电池时关闭。使用原生 Swift 和 SwiftUI，支持 macOS 13 或更高版本。一次性购买，售价 $5。",
+      "description": "A small native menu bar app that keeps your Mac awake when you ask. Leave it on, set a sunset timer, pick a time of day, or stay awake until a chosen app quits. Optional login start, menu bar countdown, display sleep, and off-on-battery. Native Swift and SwiftUI for macOS 13 or later. A one-time purchase of $5.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/85b361f8-462f-4cb3-9f20-a49e7ae03e88/1928520c5555ea4f7ad21891c4817cce3fbb8247633925663e92e17f1db3299c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/da8efd58-604a-43ba-b868-1d596398b1c6/4cab0b2c342da3a633957ad3dd099586695d5b464bcf9db7205008fc56667636.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/awake-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/O7YKGW6G7H5TFD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 75,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 16,
+      "topics": [
+        "Mac",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Spreadwing",
+      "tagline": "Wallpaper pairs for both screens of iPhone Duo",
+      "summaryZh": "iPhone Duo 双屏壁纸配对",
+      "descriptionZh": "Spreadwing 为 iPhone Duo 制作壁纸配对：一张用于闭合屏幕，一张用于展开屏幕，二者裁自同一场景，展开时画面自然延续。Light 和 Night 两种模式共 63 对，折叠时自动切换，另有 Studio 可用自己的照片制作。一次付费，无广告。",
+      "description": "Spreadwing makes wallpaper pairs for iPhone Duo: one image for the closed screen and one for the open screen, cut from one scene so it carries on when you unfold. 63 pairs in Light and Night, auto-swap on fold, and Studio for your own photos. Pay once, no ads.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/415de963-33b1-4934-a870-970285961bdb/9aae64fbedbb9b58e399e7b19a926a5bb54c73228f6d41ca4ac5dbd1e997979a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/15a9ebcc-d4c5-4756-b544-cf90421c3b5a/ab1284676d227d78a04168d9cb44d717d9aa703089a0aced7e5a9a4c5e9a59e6.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/spreadwing?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/62Q2DYXRVBWQPK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 2,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 124,
+      "topics": [
+        "iOS",
+        "Design Tools",
+        "Wallpaper"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Kemudi",
+      "tagline": "Steering knobs for a local language model, each measured",
+      "summaryZh": "本地语言模型的转向旋钮，每个均已测量",
+      "descriptionZh": "四个旋钮（情绪、张力、语域、言语）在小规模本地模型写作时为其内部状态添加一个方向，而无需在提示词中给出指令。每个旋钮都附带其剂量-反应曲线、保持文本流畅的剂量、随机方向对照和提示词对照。负面结果也会展示。免费，MIT 许可，Python。",
+      "description": "Four knobs (mood, tension, register, speech) add a direction to the internal state of a small local model while it writes, with no instruction in the prompt. Each knob ships with its dose-response curve, the doses that keep the text fluent, a random-direction control and a prompt control. Negative results are shown too. Free, MIT, Python.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/299b368b-ca73-4579-bcdb-fb798721f855/cee6c1c8201880b46b295ffc6b54789a9c0e5f8f91779487741881f9eb780b71.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/643c766a-7429-46ab-8473-75b7eb2546de/3e251fdbad2a6a685942ab99b950e107d6eaea94ac180e1f29856179da430d00.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kemudi?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DU5JIOUR6M622V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 392,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Kinetix",
+      "tagline": "Dark WordPress Theme for Studios & Researchers",
+      "summaryZh": "面向工作室与研究人员的深色 WordPress 主题",
+      "descriptionZh": "Kinetix 是一款 100% 无冗余的暗色玻璃风格 WordPress 主题，专为工作室、创意总监和研究人员打造——开箱即得 90+ 性能评分，且零 jQuery。基于原生 WordPress 架构构建，包含 Projects 与 Research 文章类型、5 种页眉、6 个起始站点，以及自定义区块样式（Bento Grid、Stat Box、Marquee）。可通过 Interactions Pro、Scholar & SEO Pro（支持 ORCID/OpenAlex 导入）和 White-Label Agency Mode 进行升级。",
+      "description": "Kinetix is a 100% bloat-free, dark-glass WordPress theme built for studios, creative directors, and researchers—delivering 90+ performance scores out of the box with zero jQuery. Built on native WordPress architecture, it includes Projects & Research post types, 5 headers, 6 starter sites, and custom block styles (Bento Grid, Stat Box, Marquee). Upgrade with Interactions Pro, Scholar & SEO Pro (ORCID/OpenAlex import), and White-Label Agency Mode.",
+      "thumbnail": "https://ph-files.imgix.net/df4db82f-133b-4ac0-9876-d6c837bed350.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/8b90b686-fe04-4f83-abd0-5d46e1583a01.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kinetix-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ERIXTPXZKHQCOR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 0,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 392,
+      "topics": [
+        "Design Tools",
+        "WordPress",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Boop Diary",
+      "tagline": "A doodle diary that draws your days for you",
+      "summaryZh": "一本涂鸦日记，为你描绘每一天",
+      "descriptionZh": "写日记像在做作业。Boop 是一本会画画的日记：拍张照片，它就会被蜡笔重绘；添上一句话和当天的歌，勾选你的习惯，每一天就变成一幅小涂鸦。一个月或一整年都能装进一页纸。旅行则变成地球上的邮票。免费开始使用。",
+      "description": "Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.",
+      "thumbnail": "https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c1ef0aab-470d-46de-9882-54bb4971a489.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/boop-diary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NCUANN2IGBPB3Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 102,
+      "comments": 19,
+      "featured": true,
+      "publishedAt": "2026-12-20T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "iOS",
+        "Writing",
+        "Drawing"
+      ],
+      "buckets": [],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    },
+    {
+      "name": "Levende",
+      "tagline": "Kids' drawings that walk, jump and dance. $1.99 once.",
+      "summaryZh": "孩子的画作会走路、跳跃和跳舞。一次性付费 $1.99。",
+      "descriptionZh": "Levende 让孩子的画作在 iPhone 和 iPad 上活起来。从冰箱上扫描画作，Levende 会抠出人物形象，为它加上骨架，让它挥手、行走、跳跃和跳舞，有 20 种动作可选。汽车、公交车和火车带着转动的车轮在舞台上行驶。把人物放到舞台上，或通过 AR 放到你的桌面上，录制视频，或打印纸质木偶。所有内容都不会上传。一次性付费 $1.99，无需账号，无广告。",
+      "description": "Levende brings kids' drawings to life on iPhone and iPad. Scan the drawing from the fridge, and Levende cuts out the figure, gives it a skeleton and makes it wave, walk, jump and dance, with 20 moves to pick from. Cars, buses and trains drive round the stage on turning wheels. Put figures on a stage or on your table in AR, record a video, or print a paper puppet. Nothing is uploaded. $1.99 once, no account, no ads.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe81ba4-43cc-45d4-b488-887d002f739e/2853a5f3c7686ef4708e96da0d00bc851b903a22aecb3bef7fdcf292f486e91f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/caaccf02-0eb0-4a1e-8039-136cc4969652/9b177aa5e64f9a7b80948d5591b91f18269b7c01deb7a650079e0c069511e3ba.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/levende?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/Y2RKUAUSWSVBV5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 3,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 61,
+      "topics": [
+        "iOS",
+        "Kids",
+        "Augmented Reality"
+      ],
+      "buckets": [],
+      "date": "2026-12-21",
+      "productHuntDate": "2026-12-20",
+      "lastUpdated": "2026-12-21T18:52:21.000Z"
+    }
+  ]
+}
