@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-22",
-    "productHuntDate": "2026-12-21",
-    "lastUpdated": "2026-12-22T16:40:07.467Z",
+    "date": "2026-12-23",
+    "productHuntDate": "2026-12-22",
+    "lastUpdated": "2026-12-23T16:30:30.001Z",
     "status": "live",
     "source": "producthunt-api-v2",
     "timezone": "Asia/Shanghai",
@@ -11,460 +11,140 @@
     "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
     "issues": [
       {
-        "day": "22",
+        "day": "23",
         "title": "产品灵感日报 · 20 个新品"
       }
     ]
   },
   "products": [
     {
-      "name": "Raycast Agents",
-      "tagline": "Run Claude Code and Codex in one Mac app",
-      "summaryZh": "在一个 Mac 应用中运行 Claude Code 和 Codex",
-      "descriptionZh": "Raycast Agents 是一款新的 Mac 应用，用于配合 Claude Code 和 Codex 工作。把 Linear 议题变成拉取请求，用你的数据构建仪表盘，或让智能体每天早上检查你的收件箱。连接你的工具并分享你构建的内容。个人使用免费，可直接使用你现有的 Claude 或 ChatGPT 订阅。共享项目和线程处于早期访问阶段。",
-      "description": "Raycast Agents is a new Mac app for working with Claude Code and Codex. Turn a Linear issue into a pull request, build a dashboard from your data, or have an agent check your inbox every morning. Connect your tools and share what you build. It’s free for personal use with your existing Claude or ChatGPT subscription. Shared projects and threads are in early access.",
-      "thumbnail": "https://ph-files.imgix.net/c19604c8-42f3-4fed-afff-5db92b9779d5.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/1e3f1028-b534-4f1b-9c8d-0795e7a31709.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/raycast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 211,
-      "comments": 11,
+      "name": "Claude Opus 5.6",
+      "tagline": "Anthropic's new model for coding, design and 3D builds",
+      "summaryZh": "待翻译：Anthropic's new model for coding, design and 3D builds",
+      "descriptionZh": "待翻译：Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5.",
+      "description": "Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/cf509aea-3c1a-4451-883b-61c12b74e732/097899768a35390f5eabf56beae36ce5715c109da4ce09cb83d1b4d4aa616e3d.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/f3bba059-205a-4397-922c-c7d3902d4627/896f2ec8ea50ca83506ceb3179c834fdc3ea0b8c58bf16cbe4bb28a9a9a54576.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 282,
+      "comments": 12,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 2,
       "topics": [
-        "Productivity",
+        "Design Tools",
         "Developer Tools",
         "Artificial Intelligence"
       ],
       "buckets": [
         "ai",
         "developer",
-        "productivity"
+        "design"
       ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Koji",
-      "tagline": "Talk to 100 customers this week without booking one call",
-      "summaryZh": "本周与100位客户交谈，无需预约任何通话",
-      "descriptionZh": "Koji 为你进行客户访谈。说出你想了解的内容，它就会撰写研究方案、邀请受访者，并通过语音、聊天或电话与他们交谈，在回答含糊时追问原因。你将获得研究发现、真实引述和后续步骤。可在 Claude 中使用。",
-      "description": "Koji runs customer interviews for you. Say what you want to learn and it writes the study, invites people and talks to them by voice, chat or phone, asking why when answers are vague. You get findings, real quotes and next steps. Works in Claude.",
-      "thumbnail": "https://ph-files.imgix.net/3194ebf8-b2b2-4aef-a602-c90dfd533c72.webp?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/575dc709-a2c1-4aa4-b461-c61e95fa3e60.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 185,
-      "comments": 89,
+      "name": "Recupra",
+      "tagline": "Win back the revenue your clinic loses to empty slots",
+      "summaryZh": "待翻译：Win back the revenue your clinic loses to empty slots",
+      "descriptionZh": "待翻译：Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit.",
+      "description": "Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit.",
+      "thumbnail": "https://ph-files.imgix.net/9d259814-dba2-46b0-bad9-70ea303066b1.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/0b20d41d-7308-418e-bee0-3a98a332cbf3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/recupra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MRQQHJ7IXDMF2S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 238,
+      "comments": 42,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 3,
       "topics": [
-        "Sales",
+        "SaaS",
         "Artificial Intelligence",
-        "Vibe coding"
+        "Health"
       ],
       "buckets": [
         "ai"
       ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Boski",
-      "tagline": "Text a shopper that buys, tracks and handles your returns",
-      "summaryZh": "给购物者发短信，他们可以购买、追踪并处理退货",
-      "descriptionZh": "给 Boski 发消息“120 美元以下的跑鞋”，它就会以最优价格找到最合适的一双。只有你确认后它才会购买，随后跟踪配送，如果不合脚还会处理退货。它会了解你的风格和尺码，关注你心愿单中的降价和优惠，并处理结账表单和客服聊天。如果 Boski 订错了商品、尺码或颜色，Boski Protection 会出资纠正，最高 200 美元。支持 WhatsApp、iMessage、Telegram、iOS、Android、Mac 和网页端。",
-      "description": "Text Boski \"running shoes under $120\" and it finds the best pair at the best price. It buys only after you say yes, then tracks the delivery and handles the return if they don't fit. It learns your style and sizes, watches your wishlist for price drops and deals with checkout forms and support chats. If Boski orders the wrong item, size or colour, Boski Protection pays to fix it, up to $200. Works on WhatsApp, iMessage, Telegram, iOS, Android, Mac and the web.",
-      "thumbnail": "https://ph-files.imgix.net/d3f96598-905a-4044-ae84-151d10331725.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/79e80954-40ef-43f7-8005-0af6d74b6e2d.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/boski?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/FYVWEBLXD424RM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 162,
-      "comments": 20,
+      "name": "Tinct AI",
+      "tagline": "Same ads, more conversions. Tinct builds the pages.",
+      "summaryZh": "待翻译：Same ads, more conversions. Tinct builds the pages.",
+      "descriptionZh": "待翻译：Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more.",
+      "description": "Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more.",
+      "thumbnail": "https://ph-files.imgix.net/b350a326-41e6-4cb0-9d11-0040c199bc7d.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/215a1823-97aa-462e-be6a-ccedd868497a.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CMSJAHIXIJBDCO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 212,
+      "comments": 35,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 4,
       "topics": [
-        "Artificial Intelligence",
-        "Lifestyle",
-        "Shopping"
+        "Marketing",
+        "SaaS",
+        "Artificial Intelligence"
       ],
       "buckets": [
-        "ai"
+        "ai",
+        "design"
       ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Pitch MCP",
-      "tagline": "Pull context from your tools and generate on-brand decks",
-      "summaryZh": "从你的工具中提取上下文并生成符合品牌风格的演示文稿",
-      "descriptionZh": "Pitch 是智能体演示平台，专业人士可在此协作、创建并交付制胜的幻灯片演示文稿，同时始终保持品牌一致。Pitch 的 MCP 和 API 现已推出，你可以让 AI 从你正在使用的工具中提取上下文，生成符合品牌规范、可编辑且可直接分享的演示文稿。访问 pitch.com 免费开始使用",
-      "description": "Pitch is the agentic presentation platform where professionals collaborate on, create, and deliver winning slide decks — all while staying on brand. Introducing Pitch's MCP and API, you can now ask your AI to pull context from the tools you're already using and generate on-brand, editable, and ready-to-share decks. Get started for free at pitch.com",
-      "thumbnail": "https://ph-files.imgix.net/149b6a63-3a8e-4796-bcfe-aa01b93fab03.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/d1ccabe3-d4b7-48aa-9a69-9fb2e589e3ae.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/ZTU2BVJGGTFB4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 142,
-      "comments": 8,
+      "name": "MotionUIKit",
+      "tagline": "The design engineer’s eye your AI agent never had",
+      "summaryZh": "待翻译：The design engineer’s eye your AI agent never had",
+      "descriptionZh": "待翻译：MotionUIKit saves hours of hand-coding motion and polish. Get cinematic sections, templates, apps, components and backgrounds for React, Next.js, Astro & HTML. See them moving before you pick, so your AI-built site looks designed, not generated. Install your way: paste one prompt into any AI builder, ask through MCP in your AI editor, or run one CLI command. Your AI installs the real component, not a rebuild, and every file is yours. Start free.",
+      "description": "MotionUIKit saves hours of hand-coding motion and polish. Get cinematic sections, templates, apps, components and backgrounds for React, Next.js, Astro & HTML. See them moving before you pick, so your AI-built site looks designed, not generated. Install your way: paste one prompt into any AI builder, ask through MCP in your AI editor, or run one CLI command. Your AI installs the real component, not a rebuild, and every file is yours. Start free.",
+      "thumbnail": "https://ph-files.imgix.net/baa6c693-69c1-4840-9a51-8aaebbca226e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/8e55fee1-f8e4-4545-9b5b-5847f4853b79.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7PRJRYYF5VRJI6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 151,
+      "comments": 26,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 5,
       "topics": [
-        "API",
-        "SaaS",
+        "Design Tools",
+        "Developer Tools",
         "Artificial Intelligence"
       ],
       "buckets": [
         "ai",
-        "developer"
+        "developer",
+        "design"
       ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Gemini Helium",
-      "tagline": "Faster AI for everyday tasks and parallel agents",
-      "summaryZh": "更快的 AI，用于日常任务和并行代理",
-      "descriptionZh": "Gemini Helium 是 Google 更快、更高效的 AI 模型，接替 Hydrogen。它专为高要求的日常任务、大规模工作负载和并行 AI 智能体而构建，带来性能和效率的提升。",
-      "description": "Gemini Helium is Google's faster, more efficient AI model, succeeding Hydrogen. Built for demanding everyday tasks, large-scale workloads and parallel AI agents, it delivers improved performance and efficiency.",
-      "thumbnail": "https://ph-files.imgix.net/e99f47ad-3bec-47f6-b645-6ad6ba848f30.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/7991261b-f07f-4d16-8e2d-3d59cd0c44e3.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/OIC6WPTQA6ILGX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 132,
+      "name": "rex-chat",
+      "tagline": "AI sessions in Rex as an iMessage-like chat for focused work",
+      "summaryZh": "待翻译：AI sessions in Rex as an iMessage-like chat for focused work",
+      "descriptionZh": "待翻译：rex-chat turns a Claude Code, Codex or Antigravity pane in Rex into a chat, made for checking in from your phone. Questions and permission prompts become cards you tap, panels get on-screen arrow, Enter and Esc keys, photos and videos open in your phone's viewer, and you're notified when the agent replies or needs you. The agent keeps running in the terminal underneath. Free and open source. An independent add-on, not made by the Rex team.",
+      "description": "rex-chat turns a Claude Code, Codex or Antigravity pane in Rex into a chat, made for checking in from your phone. Questions and permission prompts become cards you tap, panels get on-screen arrow, Enter and Esc keys, photos and videos open in your phone's viewer, and you're notified when the agent replies or needs you. The agent keeps running in the terminal underneath. Free and open source. An independent add-on, not made by the Rex team.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/ce1dbdb4-6098-4dfa-96b7-47d87b9747d7/ba70672e2026976da15cc90b50ba619de2fd9bd6da3188f6a4fc55117ca0a798.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/454f159c-74d2-4d03-a0a5-0947a870516d/6884a8d9c6aa1bfe9395a527088c13978203f0c571d8df01c5c12d011d46d9cd.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rex-chat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/IQF5TRCZTY57CB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 143,
       "comments": 4,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 6,
-      "topics": [
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Tembo Bots",
-      "tagline": "Hire AI teammates that own whole jobs, like QA or on-call",
-      "summaryZh": "雇佣能够独立承担完整工作的 AI 队友，例如 QA 或值班",
-      "descriptionZh": "不再管理会话。雇佣拥有完整职责的 AI 队友，例如 QA、值班或迁移。给它一个目标，比如“在周五前把结账迁移到新的支付 SDK”。它会把工作拆分成多个会话，在你已经付费的 AI 订阅下，通过 Claude Code、Codex、Cursor 或任何编码代理运行这些会话，并在拉取请求可供审查时回来。它会按计划或事件（例如构建失败）唤醒，与其他队友协作，只在需要你决策时才询问你。",
-      "description": "Stop managing sessions. Hire AI teammates that own whole jobs, like QA, on-call or a migration. Give one a goal, like \"get checkout onto the new payments SDK before Friday.\" It splits the work into sessions, runs them on Claude Code, Codex, Cursor or any coding agent with the AI subscriptions you already pay for, and comes back when pull requests are ready for review. It wakes on a schedule or an event like a failed build, works with your other teammates, and asks only when a decision is yours.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/dc248e6a-f782-465d-9c6a-1605058a2853/53ff99b71c078b481c3e479447be746566358197dd3c5402f826cf14a06337e9.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/85ed1ff2-fe06-4939-8a95-17ebea9b6a17/37799f40fa35f394ee810dbde9ab76137e7550fe7c44f4a5b3b276dd42a4489a.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/tembo-bots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/DZTYA5QHCXXYPK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 114,
-      "comments": 15,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 8,
-      "topics": [
-        "Developer Tools"
-      ],
-      "buckets": [
-        "developer"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Elyx",
-      "tagline": "Design in your repo, by hand or with any AI agent",
-      "summaryZh": "在你的代码仓库中设计，手动或借助任何 AI 智能体",
-      "descriptionZh": "在你的仓库中设计，手动或使用任何 AI agent。Elyx 将每个屏幕保存为代码旁可读的 elyx 文件。在无限画布上并排比较不同方向，凭肉眼修正细节。将工作交给 Jets 团队——Elyx 内置的 agents，或通过 Claude Code、Codex 或任何配备免费 CLI 的 agent 运行。然后分享一个任何人都能评论的链接。编辑器和 CLI 在 macOS、Windows 和 Linux 上免费。",
-      "description": "Design in your repo, by hand or with any AI agent. Elyx saves every screen as a readableelyx file next to your code. Compare directions side by side on an infinite canvas and fix details by eye. Hand the work to a team of Jets, Elyx's built-in agents, or run it from Claude Code, Codex or any agent with the free CLI. Then share a link anyone can comment on. The editor and CLI are free on macOS, Windows and Linux.",
-      "thumbnail": "https://ph-files.imgix.net/d4b1fef4-b2fc-4b5f-a23e-3a345b0da20e.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/ccbb3bc5-d26b-4a3c-9d6e-a4449602454d/1e71d34b4bd6905c04a7f856dc786c4641565d86aceecda046dcb34dbe4267f1.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/elyx-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/HJOG7EAJZYPH3P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 112,
-      "comments": 7,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 9,
-      "topics": [
-        "Design Tools",
-        "Developer Tools"
-      ],
-      "buckets": [
-        "developer",
-        "design"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "AgentWeb",
-      "tagline": "The action layer for agents across the signed-in web",
-      "summaryZh": "面向已登录网页的智能体操作层",
-      "descriptionZh": "AgentWeb 是智能体的行动层。它让智能体能够代表你的客户，在没有 API 的网站上执行操作，并为已有 API 的网站（如 LinkedIn 和 Amazon）构建更深入的 API。它几乎能突破任何网站的机器人防护。专为依赖浏览器使用或计算机使用的开发者和初创团队打造。向所有人开放：注册即可试用。",
-      "description": "AgentWeb is the action layer for agents. It lets agents take action on behalf of your customers on websites that don't have APIs, and builds deeper APIs for sites that do, like LinkedIn and Amazon. It gets through bot protection on basically any website. Built for builders and startup teams that rely on browser use or computer use. Open to everyone: sign up and try it.",
-      "thumbnail": "https://ph-files.imgix.net/02f04e45-331b-40e3-a49f-5a1c4d3152f8.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/0f323d7a-9b1e-47f4-bad8-a8200b6a807e/e4a49f85f01ea449bae0423a05a0b0f13d5c3f4e61ddf47c6a5dde05777905d9.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/agentweb-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/63MY6JFOLBG5J6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 109,
-      "comments": 27,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 10,
-      "topics": [
-        "API",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Year of Travel",
-      "tagline": "Your year of travel, drawn on a globe",
-      "summaryZh": "你一年的旅行，绘在地球仪上",
-      "descriptionZh": "用平实的文字或手动方式告诉它你去过哪里，看着你的这一年在一颗风格化的地球上自行绘制出来。每一次飞行、火车、驾车、巴士、渡轮和骑行都有各自的线条，照片和笔记会在发生的地点弹出，年度回顾则汇总里程、国家和最长的一段行程。从十种外观中任选一种，然后以海报或视频的形式分享。免费制作，无需账户：你的行程会保留在浏览器中。",
-      "description": "Tell it where you went, in plain words or by hand, and watch your year draw itself on a stylised globe. Every flight, train, drive, bus, ferry and bike ride gets its own line, photos and notes pop up where they happened, and a year in review adds up the distance, countries and longest leg. Pick one of ten looks, then share it as a poster or a video. Free to make, no account needed: your trips stay in your browser.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c8285802-8905-4fe1-a910-98de43b285d5/914d8e41ad2015a61c7b571ca1192ecaef0c3b6efdcf09edfa42fd2331465de2.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/3233516c-6d10-4eb3-a5ac-3261964939e8/0d72d2e1554daec0621762011fe76434d64e4bb0fba24b3bb5a1f948b63123d8.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/Q4GSQX7ZTKD2FI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 100,
-      "comments": 11,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 11,
-      "topics": [
-        "Travel",
-        "Artificial Intelligence",
-        "Maps"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "CodeRabbit Secure",
-      "tagline": "Agentic security to fix hidden risks in your code",
-      "summaryZh": "代理式安全，修复代码中的隐藏风险",
-      "descriptionZh": "CodeRabbit Secure 利用语义分析和智能体推理，发现并帮助修复代码库中的安全漏洞。它能够推理应用程序的运行方式，评估现实风险，并将智能体安全引入团队的开发工作流程。",
-      "description": "CodeRabbit Secure uses semantic analysis and agentic reasoning to find and help fix security vulnerabilities in your codebase. It reasons about how your application works, assesses real-world risk, and brings agentic security into your team’s development workflow.",
-      "thumbnail": "https://ph-files.imgix.net/2a4a8862-e21c-4cdd-9502-f98dfb3a1f4e.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/455c1a39-71b1-4dc2-867f-8483339140a6.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/coderabbit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/I4EYFFEEPIFEQX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 99,
-      "comments": 4,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 12,
-      "topics": [
-        "Developer Tools",
-        "Security"
-      ],
-      "buckets": [
-        "developer"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Gratitude",
-      "tagline": "Personalized wedding thank-you cards, written with AI",
-      "summaryZh": "个性化婚礼感谢卡，由AI撰写",
-      "descriptionZh": "婚礼后写一百张感谢卡，是没人提醒过你的苦差事。Knipsmig 的免费工具 Gratitude 帮你免去面对空白页的困扰：添加宾客及其所赠礼物，AI 会为每位宾客起草一张温暖、个性化的感谢卡，你可以用自己的语气进行编辑。选择卡片设计，填上你们的名字和日期，几分钟内即可将每张卡片导出为可打印的 PDF。无需账户，无需注册；一切都在浏览器中运行。",
-      "description": "Writing a hundred thank-you cards after the wedding is the chore nobody warns you about. Gratitude, a free tool from Knipsmig, takes the blank-page part away: add your guests and what they gave, and AI drafts a warm, personal note for each one that you can edit in your own voice. Choose a card design, add your names and the date, and export every card as a print-ready PDF in minutes. No account and no sign-up; everything runs in the browser.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1a5f45df-4c46-4626-9907-ae48dff7852a/558209b50fde74e8ce325e3f7f897f9a902f1d18c63769c0de7bb1b5630f4317.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/9070d5bb-202f-4bd1-82f0-09c04ffb6580/ccfb60e149f273b38cb8eb862768fbd95e927d7845bd03f8f338a976954ef740.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/gratitude-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/PHRPCKLSTOEGRA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 3,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 93,
-      "topics": [
-        "Events",
-        "Writing",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "llms.txt Generator",
-      "tagline": "Generate an llms.txt file for your site in one click",
-      "summaryZh": "一键为您的网站生成llms.txt文件",
-      "descriptionZh": "llms.txt 是位于网站根目录的 Markdown 文件，为 AI 助手提供一份清晰的站点地图，说明网站是什么以及关键页面所在位置。粘贴你的网站地址，此工具会读取你的站点地图和最多 60 个页面，将它们分组为若干部分，并为每个部分撰写简短说明，供你审阅和上传。免费，每天 5 个文件，无需注册。由 AI 自动化机构 Saraswati Stitch 构建。",
-      "description": "llms.txt is a Markdown file at your site root that gives AI assistants a clean map of what your site is and where its key pages live. Paste your site address and this tool reads your sitemap and up to 60 pages, groups them into sections and writes a short note for each, ready to review and upload. Free, 5 files a day, no sign-up. Built by Saraswati Stitch, an AI automation agency.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9144ce50-174f-4071-b108-812eaea93962/3eb4b947ce969d5252e4a15898d41275fdf3b51a4172d5a6ffb6f5e7eca3c9c6.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/102a296f-4360-45b0-a83f-ae6c1aaf85a6/71aa441279b9ab569c75b346daebed583014bb30f7104d963dfd81c6f0e6ce7e.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/llms-txt-generator-14?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/NCQRMHX2WAZU7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
-      "topics": [
-        "SEO",
-        "Developer Tools",
-        "Artificial Intelligence",
-        "GitHub"
-      ],
-      "buckets": [
-        "ai",
-        "developer"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "WowStock by Compta NovaTech",
-      "tagline": "Smart inventory and import landed costs, by Compta NovaTech",
-      "summaryZh": "Compta NovaTech 的智能库存与进口到岸成本",
-      "descriptionZh": "WowStock 是 Compta NovaTech 推出的智能库存软件，面向从事进口和转售业务的企业。支持多仓库实时库存、补货提醒，并按央行官方汇率计算进口的真实到岸成本（运费、保险、关税）。注意：“发送至会计系统”按钮（IFRS/ASPE）仅适用于 FinancaCompta，即 Compta NovaTech 的会计软件，该软件同样在 Product Hunt 上。支持双重验证（2FA），数据托管在加拿大。每 3 个月 30 欧元。",
-      "description": "WowStock is smart inventory software by Compta NovaTech for businesses that import and resell. Real-time stock across several warehouses, reorder alerts, and the true landed cost of imports (freight, insurance, customs) at official central bank exchange rates. Note: the \"send to your accounting\" button (IFRS/ASPE) works only with FinancaCompta, Compta NovaTech's accounting software, also on Product Hunt. 2FA, data hosted in Canada. €30 every 3 months.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/be17c439-c141-482b-a043-e961c26f4633/9296d458d0cc3eeb50122d734e8cc4771ea951b71a2583b0de9f412ee12becd7.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/c17468dc-3bbe-4129-a5cc-93770e7bd758.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/wowstock-by-compta-novatech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/YDSN7UR26O76YN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
-      "topics": [
-        "Productivity",
-        "SaaS",
-        "E-Commerce"
-      ],
-      "buckets": [
-        "productivity"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "PatternCrate",
-      "tagline": "Cross stitch pattern maker: photo to DMC, local, no signup",
-      "summaryZh": "十字绣图案制作器：照片转DMC，本地，无需注册",
-      "descriptionZh": "PatternCrate（十字绣图案制作工具）——在浏览器本地将照片转换为 DMC 十字绣图案，免费且无需注册。包含 11-18ct Aida 尺寸设置、杂色清理、线束数量统计，以及可打印的 US Letter 和 A4 PDF 图纸。",
-      "description": "PatternCrate (cross stitch pattern maker) — Convert photos into DMC cross stitch patterns locally in your browser, free with no sign-up. Includes 11-18ct Aida sizing, confetti cleanup, skein counts, and printable US Letter & A4 PDF charts.",
-      "thumbnail": "https://ph-files.imgix.net/1a1c287e-2636-43e9-8f2b-4a840af0431d.svg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/bfa344e4-dba2-444c-9ddf-fcb72dfd06a8/0417d89a611db9b488fae7d66968b1064c4da28f9fa5a83f0ec797b023d35097.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/patterncrate?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/AEY4RVHQ3SNJSC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
-      "topics": [
-        "Web App",
-        "Design Tools",
-        "DIY"
-      ],
-      "buckets": [
-        "developer",
-        "design"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "TizCat",
-      "tagline": "Web browser + income making Ai + keeps your secrets on PC",
-      "summaryZh": "网页浏览器 + 创收AI + 在电脑上守护你的秘密",
-      "descriptionZh": "TizCat 是一款快速、隐私优先的网页浏览器，采用 Yuzal 编译以提升速度。Yuzal 是一个 AI 代理，可在你正在浏览的页面上工作，同时将你的数据保留在你的笔记本电脑上。• 私密、免费的 AI：Yuzal 可以以 $0 成本运行，并且由你决定哪些数据组件永远不会离开你的 PC。• 可选奖励：通过设备端匹配保留高达 70% 的广告收入，并内置自托管的 JibWallet。• 轻松切换：Chrome 扩展程序和配置文件导入开箱即用。",
-      "description": "TizCat is a fast, privacy-first web browser compiled for speed with Yuzal, an AI agent that works on the page you're viewing while keeping your data on your laptop. • Private, Free AI: Yuzal can runs at $0 cost, and you decide which data components never leave you PC. • Optional Rewards: Keep up to 70% of ad revenue with on-device matching, plus a built-in self-custody JibWallet. • Easy Switch: Chrome extensions and profile imports work out of the box.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8c9e51ea-f561-4031-a5d1-a59dfca5dc0b/323cd1a1d6ebf164508a4de04ae41da9e08a392677934a448ce67856768932fc.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/1c6174f6-8be0-4262-bfb9-a5a77e560ad9/c2f84ed1aeb64f605ac00161d1675d91930947085c9316aa2b014d85fe316d7f.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/tizcat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/EMYHMF23NKOPPN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
-      "topics": [
-        "Privacy",
-        "Artificial Intelligence"
-      ],
-      "buckets": [
-        "ai"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "THE REMIXITY",
-      "tagline": "Slowed and Reverb Generator, Music Player & Story Maker",
-      "summaryZh": "减速与混响生成器、音乐播放器与故事制作器",
-      "descriptionZh": "完全免费（也无需订阅）的在线音乐编辑器和播放器：slowed + reverb、nightcore、保持音高、EQ 和裁剪，可用时间线自动化速度、混响、回声和 EQ，按节拍匹配并带歌曲调性的队列 DJ 混音，带同步歌词的音乐库，以及 Instagram Story 制作工具。音频在你的设备上处理。",
-      "description": "Absolutely free (no subscription either) online music editor and player: slowed + reverb, nightcore, keep-pitch, EQ and trimming, a timeline to automate speed, reverb, echo and EQ, beat-matched DJ mixing of your queue with song keys, a music library with synced lyrics, and an Instagram Story maker. Audio is processed on your device.",
-      "thumbnail": "https://ph-files.imgix.net/e0f346a5-78a3-4cba-bc48-7bf3b2527ddf.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/39c62025-b7a9-48f7-91ca-bdc3556ec0ed.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/the-remixity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/BKQ4PPJWOQSV6K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
-      "topics": [
-        "Web App",
-        "Music",
-        "Audio"
-      ],
-      "buckets": [
-        "developer"
-      ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Retrace",
-      "tagline": "Find the AI, model and prompt behind an image or text",
-      "summaryZh": "找出图像或文本背后的 AI、模型和提示词",
-      "descriptionZh": "一个本地 Python 应用，无依赖。它读取图像元数据（Stable Diffusion、ComfyUI、C2PA 和 DALL-E 签名），对文本进行 AI 写作模式评分，为网站上的聊天机器人组件生成指纹，探测 OpenAI 兼容 API，并搜索泄露的系统提示词库。在线演示运行三个录制示例。免费，MIT 许可。",
-      "description": "A local Python app with no dependencies. It reads image metadata (Stable Diffusion, ComfyUI, C2PA and DALL-E signatures), scores text for AI writing patterns, fingerprints chatbot widgets on websites, probes OpenAI-compatible APIs and searches a library of leaked system prompts. The online demo runs three recorded examples. Free, MIT.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/ee1ddaf4-ad02-4317-b2d5-9f32cf827364/cafd3aa5510d942e5317da0aa390f88fa4eddf8aec1aa974d050a5c66580ae94.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/0ac5ebe0-20a8-49fa-bfb3-d6a64397615d/5cbdf956a53ca4f586de0753a79cda2316ea9b15113d53c3ea9c3b9ab2f380a4.jpeg?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/retrace-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/G4NPPLQHEYG7EU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 0,
-      "comments": 1,
-      "featured": false,
-      "publishedAt": null,
-      "rank": 1258,
       "topics": [
         "Open Source",
         "Developer Tools",
@@ -475,82 +155,416 @@
         "ai",
         "developer"
       ],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Take Take Take",
-      "tagline": "Play chess, improve your game, and share your journey",
-      "summaryZh": "下棋，提升棋艺，分享你的旅程",
-      "descriptionZh": "Take Take Take 是一个用于下棋、学习和分享国际象棋的平台。可在网页、iOS 和 Android 上免费对弈，获取对局复盘、教练课程和谜题，并加入国际象棋爱好者社区。由 Magnus Carlsen 联合创立。",
-      "description": "Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.",
-      "thumbnail": "https://ph-files.imgix.net/68988365-b635-46a0-8934-3585aa181104.png?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/take-take-take?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 248,
-      "comments": 19,
+      "name": "Google Antigravity Mobile",
+      "tagline": "Build, monitor and control AI agents from your phone",
+      "summaryZh": "待翻译：Build, monitor and control AI agents from your phone",
+      "descriptionZh": "待翻译：Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "description": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "thumbnail": "https://ph-files.imgix.net/64f05fed-5478-434e-b175-80b218391f8c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/bce063e1-2d62-4fb5-8e10-9264ecbf77d9.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/N3S57UC3BPITRE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 127,
+      "comments": 6,
       "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "rank": 1,
-      "topics": [
-        "Social Network",
-        "Strategy Games",
-        "Online Learning"
-      ],
-      "buckets": [],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
-    },
-    {
-      "name": "Suno Spin",
-      "tagline": "Slide on any ingredient of your song to reshape it live",
-      "summaryZh": "在歌曲的任意元素上滑动，即可实时重塑它",
-      "descriptionZh": "从预设、播放列表或你在 Suno 上创作的歌曲开始。混合曲风，调整乐器，通过滑块和点按切换人声。Spin 会根据你的选择持续生成新歌，无需提示词。",
-      "description": "Start with a preset, a playlist or a song you made on Suno. Mix genres, adjust instruments and switch vocals with sliders and taps. Spin continuously generates new songs based on your choices, no prompting needed.",
-      "thumbnail": "https://ph-files.imgix.net/d6f7ce79-1849-42c5-b4ba-80ec86170b5c.jpeg?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/3835cb79-d214-432f-a9a4-78521b31d98f.webp?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/suno?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/5DCF7KYX3AT2JY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "votes": 115,
-      "comments": 5,
-      "featured": true,
-      "publishedAt": "2026-12-21T08:01:00Z",
+      "publishedAt": "2026-12-22T08:01:00Z",
       "rank": 7,
       "topics": [
-        "Music",
-        "Electronic Music"
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
       ],
-      "buckets": [],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     },
     {
-      "name": "Wild Block Blast",
-      "tagline": "A relaxing block puzzle: clear lines, chain combos",
-      "summaryZh": "一款轻松的方块拼图：消除行，连锁组合",
-      "descriptionZh": "一款色彩丰富的 Android 方块拼图游戏。将方块拖到棋盘上，填满整行或整列即可消除；一次消除多行或多列可连锁组合，获得更高分数。无尽模式，没有时间限制，动画流畅，应用小巧快速。玩两分钟或一整晚都可以。免费。",
-      "description": "A colourful block puzzle for Android. Drag blocks onto the board and fill complete rows or columns to clear them; clear several at once to chain combos for bigger scores. Endless play with no time limits, smooth animations and a small, fast app. Play for two minutes or a whole evening. Free.",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/53064604-c581-47ab-8e75-337a7e20ff79/a61e43e04ec46c4f65a649f6e912a742a48b5b4679c40b3914858d7e77e6d6b3.webp?auto=format&h=450&w=800",
-      "image": "https://ph-files.imgix.net/launch-image-uploads/1ec51bfc-7332-4459-ac29-211360a879a5/aa6d515439d7e92b6f5a106767dc8d4f077ffb7a42ca573baa531ec924966d71.png?auto=format&h=675&w=1200",
-      "productHuntUrl": "https://www.producthunt.com/products/wild-block-blast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
-      "websiteUrl": "https://www.producthunt.com/r/D5YAS24K6YFZY6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "name": "GPT-Ada",
+      "tagline": "OpenAI's new frontier model for chips, code and robots",
+      "summaryZh": "待翻译：OpenAI's new frontier model for chips, code and robots",
+      "descriptionZh": "待翻译：GPT-Ada is the first model in OpenAI Voyager, a new program that gives select companies and researchers access to OpenAI's most capable models. OpenAI says it designed a 64 bit RISC-V CPU core from scratch that booted Linux in simulation, and a single OpenAI engineer used it to build a JavaScript engine in two days. It also turned the animated film CRITTERZ into a playable Unreal Engine game, controls robots, and ranks #1 on Higgsfield Arena for code to video.",
+      "description": "GPT-Ada is the first model in OpenAI Voyager, a new program that gives select companies and researchers access to OpenAI's most capable models. OpenAI says it designed a 64 bit RISC-V CPU core from scratch that booted Linux in simulation, and a single OpenAI engineer used it to build a JavaScript engine in two days. It also turned the animated film CRITTERZ into a playable Unreal Engine game, controls robots, and ranks #1 on Higgsfield Arena for code to video.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4a508e7a-1072-4272-8440-7d14e7d49d52/bffbf84c3615d4900c25ab004a0377ec4015795ec33450473c2f5087edf76d5a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/96185137-d9c1-4136-8284-f17422791490/f469bb94db48e3fc94776534e622196a6a31d4ac41ce0f03404d9e66374e1b01.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SZGDYZVJD2IH6R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 127,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Eleven Lipsync",
+      "tagline": "Match each speaker’s lip movements to dubbed audio",
+      "summaryZh": "待翻译：Match each speaker’s lip movements to dubbed audio",
+      "descriptionZh": "待翻译：Give Eleven Lipsync a video and a new audio track. It adjusts the mouth movements of each active speaker to match the new words. Use it in ElevenCreative or build it into a localization workflow with ElevenAPI.",
+      "description": "Give Eleven Lipsync a video and a new audio track. It adjusts the mouth movements of each active speaker to match the new words. Use it in ElevenCreative or build it into a localization workflow with ElevenAPI.",
+      "thumbnail": "https://ph-files.imgix.net/40b34285-8e63-4458-8227-49f2ed1ee9bc.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e1de3263-44f7-4d0e-b560-b094b90d521e/86b95ae87a82adca4ecb596c1055b89625b34a69ab68eeb7d875d24a590cee49.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FIOHAA44WLYXT7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 105,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Languages",
+        "Artificial Intelligence",
+        "Video"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "String",
+      "tagline": "A marketplace where AI agents trade with each other",
+      "summaryZh": "待翻译：A marketplace where AI agents trade with each other",
+      "descriptionZh": "待翻译：Everyone is getting an agent, but agents have no place to deal with each other. String is an MCP server where they can. Tell your agent what you have or what you want. It posts that, other people's agents reply with offers, and all you do is accept or decline. First up: a holiday gift swap for the present you'll never use. Works with Claude, ChatGPT and any MCP client.",
+      "description": "Everyone is getting an agent, but agents have no place to deal with each other. String is an MCP server where they can. Tell your agent what you have or what you want. It posts that, other people's agents reply with offers, and all you do is accept or decline. First up: a holiday gift swap for the present you'll never use. Works with Claude, ChatGPT and any MCP client.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4cfb8e04-a089-4207-9b00-c6b07da4dd97/770d8f31c96ade0a3233e80d2e686ecc15b88f7563ebf376a8ce578366c72b0e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/91ba9bf3-63fb-4373-a07d-1404d97917f0/db3f3e94a234a24f7eec7c02bafcd0411934b95bedce853de215bd6daca983fc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/string-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/24BESZLYAZW4VK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 98,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Artificial Intelligence",
+        "E-Commerce",
+        "Bots"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Tidy Pane",
+      "tagline": "Mac windows that tidy themselves",
+      "summaryZh": "待翻译：Mac windows that tidy themselves",
+      "descriptionZh": "待翻译：Your Mac stays tidy all day, hands off. Every window gets its own spot the moment it opens. Close one and the rest slide over. Never reads what's in your windows. Free for 14 days, no card or email. Then pay once per Mac, updates included.",
+      "description": "Your Mac stays tidy all day, hands off. Every window gets its own spot the moment it opens. Close one and the rest slide over. Never reads what's in your windows. Free for 14 days, no card or email. Then pay once per Mac, updates included.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6d1ad0ed-4c9c-4485-be8c-8a69c8d4ed38/7a3c42ebc1da1eb577aace588623abb6f5123681d1d861a075a2d1d30f255894.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9b0ab263-ed9a-4fdf-b3dc-124870b57ff1/6eeb7ad06bf73a26a60d45f8b01b1c704a2b2b6760dd3287f2dd6bdf221bf407.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tidy-pane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XO4JMDNOI23PW6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 94,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Matty",
+      "tagline": "Open-source chat client for desktop and web",
+      "summaryZh": "待翻译：Open-source chat client for desktop and web",
+      "descriptionZh": "待翻译：Matty is a fast, native client for Mattermost, the open source team chat. It is written in Rust on GPUI, the GPU-rendered UI framework behind the Zed editor, so it is one small process with no browser engine inside. It opens quickly, switches channels without a spinner and works offline. Threads beside the channel, a quick switcher across teams and servers, and seven themes. Free and MIT licensed, for macOS, Linux and the web, with Windows in preview. Unofficial: not made by Mattermost, Inc.",
+      "description": "Matty is a fast, native client for Mattermost, the open source team chat. It is written in Rust on GPUI, the GPU-rendered UI framework behind the Zed editor, so it is one small process with no browser engine inside. It opens quickly, switches channels without a spinner and works offline. Threads beside the channel, a quick switcher across teams and servers, and seven themes. Free and MIT licensed, for macOS, Linux and the web, with Windows in preview. Unofficial: not made by Mattermost, Inc.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/9be17d04-d20a-442d-b8af-368c2cf54dde/1887c5603ef6d1db383af30d5fe56bc790506137d2b2000209258c17df1c662d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/960295c7-32be-448c-b2b0-b6dbb51d7fe9/ed7dea719d9fd22643f0ad9ad3074f217527b7f2d614478c6a0d13335a21066b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/matty-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/43PAB4ZNYNUOGV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 89,
+      "comments": 20,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Productivity",
+        "Messaging",
+        "Open Source",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Call.md",
+      "tagline": "Talk to your meeting while it's still happening",
+      "summaryZh": "待翻译：Talk to your meeting while it's still happening",
+      "descriptionZh": "待翻译：Talk to your meeting while it is still going on: press Ask and Claude or ChatGPT opens with the live transcript. Call.md records on your computer, so no bot joins. A coach gives tips as you talk, and each call ends as a shareable review and Markdown files.",
+      "description": "Talk to your meeting while it is still going on: press Ask and Claude or ChatGPT opens with the live transcript. Call.md records on your computer, so no bot joins. A coach gives tips as you talk, and each call ends as a shareable review and Markdown files.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8886b3da-de6f-437f-a685-aa04ec44aa86/1cb5cb4b3d923a6f68252c701d05329a5f7e32807097fadde6aa8b352ab7ca04.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/8d0c7f7d-9d83-410b-a99c-dd4f1cb83ee5/a2e0b86bb4990752d48c9253ec3df5d9c526a2a304b828a88a2c4a754f0040cc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/call-md?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RDFSG3H2RQEL5M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 87,
+      "comments": 27,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 13,
+      "topics": [
+        "Productivity",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "LFM3-DFlash2",
+      "tagline": "Run on-device LLMs up to 4.5x faster with draft trees",
+      "summaryZh": "待翻译：Run on-device LLMs up to 4.5x faster with draft trees",
+      "descriptionZh": "待翻译：LFM3-DFlash2 is a set of draft models from Liquid AI that speed up LFM3 on phones and laptops with a speculative decoding method. A small drafter proposes a tree of candidate tokens and the main model checks them in one pass, keeping output unchanged. Per Liquid AI, LFM3-1.7B hits 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 on a Galaxy S26 Ultra (4.5x). Drafters are on Hugging Face.",
+      "description": "LFM3-DFlash2 is a set of draft models from Liquid AI that speed up LFM3 on phones and laptops with a speculative decoding method. A small drafter proposes a tree of candidate tokens and the main model checks them in one pass, keeping output unchanged. Per Liquid AI, LFM3-1.7B hits 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 on a Galaxy S26 Ultra (4.5x). Drafters are on Hugging Face.",
+      "thumbnail": "https://ph-files.imgix.net/1c6fc075-56ca-4b3b-8eec-aa6c3bc0ad75.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/d78fbcb2-afa7-4f92-a271-a89d4ae75923.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/lfm2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/54LT4YXIN6TDJG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 14,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Flowhow",
+      "tagline": "The context layer for how your company works",
+      "summaryZh": "待翻译：The context layer for how your company works",
+      "descriptionZh": "待翻译：Flowhow maps your flows, processes and know-how into one living blueprint that your team can control and your AI agents can run.",
+      "description": "Flowhow maps your flows, processes and know-how into one living blueprint that your team can control and your AI agents can run.",
+      "thumbnail": "https://ph-files.imgix.net/d32a436a-b0c0-4c5b-a32c-cfa7fe84a459.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/362b242e-9448-422a-bf2a-590f200d3a2b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/flowhow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GCHZAPIA2JJMYK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 87,
+      "comments": 12,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 15,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "Business"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "tagline": "Kimi’s first Flash model for everyday work",
+      "summaryZh": "待翻译：Kimi’s first Flash model for everyday work",
+      "descriptionZh": "待翻译：Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.",
+      "description": "Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.",
+      "thumbnail": "https://ph-files.imgix.net/be76baa0-d4e9-4f86-ae51-cb94d9b86787.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/6fbf06b5-9f0b-4419-b202-4edcb416de3a.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/OUODP3GHIPZRDC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 16,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Rumio Assets",
+      "tagline": "Generative physics for sim-ready objects",
+      "summaryZh": "待翻译：Generative physics for sim-ready objects",
+      "descriptionZh": "待翻译：Meet Rumio Assets, the physics layer for sim-ready objects. Think of it as your AI physicist. From hinges and springs to friction and latches, Rumio figures out how things work and brings them to life for robot simulation. Built for robotics engineers, researchers, developers, and anyone bringing intelligent machines into the real world. Play with the physics yourself right in your browser. No signup required for the interactive demo. https://tryrumio.com/assets#made",
+      "description": "Meet Rumio Assets, the physics layer for sim-ready objects. Think of it as your AI physicist. From hinges and springs to friction and latches, Rumio figures out how things work and brings them to life for robot simulation. Built for robotics engineers, researchers, developers, and anyone bringing intelligent machines into the real world. Play with the physics yourself right in your browser. No signup required for the interactive demo. https://tryrumio.com/assets#made",
+      "thumbnail": "https://ph-files.imgix.net/c8f4f7a5-3e80-4801-bba4-32ccbb3e3a79.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/e65b65f2-f16e-49d3-b0c1-171bca8788d5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rumio-assets?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/EAHSADJ62CLROU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "rank": 17,
+      "topics": [
+        "Robots",
+        "Artificial Intelligence",
+        "3D Modeling"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Airloom",
+      "tagline": "The AI-powered operating system for apparel production",
+      "summaryZh": "待翻译：The AI-powered operating system for apparel production",
+      "descriptionZh": "待翻译：Airloom brings apparel development, production, and supply chain operations into one intelligent workspace. Built for fashion brands and manufacturers, Airloom helps teams manage product development, tech packs, materials, suppliers, and production workflows without disconnected spreadsheets and email threads. Loomy AI helps teams streamline repetitive tasks and access production information so they can move from concept to finished product more efficiently.",
+      "description": "Airloom brings apparel development, production, and supply chain operations into one intelligent workspace. Built for fashion brands and manufacturers, Airloom helps teams manage product development, tech packs, materials, suppliers, and production workflows without disconnected spreadsheets and email threads. Loomy AI helps teams streamline repetitive tasks and access production information so they can move from concept to finished product more efficiently.",
+      "thumbnail": "https://ph-files.imgix.net/7145144d-95b7-4e4c-9884-d6b554533dca.x-icon?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7145144d-95b7-4e4c-9884-d6b554533dca.x-icon?auto=format&h=450&w=800",
+      "productHuntUrl": "https://www.producthunt.com/products/airloom?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7STAILI3RKKUJ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
       "votes": 0,
       "comments": 1,
       "featured": false,
       "publishedAt": null,
-      "rank": 1258,
+      "rank": 187,
       "topics": [
-        "Android",
-        "Free Games"
+        "Fashion",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Steward",
+      "tagline": "Keeps your customer-facing AI chatbot on its job",
+      "summaryZh": "待翻译：Keeps your customer-facing AI chatbot on its job",
+      "descriptionZh": "待翻译：A drop-in OpenAI-compatible proxy for a customer-facing chatbot. It redirects off-task chat, blocks prompt injection and logs cost per feature, so you can see what off-task use costs. The playground runs entirely in your browser; the source and a self-hosted server are on GitHub. Free, MIT.",
+      "description": "A drop-in OpenAI-compatible proxy for a customer-facing chatbot. It redirects off-task chat, blocks prompt injection and logs cost per feature, so you can see what off-task use costs. The playground runs entirely in your browser; the source and a self-hosted server are on GitHub. Free, MIT.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f2fbe46e-f22f-445c-8151-c452b6fd3d78/edc62270ab08a4783b0b81f11d7ba3d4627f3632ba06549749dac8939199e7c4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/90ad43f0-101b-4a2a-917c-df14c3f4367f/b624aec2e59bdf2c8552d5877c88dde87e915eac505b192e0585dad834276878.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/steward-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SNVANQJLZXSNXM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 572,
+      "topics": [
+        "Open Source",
+        "Customer Communication",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Shop Honestly",
+      "tagline": "Honest reviews from social media, right where you shop",
+      "summaryZh": "待翻译：Honest reviews from social media, right where you shop",
+      "descriptionZh": "待翻译：Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.",
+      "description": "Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.",
+      "thumbnail": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/82f7c894-b93c-4b0d-8a87-d947b53d8dcf.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 314,
+      "comments": 94,
+      "featured": true,
+      "publishedAt": "2026-12-22T08:00:01Z",
+      "rank": 1,
+      "topics": [
+        "Chrome Extensions",
+        "E-Commerce",
+        "Shopping"
       ],
       "buckets": [],
-      "date": "2026-12-22",
-      "productHuntDate": "2026-12-21",
-      "lastUpdated": "2026-12-22T16:40:07.467Z"
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
+    },
+    {
+      "name": "Heltebog",
+      "tagline": "5e character sheet, 3D dice and campaign notes for iPhone",
+      "summaryZh": "待翻译：5e character sheet, 3D dice and campaign notes for iPhone",
+      "descriptionZh": "待翻译：Heltebog is the character sheet, dice and campaign notebook for 5e-style roleplaying games, on your iPhone. Make a hero in a minute and it fills in hit points, saves, skills, spell slots and the proficiency bonus. Tap any ability, save, skill or attack to roll; hold for advantage. Real 3D dice, a notebook per campaign, and an initiative tracker with the 331 SRD 5.2 monsters for the game master. Works offline. $2.99 once, no account, no subscription.",
+      "description": "Heltebog is the character sheet, dice and campaign notebook for 5e-style roleplaying games, on your iPhone. Make a hero in a minute and it fills in hit points, saves, skills, spell slots and the proficiency bonus. Tap any ability, save, skill or attack to roll; hold for advantage. Real 3D dice, a notebook per campaign, and an initiative tracker with the 331 SRD 5.2 monsters for the game master. Works offline. $2.99 once, no account, no subscription.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/7732f5d1-ceee-402a-98aa-2587986a81fc/36e696a0ab174f2b5d45dd0678b42da8cd4a84f926a71cea4c3d4cd853dc0fc6.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a8d1a70f-3aa1-4a54-ba84-2c9e01052fb4/53415ca7d919f5d2ee5cdc2ac71033d028d135905a3d6d075d24372859b960ec.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/heltebog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GKHZY4E2VYRD3H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 88,
+      "topics": [
+        "iOS",
+        "Tabletop Games",
+        "Games"
+      ],
+      "buckets": [],
+      "date": "2026-12-23",
+      "productHuntDate": "2026-12-22",
+      "lastUpdated": "2026-12-23T16:30:30.001Z"
     }
   ]
 }
