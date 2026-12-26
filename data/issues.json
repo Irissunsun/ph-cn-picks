@@ -1,6 +1,16 @@
 {
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "issues": [
+    {
+      "date": "2026-12-26",
+      "day": "26",
+      "title": "产品灵感日报 · 20 个新品",
+      "url": "./data/issues/2026-12-26.json",
+      "productHuntDate": "2026-12-25",
+      "productsCount": 20,
+      "lastUpdated": "2026-12-26T15:39:07.767Z",
+      "status": "live"
+    },
     {
       "date": "2026-12-25",
       "day": "25",
