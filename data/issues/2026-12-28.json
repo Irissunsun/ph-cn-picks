@@ -1,0 +1,564 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "productHuntDate": "2026-12-27",
+    "lastUpdated": "2026-12-28T19:58:04.498Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "28",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Product Hunt Wrapped 2026",
+      "tagline": "Your year as a maker on Product Hunt, as a story",
+      "summaryZh": "待翻译：Your year as a maker on Product Hunt, as a story",
+      "descriptionZh": "待翻译：A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.",
+      "description": "A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3a1c9a64-de84-4433-a726-49d89d883ebc/7bccaeaf1d15eb2895b19d3796400bf3b89fc359ab213e450ba59532ed913662.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9bceec51-8511-408c-a9c4-eccf36f26bed/530868ececa0ac89fd9e41e0a9c6aad042bb5af0db8ed2027883d12faa2c243f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/product-hunt-wrapped-2025?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 247,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:00:00Z",
+      "rank": 1,
+      "topics": [
+        "Open Source",
+        "GitHub",
+        "Product Hunt",
+        "Data Visualization"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "T3 Code v0.1.18",
+      "tagline": "Run all your coding agents from one open source app",
+      "summaryZh": "待翻译：Run all your coding agents from one open source app",
+      "descriptionZh": "待翻译：T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed.",
+      "description": "T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/290dc120-99f1-4e71-8abc-6b4e5e52e25d/449a0f5242b46d3cca987d68e7fbd6f09564c894a1498d7f544f0a1cc7154065.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/3ac9ccba-d50a-4a86-8802-1352c93e0630/8090caf96df9bfec364ff481fb8d0352ace1778fe01f0231b8be38f9590cf4dd.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 233,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Blood Browser",
+      "tagline": "A 26 MB headless browser written from scratch in Blood",
+      "summaryZh": "待翻译：A 26 MB headless browser written from scratch in Blood",
+      "descriptionZh": "待翻译：We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.",
+      "description": "We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.",
+      "thumbnail": "https://ph-files.imgix.net/6fef8484-27d6-436e-8bd0-e8c57664bf34.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/27a7a903-005b-4cef-955a-c679b1efbc86.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SORMKMIBLP37HL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 201,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Tower of HN",
+      "tagline": "Walk into Hacker News and hear the comments out loud",
+      "summaryZh": "待翻译：Walk into Hacker News and hear the comments out loud",
+      "descriptionZh": "待翻译：The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up.",
+      "description": "The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up.",
+      "thumbnail": "https://ph-files.imgix.net/95b83337-6a83-4d66-9a20-d073a2f77cda.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/03adf57f-591c-484c-84d6-8c4f1cb2d93d/b45a989a64abbdf4481b401d4801d3118382ec8833609d646a1f091f42b3cbf4.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SI54LLQYJG2FOM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 159,
+      "comments": 17,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "News",
+        "Artificial Intelligence",
+        "Audio"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Reverse API Engineer",
+      "tagline": "Turn websites into typed API clients",
+      "summaryZh": "待翻译：Turn websites into typed API clients",
+      "descriptionZh": "待翻译：Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.",
+      "description": "Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1eba80c2-4998-46c2-91ab-862acb96ded3/aa47d53daba957a41206b28955d6cca1634d3f991fe3822030ae4960182576ea.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/00bcb23e-833e-4cc5-9893-0d1f7cfbe356/5f65fe3a5c99f054b02197bd8683228ea9069526a2b1a97144e2823a2b9f9f9a.gif?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/QDJFKM7SDECVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 131,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Hy4.1-flash",
+      "tagline": "Tencent's cost-efficient 220B model, 1M context, with vision",
+      "summaryZh": "待翻译：Tencent's cost-efficient 220B model, 1M context, with vision",
+      "descriptionZh": "待翻译：Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.",
+      "description": "Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.",
+      "thumbnail": "https://ph-files.imgix.net/1bff885a-4fb0-4eba-8766-9e4b9ad50635.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/a608c1eb-48e7-4532-85f0-6941b0fba034.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GEVTL52NNR32FN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 123,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "ElevenLabs Voice Design v4",
+      "tagline": "Create realistic AI voices from a simple text description",
+      "summaryZh": "待翻译：Create realistic AI voices from a simple text description",
+      "descriptionZh": "待翻译：Transform your voice with Voice Design v4 AI Voice Changer. Create unique character voices for gaming, voiceovers, audiobooks, and more with Eleven v4.",
+      "description": "Transform your voice with Voice Design v4 AI Voice Changer. Create unique character voices for gaming, voiceovers, audiobooks, and more with Eleven v4.",
+      "thumbnail": "https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/18c9e832-578d-41e3-a058-9eba6db94637.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 108,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "API",
+        "Artificial Intelligence",
+        "Audio"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Canva Dream Lab",
+      "tagline": "Canva's rebuilt AI studio for image, video and audio",
+      "summaryZh": "待翻译：Canva's rebuilt AI studio for image, video and audio",
+      "descriptionZh": "待翻译：Dream Lab is Canva's rebuilt AI playground for image, video and audio. Start from a prompt, a reference image or a ready-made recipe, switch between models, then open the result in Canva to trim, resize and publish. Per Canva, it covers images, video clips, music and sound effects, and works with models like Canva Craft, GPT Image, Minimax and Seedance. On Free, Pro and Business plans.",
+      "description": "Dream Lab is Canva's rebuilt AI playground for image, video and audio. Start from a prompt, a reference image or a ready-made recipe, switch between models, then open the result in Canva to trim, resize and publish. Per Canva, it covers images, video clips, music and sound effects, and works with models like Canva Craft, GPT Image, Minimax and Seedance. On Free, Pro and Business plans.",
+      "thumbnail": "https://ph-files.imgix.net/25afa056-f505-47fc-acb0-09c983c1a324.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/478582f1-4178-4fd9-a67d-5c7d21c1436b.avif?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/U5AM7JUGCRXBIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 104,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Traversal: Remote Desktop",
+      "tagline": "Remote Desktop for Mac on iPhone",
+      "summaryZh": "待翻译：Remote Desktop for Mac on iPhone",
+      "descriptionZh": "待翻译：Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.",
+      "description": "Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.",
+      "thumbnail": "https://ph-files.imgix.net/2c139929-d98a-471e-8b34-3060a60dde12.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/5865eb35-ccb1-454a-a5e2-f42cb9379cfa/93112ebd4ec331ce1526201f603f7ae61b70349dc7d7e4a34d66fda3bd4ab53e.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/traversal-remote-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/E5SHKV5UBDJMZ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 94,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "iOS",
+        "Mac",
+        "Remote Work"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Learning Loop Lab",
+      "tagline": "AI with moving diagrams",
+      "summaryZh": "待翻译：AI with moving diagrams",
+      "descriptionZh": "待翻译：12 free courses, 276 lessons: AI, frontend, backend, databases, system design, DevOps, security, algorithms, mobile. Step through and watch it all run.",
+      "description": "12 free courses, 276 lessons: AI, frontend, backend, databases, system design, DevOps, security, algorithms, mobile. Step through and watch it all run.",
+      "thumbnail": "https://ph-files.imgix.net/a6f3ac2a-ab05-4124-a8b3-b384c28b48b7.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c1ee3c23-7326-4261-a9e4-65e6dd0a7974.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/M2H7HNZPVUL2A5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 96,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Education",
+        "Software Engineering",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "KineForge Walker",
+      "tagline": "Watch a small robot learn to walk, live in your browser",
+      "summaryZh": "待翻译：Watch a small robot learn to walk, live in your browser",
+      "descriptionZh": "待翻译：Drag a slider through 77 minutes of training and watch a small simulated humanoid learn to stand, step and turn around. Then play with it live: tap the floor, shove it, make it younger. You can also switch on the old body with our design mistake, the one that made it walk sideways like a crab. Runs in your browser. Simulation only.",
+      "description": "Drag a slider through 77 minutes of training and watch a small simulated humanoid learn to stand, step and turn around. Then play with it live: tap the floor, shove it, make it younger. You can also switch on the old body with our design mistake, the one that made it walk sideways like a crab. Runs in your browser. Simulation only.",
+      "thumbnail": "https://ph-files.imgix.net/1e5e0429-fdd2-4569-b36f-1336f1b2a1b5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/0877879a-a438-4758-a21c-7b0a9a8bf889.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RB32PK4EZKJZAF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Robots",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "whatthefuck.in",
+      "tagline": "Everyday things, cut in half. A new chart every day.",
+      "summaryZh": "待翻译：Everyday things, cut in half. A new chart every day.",
+      "descriptionZh": "待翻译：Tap an everyday thing and it splits in half, like a cake. The layers inside show what it's really made of. A $6 latte? Mostly staff and rent. A one-hour meeting? 21 minutes of one person talking. An Olympic gold medal? About 1% gold. Real numbers where they exist, honest jokes where they don't. 13 categories, from work and dating to movies and festivals. A new chart every day. Free, no sign-up.",
+      "description": "Tap an everyday thing and it splits in half, like a cake. The layers inside show what it's really made of. A $6 latte? Mostly staff and rent. A one-hour meeting? 21 minutes of one person talking. An Olympic gold medal? About 1% gold. Real numbers where they exist, honest jokes where they don't. 13 categories, from work and dating to movies and festivals. A new chart every day. Free, no sign-up.",
+      "thumbnail": "https://ph-files.imgix.net/1c0f771b-c3b0-4b04-9e1e-c23088711150.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/7ad939d5-31bc-46b4-bcb3-03cfa301f95a/a5139a01d23fe57bc53f5dc0e04fc27dd0ae56d9f9a1e7be463b2d1263fadbda.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/whatthefuck-in?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3SDUGBRP4MSNP2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 84,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Funny",
+        "Entertainment",
+        "Data Visualization"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "AimYear",
+      "tagline": "The tracker that tells you when your work didn't count",
+      "summaryZh": "待翻译：The tracker that tells you when your work didn't count",
+      "descriptionZh": "待翻译：Every tracker agrees with whatever you log. AimYear judges it. You set one aim for the year, with a number and a date. Before you start a piece of work, Barnaby (an old tortoise, AimYear's AI character) says if it is expected to move the aim, and what would. Your week shows the days that moved it, not a streak. It runs in your browser with nothing to install, or inside Claude and ChatGPT over MCP, so there is nothing to replace.",
+      "description": "Every tracker agrees with whatever you log. AimYear judges it. You set one aim for the year, with a number and a date. Before you start a piece of work, Barnaby (an old tortoise, AimYear's AI character) says if it is expected to move the aim, and what would. Your week shows the days that moved it, not a streak. It runs in your browser with nothing to install, or inside Claude and ChatGPT over MCP, so there is nothing to replace.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f33e49fb-8630-4779-bde4-c1d8bc90f53c/d762ef6fcf53e6ffea013d9890fe4a56f3bc3523b4b48344be12220b3cfba910.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/71238039-9842-4ff6-94ea-acdd3a9a0550/791064db05028797e72d34de176f14de5083b232c26d56bb3b4e4c0b048e3c9e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/aimyear?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XWNXURWO3EWYUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 13,
+      "comments": 2,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 13,
+      "topics": [
+        "Android",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Podium",
+      "tagline": "The teleprompter camera for Reels and TikTok creators",
+      "summaryZh": "待翻译：The teleprompter camera for Reels and TikTok creators",
+      "descriptionZh": "待翻译：Podium is a teleprompter and camera in one app, for creators who freeze on camera. It's made for vertical videos like Instagram Reels and TikToks. Your script sits next to the lens, moves while you talk and waits when you pause. It's free to start on iPhone, iPad, and Android phones and tablets, needs no account, and keeps your scripts and videos on your device.",
+      "description": "Podium is a teleprompter and camera in one app, for creators who freeze on camera. It's made for vertical videos like Instagram Reels and TikToks. Your script sits next to the lens, moves while you talk and waits when you pause. It's free to start on iPhone, iPad, and Android phones and tablets, needs no account, and keeps your scripts and videos on your device.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/908aef9c-f34b-4d8e-a062-3bac79f08540/5787a55dbe86fbaba28ee43015ac470822838d5eafd268cb4b2616faf602e0ca.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/3d1fac2a-e387-4247-9074-acacbcb8bf0c/76443628ef19da8dcab4ef135b94db6fa74449370704c60744a07c8ba96ab2eb.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/podium-8?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/R57TGRJSCI7A4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 12,
+      "comments": 7,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 14,
+      "topics": [
+        "Android",
+        "iOS",
+        "Video"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Andika",
+      "tagline": "AI Coding Agent",
+      "summaryZh": "待翻译：AI Coding Agent",
+      "descriptionZh": "待翻译：Andika is the greatest way to build Ambitious Software. No subscription • Agent day top-ups only • Unlimited Agent Usage.",
+      "description": "Andika is the greatest way to build Ambitious Software. No subscription • Agent day top-ups only • Unlimited Agent Usage.",
+      "thumbnail": "https://ph-files.imgix.net/f68b518b-d991-432f-96a9-ed9d58361ec5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/cd16261f-bb34-4af0-abfb-fe3f489b73af.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/andika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/Z5XTALFWNWSXBR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 11,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 15,
+      "topics": [
+        "Software Engineering",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Halvr",
+      "tagline": "AI Cost Tracking by Customer and Feature",
+      "summaryZh": "待翻译：AI Cost Tracking by Customer and Feature",
+      "descriptionZh": "待翻译：Halvr helps teams track AI API costs by customer and feature. It checks each request's estimated cost against limits before it reaches the provider. Free trial: 14 days or 10,000 requests, whichever comes first; providers bill separately.",
+      "description": "Halvr helps teams track AI API costs by customer and feature. It checks each request's estimated cost against limits before it reaches the provider. Free trial: 14 days or 10,000 requests, whichever comes first; providers bill separately.",
+      "thumbnail": "https://ph-files.imgix.net/41fa63f8-8639-4022-84cc-d3d4b73024da.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/5112e369-fc27-4f2e-9f7a-66c38581c908.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/halvr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/F4AKTBCC5WXG3S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 10,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 16,
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Sessionkeep",
+      "tagline": "Keep, search, share and restore every Claude Code session",
+      "summaryZh": "待翻译：Keep, search, share and restore every Claude Code session",
+      "descriptionZh": "待翻译：Claude Code deletes your sessions after 30 days by default. Sessionkeep saves them in an encrypted archive on your Mac. Search every project, share a session as a web page, restore deleted ones, and let Claude look up old work through MCP. Free and open source.",
+      "description": "Claude Code deletes your sessions after 30 days by default. Sessionkeep saves them in an encrypted archive on your Mac. Search every project, share a session as a web page, restore deleted ones, and let Claude look up old work through MCP. Free and open source.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/8e6eb26b-c07f-4631-9c68-212d78e3cd55/b18e93eb36a9459bf0c45bc12d4d66839fb4084469755c6a5834e034450f12a2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/48b274e9-9825-455c-878a-309e92c3b90c/809f9ae093f3b90b81db03ef84070ea4eb13dd16da3eba5eaf9474cc993945ec.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sessionkeep?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/C2GRMLEH7SCHS5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 9,
+      "comments": 16,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 17,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "SourceIQ",
+      "tagline": "From RFP to supplier shortlist in minutes",
+      "summaryZh": "待翻译：From RFP to supplier shortlist in minutes",
+      "descriptionZh": "待翻译：SourceIQ turns fragmented supplier data into decision-ready shortlists for category managers. Upload an RFP or describe what you're sourcing, and get a ranked shortlist from your internal and external supplier networks, with the reasons each supplier fits. Search in plain language with NAICS, location and certification filters, request quotes, and track budgets, spend and performance. Works alongside your ERP. Category managers get 2 months free (individual use).",
+      "description": "SourceIQ turns fragmented supplier data into decision-ready shortlists for category managers. Upload an RFP or describe what you're sourcing, and get a ranked shortlist from your internal and external supplier networks, with the reasons each supplier fits. Search in plain language with NAICS, location and certification filters, request quotes, and track budgets, spend and performance. Works alongside your ERP. Category managers get 2 months free (individual use).",
+      "thumbnail": "https://ph-files.imgix.net/5c6fe093-002d-46b6-8048-e5fc4bf244e0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/51c03b7a-4591-4a9a-b6db-b655052af757.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sourceiq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MHRZIXFPLFSSIU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 118,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "Business Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Telisik",
+      "tagline": "Search 23 public libraries at once, quoted word for word",
+      "summaryZh": "待翻译：Search 23 public libraries at once, quoted word for word",
+      "descriptionZh": "待翻译：A search page for questions where the source matters. One query goes from your browser to up to 23 public libraries: Wikipedia, Stack Exchange, Hacker News, GitHub, OpenAlex, Europe PMC, Internet Archive, Open Library and more. Results are ranked with a formula printed on the page and quoted word for word. No server, no account, no generated text.",
+      "description": "A search page for questions where the source matters. One query goes from your browser to up to 23 public libraries: Wikipedia, Stack Exchange, Hacker News, GitHub, OpenAlex, Europe PMC, Internet Archive, Open Library and more. Results are ranked with a formula printed on the page and quoted word for word. No server, no account, no generated text.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/93a2c92a-74d4-44a6-8c53-d4b66a99ecfd/73b7609fd8a8013379e539285c0775efc0cf0b8409285bb765edbc8271d24dae.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/deb488e6-41cb-4620-bcdf-9a041c742aa6/2c567329fb6ad26a27daaa2ad74280df3a24ddf353e800aa417ba6f4a61cae76.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/telisik?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GIUVB3AADQEKCE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 395,
+      "topics": [
+        "Open Source",
+        "Privacy",
+        "GitHub",
+        "Search"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    },
+    {
+      "name": "Startupzel",
+      "tagline": "Buy and sell startups. Free listing. No commission.",
+      "summaryZh": "待翻译：Buy and sell startups. Free listing. No commission.",
+      "descriptionZh": "待翻译：A marketplace for startups and side projects. List for free, pay no commission, and message buyers or sellers directly. Verified listings get featured, so buyers can trust what they see.",
+      "description": "A marketplace for startups and side projects. List for free, pay no commission, and message buyers or sellers directly. Verified listings get featured, so buyers can trust what they see.",
+      "thumbnail": "https://ph-files.imgix.net/2597e524-20a0-4cb3-8e2b-84a54004bfd5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/bba66c6d-e22d-4cb7-ac31-11033886c2bb.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/startupzel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WMXS4PAOCF7YJG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 12,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 13,
+      "topics": [
+        "Side Project",
+        "Business"
+      ],
+      "buckets": [],
+      "date": "2026-12-28",
+      "productHuntDate": "2026-12-27",
+      "lastUpdated": "2026-12-28T19:58:04.498Z"
+    }
+  ]
+}
