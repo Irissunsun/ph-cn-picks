@@ -1,0 +1,565 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "productHuntDate": "2026-12-28",
+    "lastUpdated": "2026-12-29T17:10:15.387Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "29",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "AI Engineering from Scratch",
+      "tagline": "From neural nets to production AI in 542 free lessons",
+      "summaryZh": "待翻译：From neural nets to production AI in 542 free lessons",
+      "descriptionZh": "待翻译：Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
+      "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 252,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Open Source",
+        "Education",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Conjuro",
+      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+      "summaryZh": "待翻译：Client calls to tasks to invoices, nothing goes unbilled",
+      "descriptionZh": "待翻译：Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.",
+      "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/699210ff-431c-43c9-b2e2-28d5d44e2194.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 231,
+      "comments": 54,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Task Management",
+        "Freelance",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "World Model for Agentic Commerce",
+      "tagline": "Stress-test your store checkout with AI agents before launch",
+      "summaryZh": "待翻译：Stress-test your store checkout with AI agents before launch",
+      "descriptionZh": "待翻译：Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed.",
+      "description": "Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed.",
+      "thumbnail": "https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/958d82bf-50a0-4eaa-b32e-9b79cac988ea.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HR5UPAH62A437N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 204,
+      "comments": 27,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Fintech",
+        "Payments",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "AIWriteBook",
+      "tagline": "Write, edit, format and distribute books in your voice",
+      "summaryZh": "待翻译：Write, edit, format and distribute books in your voice",
+      "descriptionZh": "待翻译：AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.",
+      "description": "AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/2dafe5be-dbaa-4b61-8f41-b63a07c7185e/b2c7d5e32b31f112dcd13a325a60ede483a343a11980715c5915b84a5e2937b1.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 197,
+      "comments": 131,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Writing",
+        "Artificial Intelligence",
+        "Books"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Claude Cross-Project Messaging",
+      "tagline": "Let your Claude projects talk to each other",
+      "summaryZh": "待翻译：Let your Claude projects talk to each other",
+      "descriptionZh": "待翻译：Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings.",
+      "description": "Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings.",
+      "thumbnail": "https://ph-files.imgix.net/76875aff-f0fe-489d-9925-06decbb83afa.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/256c07b7-d353-4588-9242-f66776fce639.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/IKDPB44LTGOUG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 179,
+      "comments": 11,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Productivity",
+        "Task Management",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "ZigZag",
+      "tagline": "Modern tools for machine embroidery",
+      "summaryZh": "待翻译：Modern tools for machine embroidery",
+      "descriptionZh": "待翻译：ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine.",
+      "description": "ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine.",
+      "thumbnail": "https://ph-files.imgix.net/3757c5b4-aac7-4aa6-aff3-26c63508ed12.avif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/1e3cd580-2700-4d65-af37-049aa71844ec.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XEV7VMXSHEOQ6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 140,
+      "comments": 6,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Design Tools",
+        "Open Source",
+        "Clothing"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Willow Notetaker for iOS",
+      "tagline": "Meeting notes you can take with you",
+      "summaryZh": "待翻译：Meeting notes you can take with you",
+      "descriptionZh": "待翻译：Willow Notetaker is coming to iOS. It lets you take notes right from the Willow app. Revisit the transcript, see decisions and action items, or ask Willow about a detail you missed.",
+      "description": "Willow Notetaker is coming to iOS. It lets you take notes right from the Willow app. Revisit the transcript, see decisions and action items, or ask Willow about a detail you missed.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/73b45c93-10a0-4e9f-a30a-9ffca1fd2e98/6d5e58ceaf6c54f85096662755ba4f705c70d4a3b50f98c618a3d40747875ca0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a099cb15-6ee6-4dc8-b173-1e7a3bb46529/791097d132adb1678e883c6350ae2e168781b748d5530fe0f9c6374f61d073a1.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YYWKUQDXJEBTJM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 117,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "iOS",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Lanes by Polylane",
+      "tagline": "Autonomous agents that continually improve your software",
+      "summaryZh": "待翻译：Autonomous agents that continually improve your software",
+      "descriptionZh": "待翻译：Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.",
+      "description": "Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/16c5259d-a916-4496-975b-d0c80b738b7f/c0ee44a4afdbc35ae0051fbdd30f6058967772f353ce2147d3b9715e1d98683a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/15cbbb92-30c9-4384-a8f2-6fa678f26fc7.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CWWCLEUFM3CMWJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 109,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "NotClass",
+      "tagline": "A whiteboard with an AI teacher that won’t think for you",
+      "summaryZh": "待翻译：A whiteboard with an AI teacher that won’t think for you",
+      "descriptionZh": "待翻译：Say what you think happens. notclass draws it on a whiteboard, plays it out, and you see where it breaks. Then you get something to pull and a question to answer, not another paragraph. Ask by voice or text, or add your own lecture. Free to try.",
+      "description": "Say what you think happens. notclass draws it on a whiteboard, plays it out, and you see where it breaks. Then you get something to pull and a question to answer, not another paragraph. Ask by voice or text, or add your own lecture. Free to try.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f90053c4-27d6-4a52-93d3-2a660b2b529c/5011d132d9c4d32c55bff6c3dfd5417dd743abbe3ab0034bd75e572a1ab1825b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/aba7e195-1515-41c9-a81f-25e6d71e068c/61f9edecb013981fc2111ff47a2e41da5f9e0e5d37ab26106bfb2e86e86287b3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/notclass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PJG2COWNUZDPUH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 108,
+      "comments": 12,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Education",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "visiongrep",
+      "tagline": "grep for images, built for AI agents",
+      "summaryZh": "待翻译：grep for images, built for AI agents",
+      "descriptionZh": "待翻译：A command-line tool that finds images in a folder from a text description, an example photo, or both. Runs CLIP locally, no uploads or API keys. Made for Claude Code, Codex and other coding agents, but works fine manually as well. Open source, MIT.",
+      "description": "A command-line tool that finds images in a folder from a text description, an example photo, or both. Runs CLIP locally, no uploads or API keys. Made for Claude Code, Codex and other coding agents, but works fine manually as well. Open source, MIT.",
+      "thumbnail": "https://ph-files.imgix.net/c04e6188-63b1-4c77-ada5-fe8f4bfeb5f8.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/e711cc66-9689-400a-b61e-d5751cb5f0c1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/visiongrep?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WCKAY5KGJWU4IF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 101,
+      "comments": 17,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Grind",
+      "tagline": "A macOS app for managing your beats and loops",
+      "summaryZh": "待翻译：A macOS app for managing your beats and loops",
+      "descriptionZh": "待翻译：Grind is a macOS app for managing your beats and loops. It helps you find them, track who you sent them to, and keep the contract with each one you place. Search your library by tag, BPM or key. Send a pack from your own Gmail or iMessage, see who opened your email, and check what an artist already has before you send again. Your files stay in your own folders. The free account needs no card. Grind Pro adds Kit Builder, which makes a drum kit from your FL Studio and Ableton projects.",
+      "description": "Grind is a macOS app for managing your beats and loops. It helps you find them, track who you sent them to, and keep the contract with each one you place. Search your library by tag, BPM or key. Send a pack from your own Gmail or iMessage, see who opened your email, and check what an artist already has before you send again. Your files stay in your own folders. The free account needs no card. Grind Pro adds Kit Builder, which makes a drum kit from your FL Studio and Ableton projects.",
+      "thumbnail": "https://ph-files.imgix.net/a925592d-1cd7-4ed6-9c7b-bd260ebd7ab2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/92d3c868-058d-4aab-93f9-61b4b5cee976.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/grind-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CI7ON7G7HD6UXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 94,
+      "comments": 10,
+      "featured": true,
+      "publishedAt": "2026-12-28T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Mac",
+        "Music",
+        "Audio"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "AimYear",
+      "tagline": "The tracker that tells you when your work didn't count",
+      "summaryZh": "待翻译：The tracker that tells you when your work didn't count",
+      "descriptionZh": "待翻译：Every tracker agrees with whatever you log. AimYear judges it. You set one aim for the year, with a number and a date. Before you start a piece of work, Barnaby (an old tortoise, AimYear's AI character) says if it is expected to move the aim, and what would. Your week shows the days that moved it, not a streak. It runs in your browser with nothing to install, or inside Claude and ChatGPT over MCP, so there is nothing to replace.",
+      "description": "Every tracker agrees with whatever you log. AimYear judges it. You set one aim for the year, with a number and a date. Before you start a piece of work, Barnaby (an old tortoise, AimYear's AI character) says if it is expected to move the aim, and what would. Your week shows the days that moved it, not a streak. It runs in your browser with nothing to install, or inside Claude and ChatGPT over MCP, so there is nothing to replace.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/f33e49fb-8630-4779-bde4-c1d8bc90f53c/d762ef6fcf53e6ffea013d9890fe4a56f3bc3523b4b48344be12220b3cfba910.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/71238039-9842-4ff6-94ea-acdd3a9a0550/791064db05028797e72d34de176f14de5083b232c26d56bb3b4e4c0b048e3c9e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/aimyear?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XWNXURWO3EWYUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 17,
+      "comments": 4,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 12,
+      "topics": [
+        "Android",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "AI Visibility by Screpy",
+      "tagline": "Track your brand in ChatGPT, Gemini & other AI answers",
+      "summaryZh": "待翻译：Track your brand in ChatGPT, Gemini & other AI answers",
+      "descriptionZh": "待翻译：AI Visibility by Screpy is an AI search monitoring tool for AI SEO, generative engine optimization (GEO) and answer engine optimization (AEO). Track brand mentions across ChatGPT, Gemini, Perplexity, Claude, Qwen and DeepSeek. Measure AI visibility, competitor rankings, share of voice and sentiment. Explore AI citations, source domains, exact URLs and original answers. Export CSV/Excel or access data via REST API and MCP.",
+      "description": "AI Visibility by Screpy is an AI search monitoring tool for AI SEO, generative engine optimization (GEO) and answer engine optimization (AEO). Track brand mentions across ChatGPT, Gemini, Perplexity, Claude, Qwen and DeepSeek. Measure AI visibility, competitor rankings, share of voice and sentiment. Explore AI citations, source domains, exact URLs and original answers. Export CSV/Excel or access data via REST API and MCP.",
+      "thumbnail": "https://ph-files.imgix.net/b3a8a2fc-7ccf-49b5-93f3-7693dbfc6b17.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/b3ad1bde-3c3e-4c31-9228-d6b9ed2df543.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/screpy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FN5VJN7XHPANFI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 17,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 13,
+      "topics": [
+        "Marketing",
+        "SEO",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Figma to Tailwind CSS AI",
+      "tagline": "Convert Figma designs, then improve the code with AI",
+      "summaryZh": "待翻译：Convert Figma designs, then improve the code with AI",
+      "descriptionZh": "待翻译：Turn Figma designs into HTML and Tailwind CSS, then use AI to improve the generated code. Preview the result, refine the output and take it into your development workflow. This launch focuses on the AI edition within the existing Figma to Tailwind CSS product family.",
+      "description": "Turn Figma designs into HTML and Tailwind CSS, then use AI to improve the generated code. Preview the result, refine the output and take it into your development workflow. This launch focuses on the AI edition within the existing Figma to Tailwind CSS product family.",
+      "thumbnail": "https://ph-files.imgix.net/3316b403-0f0a-48b3-aa28-307c0f1f992d.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/a584b5bf-841a-4583-8df2-994fadb50583.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/figma-to-tailwind-css?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/HMXGLHHJOEA72Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 1,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 77,
+      "topics": [
+        "Design Tools",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "RouterDoc",
+      "tagline": "Find out why your Wi-Fi is slow, and fix it",
+      "summaryZh": "待翻译：Find out why your Wi-Fi is slow, and fix it",
+      "descriptionZh": "待翻译：Slow Wi-Fi? RouterDoc runs a one-tap check of your router link, DNS, internet and speed, then tells you in plain language what's wrong and walks you through the fix. See every device on your Wi-Fi, test room by room for dead spots, track speed history, and ask questions with on-device Apple Intelligence. Ping, traceroute and DNS tools included. Completely free. No subscription, no ads, no data collected. Optional tip jar.",
+      "description": "Slow Wi-Fi? RouterDoc runs a one-tap check of your router link, DNS, internet and speed, then tells you in plain language what's wrong and walks you through the fix. See every device on your Wi-Fi, test room by room for dead spots, track speed history, and ask questions with on-device Apple Intelligence. Ping, traceroute and DNS tools included. Completely free. No subscription, no ads, no data collected. Optional tip jar.",
+      "thumbnail": "https://ph-files.imgix.net/1537a5a0-2201-4781-8b19-eaec144e5953.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/e416720f-5f93-4672-b2df-277490954340.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/routerdoc?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MTSG4FYAPUXT3R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 496,
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Wi-Fi"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "tolstack",
+      "tagline": "Tolerance stack-up from a STEP assembly, straight to Excel",
+      "summaryZh": "待翻译：Tolerance stack-up from a STEP assembly, straight to Excel",
+      "descriptionZh": "待翻译：Pick a gap between two faces of a STEP assembly. tolstack finds the chain of parts in between, reads the tolerances from your 2D PDF drawings or the general-tolerance table, and gives worst case, RSS, Cp/Cpk and Monte Carlo results in an Excel file with live formulas, a section picture and a reviewer sign-off block. Web app and CLI. Free, MIT.",
+      "description": "Pick a gap between two faces of a STEP assembly. tolstack finds the chain of parts in between, reads the tolerances from your 2D PDF drawings or the general-tolerance table, and gives worst case, RSS, Cp/Cpk and Monte Carlo results in an Excel file with live formulas, a section picture and a reviewer sign-off block. Web app and CLI. Free, MIT.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/57845c4b-f27a-48df-9690-0c29457b8ebc/46d775235227db87e0f24bdd5e6fd13b66f90c7dbcfa43b8971402be11afc8c3.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/63bcd308-322f-4c84-9f7c-5dccfe067921/115b88539ecfb82ca1692fd0694148cc3a265ce98a190427b27df791f1250a03.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tolstack?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VNBXUOPHPSNN6G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 496,
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Hardware",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Noteverse",
+      "tagline": "Infinite canvas notes app for iPhone, Android and web",
+      "summaryZh": "待翻译：Infinite canvas notes app for iPhone, Android and web",
+      "descriptionZh": "待翻译：Organize your ideas on an infinite canvas: notes, images, voice notes, sketches, folders, zones and links in spaces that nest without limits. Private and on your device. iOS, Android, web.",
+      "description": "Organize your ideas on an infinite canvas: notes, images, voice notes, sketches, folders, zones and links in spaces that nest without limits. Private and on your device. iOS, Android, web.",
+      "thumbnail": "https://ph-files.imgix.net/161ca743-da17-471d-a413-c5bce55d3746.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a1ff68e9-49e9-4a60-8617-69b41879172a/4bfff800565b05453f6f4af1b8123f89e395b197cfa30f4cf14d5e14834d3cf0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/noteverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TKNINS7TNNW5FA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 496,
+      "topics": [
+        "Android",
+        "Productivity",
+        "Writing",
+        "Notes"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Intown",
+      "tagline": "Turn X recommendation threads into Google Maps lists",
+      "summaryZh": "待翻译：Turn X recommendation threads into Google Maps lists",
+      "descriptionZh": "待翻译：Someone asks X for the best cheesesteak in Philly and gets dozens of replies. Tag @intownbot in the thread and it replies with a map: every place it could match, ranked by how many people named it, with what they said and a link to each post. Save the list to Google Maps or download a CSV. It's free, with no limit on places per list and no sign-up beyond your X account. For anyone who bookmarks recommendation threads and never opens them again.",
+      "description": "Someone asks X for the best cheesesteak in Philly and gets dozens of replies. Tag @intownbot in the thread and it replies with a map: every place it could match, ranked by how many people named it, with what they said and a link to each post. Save the list to Google Maps or download a CSV. It's free, with no limit on places per list and no sign-up beyond your X account. For anyone who bookmarks recommendation threads and never opens them again.",
+      "thumbnail": "https://ph-files.imgix.net/18931a3a-1b62-4fe6-bd5e-b92be9aa299f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/b2ddc5a2-f9c6-495e-b250-88e23c457c56.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/intown?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/W3KXIP66YO4UTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 8,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 14,
+      "topics": [
+        "Twitter",
+        "Travel",
+        "Maps"
+      ],
+      "buckets": [],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "RivalSight",
+      "tagline": "Competitor price & promo monitoring for online stores",
+      "summaryZh": "待翻译：Competitor price & promo monitoring for online stores",
+      "descriptionZh": "待翻译：RivalSight watches your competitors' prices, promotions and bundles, stock, new launches, delivery and returns, then tells you what changed and what to do. You get a weekly report with suggested actions, urgent alerts when a rival makes a big move (like cutting your best seller by 20%), and a live dashboard. Built for independent online stores in the EU. 14-day free trial, no credit card.",
+      "description": "RivalSight watches your competitors' prices, promotions and bundles, stock, new launches, delivery and returns, then tells you what changed and what to do. You get a weekly report with suggested actions, urgent alerts when a rival makes a big move (like cutting your best seller by 20%), and a live dashboard. Built for independent online stores in the EU. 14-day free trial, no credit card.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/688bb7b8-4723-45ee-8871-bd7cdc9d3f62/8aac6218bf54cc6d38c48dedfc727ef88318e35ff8bdfde11c5e486e11d5dc16.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/156e8f7c-2dcf-42e9-8277-bd5f98c963bd.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/rivalsight?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/56TV443YHZ7N2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 496,
+      "topics": [
+        "Analytics",
+        "SaaS",
+        "E-Commerce"
+      ],
+      "buckets": [],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    },
+    {
+      "name": "Blackjack 21: Las Vegas House",
+      "tagline": "Offline blackjack at a neon Vegas table, with hints",
+      "summaryZh": "待翻译：Offline blackjack at a neon Vegas table, with hints",
+      "descriptionZh": "待翻译：Classic blackjack for Android at a glowing neon casino table. Hit, stand, double down and split against up to 5 AI players at a 6-seat table; blackjack pays 3 to 2. Built-in strategy hints and detailed stats help you learn. Works offline, progress saved on your device. Virtual chips only: no real-money gambling, chips have no cash value.",
+      "description": "Classic blackjack for Android at a glowing neon casino table. Hit, stand, double down and split against up to 5 AI players at a 6-seat table; blackjack pays 3 to 2. Built-in strategy hints and detailed stats help you learn. Works offline, progress saved on your device. Virtual chips only: no real-money gambling, chips have no cash value.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/795868cb-ad2e-4419-a7df-b32853c12b8e/509e0869ddfb8a7bf0ad16940e3e2ed23725f796dd78fbe748f0c4bbddea9a8a.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/6bf6a2f7-2af2-44e5-a4e5-52d130086726/5d374e2919f1236a425273de711d0a7823ae2f39196c9a604c6201a6af1e1a84.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/blackjack-21-las-vegas-house?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NFQDPIAUXFUE2P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 496,
+      "topics": [
+        "Android",
+        "Card Games",
+        "Free Games"
+      ],
+      "buckets": [],
+      "date": "2026-12-29",
+      "productHuntDate": "2026-12-28",
+      "lastUpdated": "2026-12-29T17:10:15.387Z"
+    }
+  ]
+}
