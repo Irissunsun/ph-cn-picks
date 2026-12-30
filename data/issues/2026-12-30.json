@@ -1,0 +1,565 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "productHuntDate": "2026-12-29",
+    "lastUpdated": "2026-12-30T19:53:32.913Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "30",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Claude Saved Logins",
+      "tagline": "Let Claude sign in to websites and keep working for you",
+      "summaryZh": "待翻译：Let Claude sign in to websites and keep working for you",
+      "descriptionZh": "待翻译：Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.",
+      "description": "Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.",
+      "thumbnail": "https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 288,
+      "comments": 10,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Mito Upload Your Existing Labs",
+      "tagline": "Upload your last labs, get a cheaper retest plan",
+      "summaryZh": "待翻译：Upload your last labs, get a cheaper retest plan",
+      "descriptionZh": "待翻译：Drop in your last lab report from Quest, Labcorp or your hospital portal. In about 30 seconds Mito reads every result, shows what was flagged, and builds a retest plan with a reason for each test. Member prices start at a few dollars per test (membership from $9/month, plus a lab draw fee). No account needed.",
+      "description": "Drop in your last lab report from Quest, Labcorp or your hospital portal. In about 30 seconds Mito reads every result, shows what was flagged, and builds a retest plan with a reason for each test. Member prices start at a few dollars per test (membership from $9/month, plus a lab draw fee). No account needed.",
+      "thumbnail": "https://ph-files.imgix.net/b28e0b89-1779-494b-91df-2b41d07f84ce.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/500ecc4d-c2dd-4115-93c7-e03fbf210425.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/mito-health?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PU4OQRCZVZRWEC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 196,
+      "comments": 20,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Health & Fitness",
+        "Artificial Intelligence",
+        "Medical"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "tagline": "Open-source AI agent for secure computer automation",
+      "summaryZh": "待翻译：Open-source AI agent for secure computer automation",
+      "descriptionZh": "待翻译：NVIDIA NOCA is an open-source research toolkit for AI agents that work across desktop apps, browsers, and terminals. Give an agent a task in natural language, run it on an isolated machine, configure models for planning and execution, and inspect its actions and results. Built with NVIDIA OpenShell, NOCA helps researchers evaluate computer-use agents with security controls and human oversight. Copy",
+      "description": "NVIDIA NOCA is an open-source research toolkit for AI agents that work across desktop apps, browsers, and terminals. Give an agent a task in natural language, run it on an isolated machine, configure models for planning and execution, and inspect its actions and results. Built with NVIDIA OpenShell, NOCA helps researchers evaluate computer-use agents with security controls and human oversight. Copy",
+      "thumbnail": "https://ph-files.imgix.net/cf242a56-5926-4b9d-99eb-cde2d4694b79.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7ab9ac0b-2583-4771-b7fc-e236627464d6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MY5XFZEYNTXO2D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 173,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Cloudy",
+      "tagline": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "summaryZh": "待翻译：Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "descriptionZh": "待翻译：Check how many requests you have left, find the Worker behind a spike in errors, or see if a deploy went live. Switch between Cloudflare accounts or view them together. Cloudy is free, open source, and read-only. It runs on Apple silicon Macs with macOS 15 or later.",
+      "description": "Check how many requests you have left, find the Worker behind a spike in errors, or see if a deploy went live. Switch between Cloudflare accounts or view them together. Cloudy is free, open source, and read-only. It runs on Apple silicon Macs with macOS 15 or later.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a70d81b2-ae7a-49d9-bddc-0a5d2f7ed09e/2f72065d02342f204699ff9a9054fc3172c5ad352c37eb80d01f0813f7e0f438.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/9890f976-5af5-452d-bdf3-b4fa25471be7/7852403d401e23b20ca00fd9dc44cc85bc6922c9b8fa88f84d034363a4e19453.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/cloudy-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MHKOF4YUUOGI4J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 166,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Perplexity Guardian 1 Decider",
+      "tagline": "A fast security model that scores threats in one pass",
+      "summaryZh": "待翻译：A fast security model that scores threats in one pass",
+      "descriptionZh": "待翻译：Guardian 1 Decider is Perplexity's decision model for security detection. Ask a yes/no question in plain text about logs or agent traffic, such as prompt injection or phishing, and get a probability back in one pass. Per Perplexity, it scores 0.9229 AUPRC on its internal SecDetect set. $0.02 per million input tokens, via the Decisions API, Batch API and OpenRouter.",
+      "description": "Guardian 1 Decider is Perplexity's decision model for security detection. Ask a yes/no question in plain text about logs or agent traffic, such as prompt injection or phishing, and get a probability back in one pass. Per Perplexity, it scores 0.9229 AUPRC on its internal SecDetect set. $0.02 per million input tokens, via the Decisions API, Batch API and OpenRouter.",
+      "thumbnail": "https://ph-files.imgix.net/776357f6-955c-4a48-8071-a5d67d4a0e09.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/3c044b57-6550-4593-8ca7-8b3c1da6b9f6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/perplexity-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/N5B3WDQDNB5OO2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 133,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Wee Woo",
+      "tagline": "A security guard for your MacBook",
+      "summaryZh": "待翻译：A security guard for your MacBook",
+      "descriptionZh": "待翻译：Wee Woo is for when you're working in a café and need the toilet. Lock your MacBook and go. If someone picks it up, opens the lid or starts typing, it takes their photo and emails it to you, then tells them out loud that it did. If they've walked off with it, tap \"It's stolen\" and you'll get a new photo and location every five minutes while it's locked and online.",
+      "description": "Wee Woo is for when you're working in a café and need the toilet. Lock your MacBook and go. If someone picks it up, opens the lid or starts typing, it takes their photo and emails it to you, then tells them out loud that it did. If they've walked off with it, tap \"It's stolen\" and you'll get a new photo and location every five minutes while it's locked and online.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3a4f51d6-d408-4d19-b498-d322eadc8b9e/8e19d22dc47d665e91649f348556e221c98dc7c0d6502fb9f7f30e11613e151a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/21bd6919-0fe1-430e-809c-d15986f024ae/1a375c18ec95174cd9a09916cd656e0aa11542bef0a0d47b1fd26448f36f09df.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/wee-woo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/2V34M7BMXCDME2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 131,
+      "comments": 16,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Mac",
+        "Security"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Vessel",
+      "tagline": "The fastest React framework",
+      "summaryZh": "待翻译：The fastest React framework",
+      "descriptionZh": "待翻译：Everything you love about React, powered by a native server written in Blood.",
+      "description": "Everything you love about React, powered by a native server written in Blood.",
+      "thumbnail": "https://ph-files.imgix.net/12203b47-3edc-4d66-abe3-98a8a1f7c5d3.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/49b8458e-728b-469a-acbf-3c057a1a1090.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/vessel-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BIVGZJ4JM4BP3O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 113,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "Open Source",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Trinkets",
+      "tagline": "Tiny animated SVG illustrations",
+      "summaryZh": "待翻译：Tiny animated SVG illustrations",
+      "descriptionZh": "待翻译：Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.",
+      "description": "Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.",
+      "thumbnail": "https://ph-files.imgix.net/8742d3ef-572f-4ea4-a3f3-137948bbb670.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/10943227-bed9-4c22-8405-ce4db2005ccf.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/trinkets?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/RF37Y53J7OUKYC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 101,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Design Tools",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Invofox Field Provenance",
+      "tagline": "See where every extracted value came from",
+      "summaryZh": "待翻译：See where every extracted value came from",
+      "descriptionZh": "待翻译：Invofox turns documents into clean JSON. Now every value links back to the exact words it came from: click a field to see its source, or get word-level coordinates via API. Self Serve also adds Splitter and Classifier: one file in, every document out.",
+      "description": "Invofox turns documents into clean JSON. Now every value links back to the exact words it came from: click a field to see its source, or get word-level coordinates via API. Self Serve also adds Splitter and Classifier: one file in, every document out.",
+      "thumbnail": "https://ph-files.imgix.net/d2cb5a9c-f91f-48fc-a54d-c1ae6a19a88c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4999c36b-3fde-4e1b-bbd0-8279abed4dd1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/invofox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PBIR6APMBUT67L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 94,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Roque",
+      "tagline": "One workspace and shared memory for all your AI agents",
+      "summaryZh": "待翻译：One workspace and shared memory for all your AI agents",
+      "descriptionZh": "待翻译：Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.",
+      "description": "Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/6681d45a-8d88-4a06-8eb5-38db8742d993/a622b84b321a273413eec22cd8d6c2899858308e49ef6296cea73f4148319e35.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/11a04d79-973b-4c02-8e9d-1b859b3927f4/7822045eee759021ab2d96fb7fc6a0a398552899add7a1bf40211c39102a72ac.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/roque?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/MJL3OH7BCZLJIZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 93,
+      "comments": 21,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "TinyASR by Telegram",
+      "tagline": "Offline speech to text in 75 languages, about 35 MB a model",
+      "summaryZh": "待翻译：Offline speech to text in 75 languages, about 35 MB a model",
+      "descriptionZh": "待翻译：TinyASR is Telegram's open-source speech recognition library. Each model is a 30-38 MiB download and runs on the device: phone, desktop or browser. It covers 75 languages and script variants, with live streaming, punctuation, word timestamps, automatic paragraphs and spoken language detection. Try the web demo without installing anything, or build it into your app with the Rust library and C API. Free under GPL-3.0.",
+      "description": "TinyASR is Telegram's open-source speech recognition library. Each model is a 30-38 MiB download and runs on the device: phone, desktop or browser. It covers 75 languages and script variants, with live streaming, punctuation, word timestamps, automatic paragraphs and spoken language detection. Try the web demo without installing anything, or build it into your app with the Rust library and C API. Free under GPL-3.0.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/c2d7d6c2-3384-4e43-8a5f-00adc5d85e1f/d240cd1820bf049cc335f04a36eca926cbf6086ace56aa496f08bc33c259aa03.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/54b206c2-c9b7-49e8-b4b6-112a709d31f4/e9db23409029d51ed377bc5fe72f01f66d4d688a640ffb5b133f6dfad1bfd2d0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/telegram-messenger?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/VHDQLYLLW5QFG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 91,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Resaved",
+      "tagline": "Every post you saved. One library on your Mac",
+      "summaryZh": "待翻译：Every post you saved. One library on your Mac",
+      "descriptionZh": "待翻译：Resaved brings your saved posts from X, Instagram, Facebook, TikTok and LinkedIn into one fast, private library on your Mac. Search, organize into folders and watch videos. Free to start.",
+      "description": "Resaved brings your saved posts from X, Instagram, Facebook, TikTok and LinkedIn into one fast, private library on your Mac. Search, organize into folders and watch videos. Free to start.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a7222c53-a0f7-4490-b80a-051448ab2db2/7d29a2fb17d0fbd4800c39199ac49231b54674c029da8472a7123e12f70d4365.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/5c827c18-5004-46d6-ad85-f5878f384154/9150cf270ed82b32c379ce7a09b7e3c371afe9072cb9b86250fd97e1a460697e.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/resaved?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/X45TA7CX4RPWW5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 91,
+      "comments": 26,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 13,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Social Media"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Neuralis",
+      "tagline": "Self-hosted AI operating system for your team and agents",
+      "summaryZh": "待翻译：Self-hosted AI operating system for your team and agents",
+      "descriptionZh": "待翻译：Neuralis is a self-hosted AI operating system where people and agents share projects. An agent holds a seat under the same roles, spend caps and audit trail as your team. Pair your own computer: nothing on it is reachable until you grant it there. One command installs plugins made for Claude Code, Codex, Grok Build or Gemini CLI, and MCP servers join too. All your sources form one file tree, and agent edits can be reviewed and reverted. Desktop app or Docker. Public beta.",
+      "description": "Neuralis is a self-hosted AI operating system where people and agents share projects. An agent holds a seat under the same roles, spend caps and audit trail as your team. Pair your own computer: nothing on it is reachable until you grant it there. One command installs plugins made for Claude Code, Codex, Grok Build or Gemini CLI, and MCP servers join too. All your sources form one file tree, and agent edits can be reviewed and reverted. Desktop app or Docker. Public beta.",
+      "thumbnail": "https://ph-files.imgix.net/8e255255-0a1d-49cc-85d0-bcd792f5324c.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a3280c86-7fcf-4bb4-ba42-af4ce8b6e01f/7b0c215b05a414807ff7aef910331506db83837b023e2126a7076e94d27c1dcd.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/neuralis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/5GZL2J6KE75AXB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 89,
+      "comments": 19,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 14,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Stint Browser",
+      "tagline": "A headless browser in Rust for scripts, crawlers and agents",
+      "summaryZh": "待翻译：A headless browser in Rust for scripts, crawlers and agents",
+      "descriptionZh": "待翻译：Stint loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images, with no Chromium inside. Drive it with Playwright, Puppeteer, Selenium or MCP. Open source, Apache 2.0. Young: it covers part of the web platform, not all.",
+      "description": "Stint loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images, with no Chromium inside. Drive it with Playwright, Puppeteer, Selenium or MCP. Open source, Apache 2.0. Young: it covers part of the web platform, not all.",
+      "thumbnail": "https://ph-files.imgix.net/e01fcc70-ae8d-4997-9752-55135a8037b2.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/01266316-cd64-4c03-abef-fa81f66ec74e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/stint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NUDT6PASKWIT35?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 87,
+      "comments": 27,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 15,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Step Code",
+      "tagline": "StepFun’s coding agent for long-running tasks",
+      "summaryZh": "待翻译：StepFun’s coding agent for long-running tasks",
+      "descriptionZh": "待翻译：Step Code runs on desktop and in the terminal with Step 5 or your own model provider. Subagents can work on different files in parallel, each with its own context. Built-in static site hosting lets you share a live URL and roll back to earlier versions.",
+      "description": "Step Code runs on desktop and in the terminal with Step 5 or your own model provider. Subagents can work on different files in parallel, each with its own context. Built-in static site hosting lets you share a live URL and roll back to earlier versions.",
+      "thumbnail": "https://ph-files.imgix.net/d7fc25db-2e24-48b4-9515-24ff4785a049.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c5a41a2b-325e-44cc-8122-c9b3fa676071.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/step-3-5-flash?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6ZWRZ37CL4L7PW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 16,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Andromedus",
+      "tagline": "The open-source realtime database for TypeScript",
+      "summaryZh": "待翻译：The open-source realtime database for TypeScript",
+      "descriptionZh": "待翻译：Change a row and every open screen updates. Andromedus is an open-source TypeScript backend with a SQLite database, typed functions and live queries built in. Use it with Next.js or any React app, on web or mobile. Start on your laptop with one command and no account. Host it yourself, or use the managed service, which has a free plan. Already on Postgres? Keep it and add live updates.",
+      "description": "Change a row and every open screen updates. Andromedus is an open-source TypeScript backend with a SQLite database, typed functions and live queries built in. Use it with Next.js or any React app, on web or mobile. Start on your laptop with one command and no account. Host it yourself, or use the managed service, which has a free plan. Already on Postgres? Keep it and add live updates.",
+      "thumbnail": "https://ph-files.imgix.net/8c21bf21-83bd-44a8-b63d-0221e79acbfc.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c8c168d6-679d-4d59-8e78-9a9fe4ce0134.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/andromedus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KLO7NO2RDFGIHX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 7,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 17,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Database"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Poolside Desktop Assistant",
+      "tagline": "Run multiple coding agents on macOS",
+      "summaryZh": "待翻译：Run multiple coding agents on macOS",
+      "descriptionZh": "待翻译：Poolside Desktop Assistant is a macOS app for running multiple coding agents across projects and repositories. The Poolside Assistant extensions bring the same experience into VS Code and Visual Studio.",
+      "description": "Poolside Desktop Assistant is a macOS app for running multiple coding agents across projects and repositories. The Poolside Assistant extensions bring the same experience into VS Code and Visual Studio.",
+      "thumbnail": "https://ph-files.imgix.net/096ded75-e45b-48d6-9cea-3f3e86ee963d.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/8a7387fe-6083-47e8-a749-f726b2c71aa0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/poolside?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/75RHUBUO5VBU6J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 76,
+      "comments": 1,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 18,
+      "topics": [
+        "Mac",
+        "Software Engineering",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Kilat",
+      "tagline": "A small language for engineering maths with checked units",
+      "summaryZh": "待翻译：A small language for engineering maths with checked units",
+      "descriptionZh": "待翻译：Kilat is a small language written from scratch in Rust with no dependencies. Units and types are checked before a program runs, so 2 m + 3 kg is refused instead of printing a number. Scripts run in a sandbox with step and memory limits. The same engine runs as a 1.4 MB command-line program, in the browser playground and inside Python. Free, MIT.",
+      "description": "Kilat is a small language written from scratch in Rust with no dependencies. Units and types are checked before a program runs, so 2 m + 3 kg is refused instead of printing a number. Scripts run in a sandbox with step and memory limits. The same engine runs as a 1.4 MB command-line program, in the browser playground and inside Python. Free, MIT.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/50943d1a-f84f-4cdd-9157-13e70f3a3606/66e903afe25307641d1bd598df238d80e9d42ae84ff6c676f62a9c745128f34e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/02f04e1d-334b-4831-8b60-6c2629ff1f85/8d30311b8c23d72bcc9e7ee5c189c5be0a9aba81de7936f5a820f61b1c54e4bf.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/kilat-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CWJU26W464M7WI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 378,
+      "topics": [
+        "Open Source",
+        "Software Engineering",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Dinghy Chat",
+      "tagline": "Simple, open-source alternative to Crisp and Intercom",
+      "summaryZh": "待翻译：Simple, open-source alternative to Crisp and Intercom",
+      "descriptionZh": "待翻译：Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.",
+      "description": "Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.",
+      "thumbnail": "https://ph-files.imgix.net/162d411a-c7d7-4b6e-82a7-6281f211ac2f.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/5f7ac62a-51b5-4653-abb4-c97d12a8c7fc.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/dinghy-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FLYDUDK3HHY4HE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 103,
+      "comments": 41,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Open Source",
+        "Customer Communication",
+        "SaaS"
+      ],
+      "buckets": [],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    },
+    {
+      "name": "Geulsoe",
+      "tagline": "A typewriter diary for 2027 that never leaves your PC",
+      "summaryZh": "待翻译：A typewriter diary for 2027 that never leaves your PC",
+      "descriptionZh": "待翻译：One page a day on a 3D typewriter, with today's date already on the paper. No account, no subscription, no cloud. Write 3 pages free in your browser, then keep going in the $1.50 Windows app: unlimited notebooks saved as files on your PC, and a cat on the desk.",
+      "description": "One page a day on a 3D typewriter, with today's date already on the paper. No account, no subscription, no cloud. Write 3 pages free in your browser, then keep going in the $1.50 Windows app: unlimited notebooks saved as files on your PC, and a cat on the desk.",
+      "thumbnail": "https://ph-files.imgix.net/e8f275b8-4c89-4bd5-8c37-f27d1407a535.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/ae83620b-bef0-4e65-bd09-89f627e1baa5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/geulsoe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CAZ2T2BTQCGWIR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 75,
+      "comments": 9,
+      "featured": true,
+      "publishedAt": "2026-12-29T08:01:00Z",
+      "rank": 19,
+      "topics": [
+        "Windows",
+        "Writing",
+        "Cats"
+      ],
+      "buckets": [],
+      "date": "2026-12-30",
+      "productHuntDate": "2026-12-29",
+      "lastUpdated": "2026-12-30T19:53:32.913Z"
+    }
+  ]
+}
