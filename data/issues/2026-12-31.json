@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "productHuntDate": "2026-12-30",
+    "lastUpdated": "2026-12-31T17:06:56.869Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "31",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Dingbat",
+      "tagline": "A free Mac widget that tells you which app just dinged",
+      "summaryZh": "待翻译：A free Mac widget that tells you which app just dinged",
+      "descriptionZh": "待翻译：Heard a ding and can't tell where it came from? Dingbat is a free Mac widget that names the app or website and takes you back to it. It also sorts your last day of notifications into what needs you now and what can wait. Your history stays on your Mac.",
+      "description": "Heard a ding and can't tell where it came from? Dingbat is a free Mac widget that names the app or website and takes you back to it. It also sorts your last day of notifications into what needs you now and what can wait. Your history stays on your Mac.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/98118577-8fb9-4274-8053-5326c98a0321/45e8b31074b7a47ce82c493cabc6507aa37daf3c2d2b388233c949e27f03f9d5.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/7KMBK3M6WGC5HY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 235,
+      "comments": 31,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Wislet",
+      "tagline": "Your weather as a small living 3D island",
+      "summaryZh": "待翻译：Your weather as a small living 3D island",
+      "descriptionZh": "待翻译：Wislet shows your weather as a small 3D island. Palms bend with the wind, the water follows the tide, and the sun and moon stand where they stand outside. An old man lives there. He fishes in the morning and goes home when it rains. There are widgets and alerts for rain, tropical storms and earthquakes. The music is composed on your iPhone as it plays. Free, with no ads, account or tracking",
+      "description": "Wislet shows your weather as a small 3D island. Palms bend with the wind, the water follows the tide, and the sun and moon stand where they stand outside. An old man lives there. He fishes in the morning and goes home when it rains. There are widgets and alerts for rain, tropical storms and earthquakes. The music is composed on your iPhone as it plays. Free, with no ads, account or tracking",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5aa4571b-02f7-42fb-82ce-5e3e882d7f0d/ebd8f92e90d63a4b70048f27001f8898561b6919984d152136f78f732b3d41de.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/437a827c-7800-412a-93f8-b21b15337a68/281edbc8ca7d21c260f228c69cfc38893ff48ad9af38174e7490ea3669e17330.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 190,
+      "comments": 37,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "iOS",
+        "Weather",
+        "Design"
+      ],
+      "buckets": [
+        "design"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Bloodmotion",
+      "tagline": "Open-source software to turn HTML to video without a browser",
+      "summaryZh": "待翻译：Open-source software to turn HTML to video without a browser",
+      "descriptionZh": "待翻译：Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP into MP4, WebM, MOV or GIF from the command line. It has its own rendering engine, so there is no Chrome to install or start. In draft quality our first launch film renders 3.0x as fast as with HyperFrames. Change one word and only the frames that look different are drawn again. Runs on Linux, macOS and Windows, works with AI coding agents, Apache-2.0.",
+      "description": "Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP into MP4, WebM, MOV or GIF from the command line. It has its own rendering engine, so there is no Chrome to install or start. In draft quality our first launch film renders 3.0x as fast as with HyperFrames. Change one word and only the frames that look different are drawn again. Runs on Linux, macOS and Windows, works with AI coding agents, Apache-2.0.",
+      "thumbnail": "https://ph-files.imgix.net/fb961ab9-f5d2-47d3-b7b5-3bb3aa1deebf.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/af321879-6ee7-49c4-997e-e63cc12daf48.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3H65WDHSUUJWIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 173,
+      "comments": 20,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Video"
+      ],
+      "buckets": [
+        "developer",
+        "design"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Left on README",
+      "tagline": "See how you treat your coding agents, and what they cost",
+      "summaryZh": "待翻译：See how you treat your coding agents, and what they cost",
+      "descriptionZh": "待翻译：Left on README reads the chats your coding agents save on your computer and shows how you treat them: how long you keep them waiting, which questions you never answered, and what you keep repeating. It also adds up your tokens, subagents and MCP calls, and what they'd cost at API prices. Works with Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and Grok Build. Free and open source. It runs on your computer and uploads nothing.",
+      "description": "Left on README reads the chats your coding agents save on your computer and shows how you treat them: how long you keep them waiting, which questions you never answered, and what you keep repeating. It also adds up your tokens, subagents and MCP calls, and what they'd cost at API prices. Works with Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and Grok Build. Free and open source. It runs on your computer and uploads nothing.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/de0ed31b-1976-464e-a42d-5f0c3d4c4b3d/3be2645e6d6418344526a9c9a08d8d2d33f21b412b0d198d12eabc5e8e896af7.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/82d0d2f4-30aa-45b4-aeb6-1060cf9a1ed2/860c8b286355339966ea193ae4d2599de81dd08bf3e4b3049c917a3d30ed0073.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/left-on-readme?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/OCPO3WDXN7SGSU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 144,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "workflou",
+      "tagline": "AI wrote your app. Now see how it works.",
+      "summaryZh": "待翻译：AI wrote your app. Now see how it works.",
+      "descriptionZh": "待翻译：workflou reads your app's code and shows in plain English what happens when someone signs up or pays. Click a step to see what can stop it and which lines of code to send to your AI. Use it online, or as a Mac app with your own AI model.",
+      "description": "workflou reads your app's code and shows in plain English what happens when someone signs up or pays. Click a step to see what can stop it and which lines of code to send to your AI. Use it online, or as a Mac app with your own AI model.",
+      "thumbnail": "https://ph-files.imgix.net/0676d51b-6b60-4eab-b3dc-b3797cda9ea3.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c9d48b0f-5be6-4ea8-be49-43f94f5ceab6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/workflou?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/23QBKC22D5G4ZV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 139,
+      "comments": 32,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Vibe coding"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "GitHub Copilot Automations for JetBrains",
+      "tagline": "Schedule recurring AI coding tasks in JetBrains IDEs",
+      "summaryZh": "待翻译：Schedule recurring AI coding tasks in JetBrains IDEs",
+      "descriptionZh": "待翻译：GitHub Copilot Automations lets developers schedule recurring AI coding tasks directly inside JetBrains IDEs. Set up cron-based triggers, create workflows using automation templates and stop active runs whenever needed. Automate repetitive development tasks without manually starting every Copilot session",
+      "description": "GitHub Copilot Automations lets developers schedule recurring AI coding tasks directly inside JetBrains IDEs. Set up cron-based triggers, create workflows using automation templates and stop active runs whenever needed. Automate repetitive development tasks without manually starting every Copilot session",
+      "thumbnail": "https://ph-files.imgix.net/21d7ff33-b603-4ae5-9eaa-ec0d52712d5d.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/3bca6b0b-9edd-4000-a5e7-9d2fa5493bd7.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/github-copilot?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/SEGANDOH4IR5X6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 104,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Remote for Aware Sessions",
+      "tagline": "Share a live coding agent session with a link",
+      "summaryZh": "待翻译：Share a live coding agent session with a link",
+      "descriptionZh": "待翻译：Send a teammate a link to watch Captain, Aware’s coding agent, work live in their browser. They can follow the conversation, tool calls, and output without an account. If they request control, you decide whether they can ask questions or direct Captain to edit files. Set a time limit or take back control anytime.",
+      "description": "Send a teammate a link to watch Captain, Aware’s coding agent, work live in their browser. They can follow the conversation, tool calls, and output without an account. If they request control, you decide whether they can ask questions or direct Captain to edit files. Set a time limit or take back control anytime.",
+      "thumbnail": "https://ph-files.imgix.net/276f12fc-c660-45b8-90bd-0b13a5e1ecf7.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/594ab2b1-e1b5-4c5f-86fd-e39f24eff07c.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/aware-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3ER5HWTJNKBYA2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 90,
+      "comments": 13,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "Software Engineering",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Tesser",
+      "tagline": "A cloud machine for every coding agent and worktree",
+      "summaryZh": "待翻译：A cloud machine for every coding agent and worktree",
+      "descriptionZh": "待翻译：Run several coding agents in parallel without melting your laptop. Tesser gives each git worktree its own Linux VM for dev servers, tests and builds. Your code stays in your local checkout, changed files sync over SSH, and the app still opens at localhost. Works with Claude Code, Codex, Cursor and more. Since version 1.0 it also runs in your own AWS account or on your own Linux hardware.",
+      "description": "Run several coding agents in parallel without melting your laptop. Tesser gives each git worktree its own Linux VM for dev servers, tests and builds. Your code stays in your local checkout, changed files sync over SSH, and the app still opens at localhost. Works with Claude Code, Codex, Cursor and more. Since version 1.0 it also runs in your own AWS account or on your own Linux hardware.",
+      "thumbnail": "https://ph-files.imgix.net/f0832294-2951-46b0-9272-1cb6f4d1ffb1.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/e4fc493a-ee1e-4d13-aa1e-044539e54c44.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/tesser-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/B3FNN3ZQ74FC6D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 87,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "CPM-o Desktop",
+      "tagline": "Talk to your AI agent while it works",
+      "summaryZh": "待翻译：Talk to your AI agent while it works",
+      "descriptionZh": "待翻译：CPM-o Desktop is an open-source AI assistant that pairs MiniCPM-o 5.5 with a background model of your choice. Share your screen, ask follow-up questions, or change instructions mid-task. You can even direct Claude Code and Codex by voice.",
+      "description": "CPM-o Desktop is an open-source AI assistant that pairs MiniCPM-o 5.5 with a background model of your choice. Share your screen, ask follow-up questions, or change instructions mid-task. You can even direct Claude Code and Codex by voice.",
+      "thumbnail": "https://ph-files.imgix.net/7d3ab005-c852-4193-aba8-b05feb8ed39c.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/3371cc99-776e-4860-8f2b-c79f7f78c101.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/minicpm-4-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PKMIX4RMHADQTF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 9,
+      "topics": [
+        "Open Source",
+        "Artificial Intelligence",
+        "Audio"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Fumadocs Factory",
+      "tagline": "Keep docs correct as code changes",
+      "summaryZh": "待翻译：Keep docs correct as code changes",
+      "descriptionZh": "待翻译：Fumadocs Factory watches your codebase and drafts documentation updates automatically, ready for you to review and ship. Get started: factory.fumadocs.dev",
+      "description": "Fumadocs Factory watches your codebase and drafts documentation updates automatically, ready for you to review and ship. Get started: factory.fumadocs.dev",
+      "thumbnail": "https://ph-files.imgix.net/3fe44138-9312-4bc9-950a-2c73a79a1c03.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/f5582e57-817a-4c8a-a618-b6e72084cca6.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/fumadocs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XKC5KD6TXR6LFX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 90,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 10,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Magic Middle Click",
+      "tagline": "Middle click for the Apple Magic Mouse",
+      "summaryZh": "待翻译：Middle click for the Apple Magic Mouse",
+      "descriptionZh": "待翻译：The Magic Mouse has no middle button, and macOS has no setting to add one. Magic Middle Click reads where your finger is and turns each press into a left, middle or right click. Drag the lines to fit your hand, make the pointer faster than macOS allows, and set the scroll speed and direction only for the mouse. Free and open source, for macOS 13 or later.",
+      "description": "The Magic Mouse has no middle button, and macOS has no setting to add one. Magic Middle Click reads where your finger is and turns each press into a left, middle or right click. Drag the lines to fit your hand, make the pointer faster than macOS allows, and set the scroll speed and direction only for the mouse. Free and open source, for macOS 13 or later.",
+      "thumbnail": "https://ph-files.imgix.net/36df5e85-d9f2-409d-8468-7cd3524daebe.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/53d443fd-d9ae-489a-a431-4f718519d71e/f298555221f3daf5dd10428a1a14549fc96dd293018bfaa98a570d96a8738a33.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/magic-middle-click?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/UROMNOKG55TORL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 85,
+      "comments": 12,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 11,
+      "topics": [
+        "Mac",
+        "Open Source",
+        "GitHub",
+        "Menu Bar Apps"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "YapShelf",
+      "tagline": "Turn the AI chats you already have into a second brain",
+      "summaryZh": "待翻译：Turn the AI chats you already have into a second brain",
+      "descriptionZh": "待翻译：YapShelf is a free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and four more sites on your computer. Search across chats, see how they connect and keep notes beside them. Give your AI apps access through a local MCP connector. Open source, with no account or tracking.",
+      "description": "YapShelf is a free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and four more sites on your computer. Search across chats, see how they connect and keep notes beside them. Give your AI apps access through a local MCP connector. Open source, with no account or tracking.",
+      "thumbnail": "https://ph-files.imgix.net/18a0abce-46e9-4ebf-ab21-a323371dda49.jpeg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/8e323b39-607f-4ea9-abb2-4e544b0987f5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/yapshelf?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/FL7XJI3G4EQWR7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 81,
+      "comments": 15,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 12,
+      "topics": [
+        "Chrome Extensions",
+        "Productivity",
+        "Open Source"
+      ],
+      "buckets": [
+        "productivity"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Anvil",
+      "tagline": "Train open models with Claude Code, Codex, or any agent",
+      "summaryZh": "待翻译：Train open models with Claude Code, Codex, or any agent",
+      "descriptionZh": "待翻译：Anvil is a free, open-source desktop app for fine-tuning open models on your own machine. Pick a model and your data, watch it learn, then test it against the model you started from. Claude Code, Codex or another coding agent can start runs, read the metrics and repeat what worked, within limits you set. It runs on Apple Silicon Macs and Linux (NVIDIA support is new), and checkpoints stay on your disk. Built for developers who want to try training without a cloud platform.",
+      "description": "Anvil is a free, open-source desktop app for fine-tuning open models on your own machine. Pick a model and your data, watch it learn, then test it against the model you started from. Claude Code, Codex or another coding agent can start runs, read the metrics and repeat what worked, within limits you set. It runs on Apple Silicon Macs and Linux (NVIDIA support is new), and checkpoints stay on your disk. Built for developers who want to try training without a cloud platform.",
+      "thumbnail": "https://ph-files.imgix.net/e6b4b1d5-0b11-45a9-a482-ef79742a1e40.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/761c076c-c3a4-480d-982a-b025a85fb3a5.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/anvil-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/GACWTBR7ZQLWBC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 79,
+      "comments": 5,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 13,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "TapeREC - Cassette Memo",
+      "tagline": "A tactile analog cassette voice recorder for iPhone",
+      "summaryZh": "待翻译：A tactile analog cassette voice recorder for iPhone",
+      "descriptionZh": "待翻译：Phone recordings become a string of dates. Cassette tapes had names, written on the label by hand. TapeREC brings that back: pick a tape, choose your colors, press REC, eject it onto your shelf. Free with one cassette, one-time unlock, no subscription.",
+      "description": "Phone recordings become a string of dates. Cassette tapes had names, written on the label by hand. TapeREC brings that back: pick a tape, choose your colors, press REC, eject it onto your shelf. Free with one cassette, one-time unlock, no subscription.",
+      "thumbnail": "https://ph-files.imgix.net/774bd246-879c-43b3-85e5-7577d089a8a0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/2c8582bf-24b7-439a-ab23-52faad7be4ae.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/taperec-cassette-memo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/WWG3CKU3V3OBLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 80,
+      "comments": 10,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 14,
+      "topics": [
+        "iOS",
+        "Productivity",
+        "Design"
+      ],
+      "buckets": [
+        "productivity",
+        "design"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "AI USB Hub",
+      "tagline": "Let your AI agent reboot one USB device at a time",
+      "summaryZh": "待翻译：Let your AI agent reboot one USB device at a time",
+      "descriptionZh": "待翻译：When a test board freezes overnight, your script or AI agent can cycle power to one USB port while the other two stay on. AI USB Hub includes a UART bridge for boot logs, open-source Python tools and a browser control panel.",
+      "description": "When a test board freezes overnight, your script or AI agent can cycle power to one USB port while the other two stay on. AI USB Hub includes a UART bridge for boot logs, open-source Python tools and a browser control panel.",
+      "thumbnail": "https://ph-files.imgix.net/f9ff941b-94b8-4674-9862-d18319e87059.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4d3f672f-6913-4b70-9569-9cb91551591d.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ai-usb-hub?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/NYWYATXBGZCLGP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 76,
+      "comments": 3,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 15,
+      "topics": [
+        "Hardware",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Ideogram Canvas",
+      "tagline": "Build reusable AI workflows for image, video and 3D",
+      "summaryZh": "待翻译：Build reusable AI workflows for image, video and 3D",
+      "descriptionZh": "待翻译：Ideogram Canvas is a node-based creative workspace that connects text, image, video and 3D models in one place. Build custom workflows, control every step, run generations in batches and reuse your workflows across entire campaigns. Start with community templates or build from scratch. No subscription required, just pay for the models you use.",
+      "description": "Ideogram Canvas is a node-based creative workspace that connects text, image, video and 3D models in one place. Build custom workflows, control every step, run generations in batches and reuse your workflows across entire campaigns. Start with community templates or build from scratch. No subscription required, just pay for the models you use.",
+      "thumbnail": "https://ph-files.imgix.net/e2f8aed1-40d9-4575-8ac8-52f5292af35e.x-icon?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4862d2e4-f27b-46bd-b4f2-98a4fdeb31fc.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZWJP3OAPG4PEWE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 76,
+      "comments": 4,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 16,
+      "topics": [
+        "Design Tools",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity",
+        "design"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Tencent Hy Hypa",
+      "tagline": "Coding-agent harnesses, adapted to control robots",
+      "summaryZh": "待翻译：Coding-agent harnesses, adapted to control robots",
+      "descriptionZh": "待翻译：Hypa (Hunyuan Physical Agent) is Tencent's research framework that adapts coding-agent designs, like those behind Claude Code and Codex, to control robots through five interfaces: spec, status, observe, act and finish. Per Tencent, its Hy4-Hypa model lifts simulated task success from 34.0% to 64.7%. Simulation only. Code, weights and pricing not confirmed.",
+      "description": "Hypa (Hunyuan Physical Agent) is Tencent's research framework that adapts coding-agent designs, like those behind Claude Code and Codex, to control robots through five interfaces: spec, status, observe, act and finish. Per Tencent, its Hy4-Hypa model lifts simulated task success from 34.0% to 64.7%. Simulation only. Code, weights and pricing not confirmed.",
+      "thumbnail": "https://ph-files.imgix.net/38f9bb2b-377d-440d-a564-ad366b4bab59.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/84e16910-89a4-4b49-b901-9e2363dd7735.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/X3LGSHQJ7FFKML?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 72,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 17,
+      "topics": [
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "Outpost",
+      "tagline": "Security for the machines that build software",
+      "summaryZh": "待翻译：Security for the machines that build software",
+      "descriptionZh": "待翻译：Outpost is an open source security monitor for developers. See what's installed, how your AI agents and MCP servers are configured, and which processes are listening on network ports. Review findings from your menu bar, investigate them with your coding agent, and recheck after making changes. Runs offline. No account, admin privileges, or Full Disk Access required.",
+      "description": "Outpost is an open source security monitor for developers. See what's installed, how your AI agents and MCP servers are configured, and which processes are listening on network ports. Review findings from your menu bar, investigate them with your coding agent, and recheck after making changes. Runs offline. No account, admin privileges, or Full Disk Access required.",
+      "thumbnail": "https://ph-files.imgix.net/4c1aabdd-e7ae-43f7-8049-63812443fa7e.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/33d65e83-12bc-4e5d-b20b-612881042326.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/outpost-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6BY6MSWAVXQMSZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 70,
+      "comments": 15,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 18,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Security"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "git-jukebox",
+      "tagline": "Turn your GitHub commits into a cozy little song",
+      "summaryZh": "待翻译：Turn your GitHub commits into a cozy little song",
+      "descriptionZh": "待翻译：Paste a public GitHub repo and hear its history. Every commit plays its own tune: features sound happy, fixes sound minor, reverts play backwards. Each repo gets its own song, and you can save it as an MP3. Free, open source, no sign-up.",
+      "description": "Paste a public GitHub repo and hear its history. Every commit plays its own tune: features sound happy, fixes sound minor, reverts play backwards. Each repo gets its own song, and you can save it as an MP3. Free, open source, no sign-up.",
+      "thumbnail": "https://ph-files.imgix.net/655738ad-273b-461d-b218-5cd50081da6b.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/1f5c8d4f-244e-4261-bc68-2f1b46b70e4e.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/git-jukebox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/BXQOMA35KJUREO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 61,
+      "comments": 11,
+      "featured": true,
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "rank": 19,
+      "topics": [
+        "Music",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    },
+    {
+      "name": "ViralDrop AI",
+      "tagline": "Start your next video from what already works in your niche",
+      "summaryZh": "待翻译：Start your next video from what already works in your niche",
+      "descriptionZh": "待翻译：ViralDrop shows which videos are taking off in your niche, explains why each one worked, and gives you a script for your product, scene by scene. Then let ViralDrop edit your video by itself: in Claude or ChatGPT, add links to your clips and say what you want. Your footage, your words. Opening soon: the editor on the web.",
+      "description": "ViralDrop shows which videos are taking off in your niche, explains why each one worked, and gives you a script for your product, scene by scene. Then let ViralDrop edit your video by itself: in Claude or ChatGPT, add links to your clips and say what you want. Your footage, your words. Opening soon: the editor on the web.",
+      "thumbnail": "https://ph-files.imgix.net/f7d26c79-55b1-4e09-a6ee-96c115533de4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e8c42868-e794-480e-bc93-d7bc900baf37/62a9ae37cfd3e2e87e520fa3e3b6e9ff4665f2c6ebfea4441f3e7f09d3705300.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/viraldrop-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/6B7HD6ZKW7TR5H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 69,
+      "comments": 30,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 20,
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "Social media marketing"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2026-12-31",
+      "productHuntDate": "2026-12-30",
+      "lastUpdated": "2026-12-31T17:06:56.869Z"
+    }
+  ]
+}
