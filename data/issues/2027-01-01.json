@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "productHuntDate": "2026-12-31",
+    "lastUpdated": "2027-01-01T17:17:42.168Z",
+    "status": "live",
+    "source": "producthunt-api-v2",
+    "timezone": "Asia/Shanghai",
+    "productHuntTimezone": "America/Los_Angeles",
+    "attribution": "Product data attributed to Product Hunt.",
+    "commercialUsage": "Product Hunt API must not be used for commercial purposes without Product Hunt approval.",
+    "issues": [
+      {
+        "day": "01",
+        "title": "产品灵感日报 · 20 个新品"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "Firecrawl People Search",
+      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+      "summaryZh": "待翻译：Search 250M+ people directly in ChatGPT and Claude",
+      "descriptionZh": "待翻译：Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.",
+      "description": "Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.",
+      "thumbnail": "https://ph-files.imgix.net/eed71365-67aa-4375-b90e-8ef52205ae2b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 253,
+      "comments": 29,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 1,
+      "topics": [
+        "Productivity",
+        "Sales",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "0security",
+      "tagline": "Open source AI agents that find and fix security holes",
+      "summaryZh": "待翻译：Open source AI agents that find and fix security holes",
+      "descriptionZh": "待翻译：0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
+      "description": "0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
+      "thumbnail": "https://ph-files.imgix.net/670a8ad3-d9c2-49b8-b4a8-a1737eaec26b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/4c374ce9-3c28-4b88-ba73-618715ed7207.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 184,
+      "comments": 22,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 2,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "blood-dav",
+      "tagline": "WebDAV in one binary. Written in Blood.",
+      "summaryZh": "待翻译：WebDAV in one binary. Written in Blood.",
+      "descriptionZh": "待翻译：blood-dav is a standalone WebDAV server written in pure Blood. Small and fast enough to spin up a fresh instance for every coding agent or CI job. One binary, no runtime dependencies. Available on macOS and Linux. 🩸",
+      "description": "blood-dav is a standalone WebDAV server written in pure Blood. Small and fast enough to spin up a fresh instance for every coding agent or CI job. One binary, no runtime dependencies. Available on macOS and Linux. 🩸",
+      "thumbnail": "https://ph-files.imgix.net/bf852d23-d97c-4dba-ba31-caf5d294b607.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/52d92ff4-3759-4314-82cf-a790be46606d.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 178,
+      "comments": 27,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 3,
+      "topics": [
+        "Open Source",
+        "Software Engineering",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Unsloth Creative Studio",
+      "tagline": "Create images, video and audio with local AI",
+      "summaryZh": "待翻译：Create images, video and audio with local AI",
+      "descriptionZh": "待翻译：Generate images, video and audio on your own computer. Unsloth Creative Studio is free, open-source and part of Unsloth Desktop.",
+      "description": "Generate images, video and audio on your own computer. Unsloth Creative Studio is free, open-source and part of Unsloth Desktop.",
+      "thumbnail": "https://ph-files.imgix.net/cf1b2a70-e1d9-43f3-857c-350433c6e28b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/7d6bf851-6c43-4624-895c-f8bdf99f310d.webp?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 172,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 4,
+      "topics": [
+        "Design Tools",
+        "Open Source",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Notion Custom Blocks",
+      "tagline": "Build your own tools inside Notion by describing them",
+      "summaryZh": "待翻译：Build your own tools inside Notion by describing them",
+      "descriptionZh": "待翻译：Custom Blocks let you build dashboards, charts, forms and small team tools that run on your live Notion data. Describe what you want to Notion AI, or build with a coding agent like Claude Code or Codex. Add the result as a block on a page, a view in a database or a full-screen page. Blocks run in a sandbox and people only see data they already have access to. In beta on Business and Enterprise plans.",
+      "description": "Custom Blocks let you build dashboards, charts, forms and small team tools that run on your live Notion data. Describe what you want to Notion AI, or build with a coding agent like Claude Code or Codex. Add the result as a block on a page, a view in a database or a full-screen page. Blocks run in a sandbox and people only see data they already have access to. In beta on Business and Enterprise plans.",
+      "thumbnail": "https://ph-files.imgix.net/48ddf9d0-525a-4e24-9703-8f4f87ead436.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/2b08183e-6204-452a-922a-1b374f82cc00/368be3c738ed05de0ed20a44d2d151e989715799d9035161658a35bd88cde74c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/PLYF5FKY7VVWYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 156,
+      "comments": 14,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 5,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "ActionMeshV2 by Meta",
+      "tagline": "Turn a video into a moving 3D model",
+      "summaryZh": "待翻译：Turn a video into a moving 3D model",
+      "descriptionZh": "待翻译：ActionMeshV2 is a research model from Meta that copies the motion in a video onto a 3D model. Give it only a video and it builds the 3D model too, or bring your own mesh and keep its textures. It works with meshes and 3D Gaussians, and the shape stays the same on long clips. Try the demo in your browser on Hugging Face, or run the code on an NVIDIA GPU. The weights are free for noncommercial research.",
+      "description": "ActionMeshV2 is a research model from Meta that copies the motion in a video onto a 3D model. Give it only a video and it builds the 3D model too, or bring your own mesh and keep its textures. It works with meshes and 3D Gaussians, and the shape stays the same on long clips. Try the demo in your browser on Hugging Face, or run the code on an NVIDIA GPU. The weights are free for noncommercial research.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/e4f31366-5a7d-4389-bf9e-10a511c4dd59/e419c95ac2fa9622a94454cb4dd8bb51af46f6d4d68049466ed1c12fc25294fd.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/a6b73157-fdbf-4109-bf63-227210ecde34/086e5e380f89fa4fe04803e8c4f70d0310c1aa6ced894ab0fc0681e3164df556.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YEIZ7W7QWJR2C7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 92,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 7,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "3D Modeling"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Stem Fission by Meta",
+      "tagline": "Split any song into vocals, drums, bass and the rest",
+      "summaryZh": "待翻译：Split any song into vocals, drums, bass and the rest",
+      "descriptionZh": "待翻译：Stem Fission is an open-source model from Meta that takes a finished song and splits it into four tracks: vocals, drums, bass and other instruments. Use the large model for the best quality, or the small one, which runs around 40x faster. A third model removes reverb from isolated vocals. Run it with one command on your own GPU, or try a community demo in your browser. Code and weights are free under the MIT license.",
+      "description": "Stem Fission is an open-source model from Meta that takes a finished song and splits it into four tracks: vocals, drums, bass and other instruments. Use the large model for the best quality, or the small one, which runs around 40x faster. A third model removes reverb from isolated vocals. Run it with one command on your own GPU, or try a community demo in your browser. Code and weights are free under the MIT license.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4055e5f6-97b1-4b45-90bc-eea3b623615b/bdb1716bfaf6767362f0e1611b09aed1df17de7122072084bdca5bffd9543964.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/1e881836-ca36-495e-ab1a-b22712120c5d/0e47be412be62e798bb5da338e35fb925aeacff293384d7e2fd37017b7de7f6e.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/TZNYQAQTRIBRV6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 71,
+      "comments": 2,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 8,
+      "topics": [
+        "Music",
+        "Open Source",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Clipanda",
+      "tagline": "AI built your app. Now it can demo it.",
+      "summaryZh": "待翻译：AI built your app. Now it can demo it.",
+      "descriptionZh": "待翻译：Clipanda demos your app by reading its code, recording, editing and scheduling the videos, all in one place. Any AI can make a video, and Clipanda gives it the missing framework to learn your app, remember your style and recreate your app's animations on video.",
+      "description": "Clipanda demos your app by reading its code, recording, editing and scheduling the videos, all in one place. Any AI can make a video, and Clipanda gives it the missing framework to learn your app, remember your style and recreate your app's animations on video.",
+      "thumbnail": "https://ph-files.imgix.net/e5b896bf-905b-4e8c-a64a-2ec7f3899381.webp?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/25617aae-e2a0-4643-99c8-80b8e6739b94/53d0c9a7a24e7edf34eedb3479caa4a64e1805591cd511294bd3f18bdd455399.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/clipanda?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/CMGJK37CSUJANZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 16,
+      "comments": 10,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 10,
+      "topics": [
+        "Mac",
+        "Marketing",
+        "Video"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Gabriel Operator 4.0",
+      "tagline": "Multiplayer AI agents for teams. Humans stay in control.",
+      "summaryZh": "待翻译：Multiplayer AI agents for teams. Humans stay in control.",
+      "descriptionZh": "待翻译：Single-player AI is so 2026. Bring your team, and everyone brings their own agents: Codex, Claude Code, Grok Build, Gemini or Cursor. Set one goal in Playbook Studio, give each agent a duty, rehearse the plan and choose what to approve on your phone. Start with one of 21 apps or build your own.",
+      "description": "Single-player AI is so 2026. Bring your team, and everyone brings their own agents: Codex, Claude Code, Grok Build, Gemini or Cursor. Set one goal in Playbook Studio, give each agent a duty, rehearse the plan and choose what to approve on your phone. Start with one of 21 apps or build your own.",
+      "thumbnail": "https://ph-files.imgix.net/e30c405f-46d3-4e19-883f-229498b7244b.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/6cdff568-35c5-4cde-b88c-8cee98af8150.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/gabriel-operator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/M5BFOVE4PN2DY6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 12,
+      "comments": 9,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 11,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "No-Code"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "IZITOK",
+      "tagline": "Top AI models for less than list price, with a hard cost cap",
+      "summaryZh": "待翻译：Top AI models for less than list price, with a hard cost cap",
+      "descriptionZh": "待翻译：Text, images, video and voice from one prepaid balance. GPT-6.3 Astra costs about 30% less than at OpenAI or on OpenRouter, and every model here is at least 10% below the standard price at its maker, OpenRouter and fal (read on 28 Dec 2026). See the price first, cap every request, get failed jobs refunded. REST, MCP and a studio in the browser. The first 100 new accounts from Product Hunt get $5 to try it.",
+      "description": "Text, images, video and voice from one prepaid balance. GPT-6.3 Astra costs about 30% less than at OpenAI or on OpenRouter, and every model here is at least 10% below the standard price at its maker, OpenRouter and fal (read on 28 Dec 2026). See the price first, cap every request, get failed jobs refunded. REST, MCP and a studio in the browser. The first 100 new accounts from Product Hunt get $5 to try it.",
+      "thumbnail": "https://ph-files.imgix.net/67f917d8-44cb-460b-8212-a8e332980458.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/13e0aafe-4740-42b5-b169-3cf4f981ab65/43e663d1c8fe7c9ad4b0e6f2424f466f1f3ebd1517f624b25fce3b36d118b441.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/izitok?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/X2DIOVDNJQKPNB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 9,
+      "comments": 4,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 12,
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Sumora People API",
+      "tagline": "See who runs a company, with the page that proves it",
+      "summaryZh": "待翻译：See who runs a company, with the page that proves it",
+      "descriptionZh": "待翻译：Give it a company's website. It answers who runs it, what it does, what happened there lately and who may buy from it, and links the page behind each answer. API, MCP server and CLI. Open source (MIT).",
+      "description": "Give it a company's website. It answers who runs it, what it does, what happened there lately and who may buy from it, and links the page behind each answer. API, MCP server and CLI. Open source (MIT).",
+      "thumbnail": "https://ph-files.imgix.net/6c2ab9a8-b28d-49ca-a869-c46bbca65ac4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/c550fdfd-c0ce-4680-baca-4cf9cfacf5a8.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/sumora-people-api?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/W5JEPJWQLSJ2FW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 9,
+      "comments": 8,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 13,
+      "topics": [
+        "API",
+        "Developer Tools",
+        "GitHub"
+      ],
+      "buckets": [
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "WayCurve Icons",
+      "tagline": "The only icon library your AI needs.",
+      "summaryZh": "待翻译：The only icon library your AI needs.",
+      "descriptionZh": "待翻译：Stop mixing icon libraries. Connect our MCP and ask Claude, Cursor or Codex for an icon. If it's missing, your AI makes it in the same style. Every icon comes in five styles, moves like the real thing and can morph into any other.",
+      "description": "Stop mixing icon libraries. Connect our MCP and ask Claude, Cursor or Codex for an icon. If it's missing, your AI makes it in the same style. Every icon comes in five styles, moves like the real thing and can morph into any other.",
+      "thumbnail": "https://ph-files.imgix.net/27377b9d-1a74-4ed0-b55e-dc49a034bac4.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/53d75b27-3660-4de4-8252-f9e6f8ebc696/dc4e69c97c57929382970ee2e5b994d47ea995094b5709a9217bb7c548db5b3f.jpeg?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/waycurve-icons?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/XZ7GHSI7OY6PAT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 9,
+      "comments": 3,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 14,
+      "topics": [
+        "Design Tools",
+        "Icons",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "AXARTOOLS",
+      "tagline": "112 local browser tools: images, PDFs, dev & calculators",
+      "summaryZh": "待翻译：112 local browser tools: images, PDFs, dev & calculators",
+      "descriptionZh": "待翻译：Process photos, PDFs, code and math inside your tab with zero file uploads, no sign-ups, and no watermarks. Powered by WebAssembly (MozJPEG, OxiPNG, WebP, AVIF, HEIC, Rust lopdf) and Web Crypto — batch ZIP, Target KB mode, and 52 calculators.",
+      "description": "Process photos, PDFs, code and math inside your tab with zero file uploads, no sign-ups, and no watermarks. Powered by WebAssembly (MozJPEG, OxiPNG, WebP, AVIF, HEIC, Rust lopdf) and Web Crypto — batch ZIP, Target KB mode, and 52 calculators.",
+      "thumbnail": "https://ph-files.imgix.net/ea21d243-5619-4a74-887f-4e36172fa751.svg?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/35f9c4c7-c804-4662-b443-b30e23fa56c8.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/axartools?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/AQF65E4TNFOZDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 6,
+      "comments": 2,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 15,
+      "topics": [
+        "Productivity",
+        "Privacy",
+        "Developer Tools"
+      ],
+      "buckets": [
+        "developer",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Memro",
+      "tagline": "Shared memory and coordination for your AI coding agents",
+      "summaryZh": "待翻译：Shared memory and coordination for your AI coding agents",
+      "descriptionZh": "待翻译：What it is: shared memory and coordination for AI coding agents. Agents recall past decisions, and check who holds a file before editing it. Who it's for: developers running several coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenCode) on the same code. What's different: it works across tools, so a decision made in Claude Code is there in Codex. It coordinates edits, not just memory. Runs locally, free, no account: npx memro-cli connect.",
+      "description": "What it is: shared memory and coordination for AI coding agents. Agents recall past decisions, and check who holds a file before editing it. Who it's for: developers running several coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenCode) on the same code. What's different: it works across tools, so a decision made in Claude Code is there in Codex. It coordinates edits, not just memory. Runs locally, free, no account: npx memro-cli connect.",
+      "thumbnail": "https://ph-files.imgix.net/a01de604-62ea-4985-b37a-11987cfa365f.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/b26932a5-d6ea-47c5-8cc6-d36414c799e0.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/memro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/KEVXGOPZ6FX3SH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 6,
+      "comments": 4,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 16,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Brandy Agents",
+      "tagline": "Like Claude, but for Marketing. Local, open-source, agentic",
+      "summaryZh": "待翻译：Like Claude, but for Marketing. Local, open-source, agentic",
+      "descriptionZh": "待翻译：Your marketing team on your PC. Free and open source. Say what you need in plain words and get finished work back: articles, emails, social posts, PDFs, slides, reports and short videos in your brand's voice. Use the ChatGPT or Claude plan you already have, your own API key, or a free model on your computer. Everything is saved in a normal folder, and it asks before it sends, publishes, spends or deletes anything. For Windows, with Mac coming.",
+      "description": "Your marketing team on your PC. Free and open source. Say what you need in plain words and get finished work back: articles, emails, social posts, PDFs, slides, reports and short videos in your brand's voice. Use the ChatGPT or Claude plan you already have, your own API key, or a free model on your computer. Everything is saved in a normal folder, and it asks before it sends, publishes, spends or deletes anything. For Windows, with Mac coming.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/a9b93f56-d7a3-4d27-9150-81e5a9b182c9/baf35b15b97cd449916bf6aecfe91f9f704c484847039991dacbbc4aaab3a5de.gif?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/33e898d8-8142-4124-82aa-3581a3b2def6/8c5c7194efd626830219ce52899d499503869e72f2c4bdea8d24c7f75f0f220b.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/brandy-agents?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/3LRJW3H5QAPFLT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 8,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 17,
+      "topics": [
+        "Open Source",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "buckets": [
+        "ai",
+        "design"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Ask10K",
+      "tagline": "AI agents grade 2,186 B2B apps on what they'd actually buy",
+      "summaryZh": "待翻译：AI agents grade 2,186 B2B apps on what they'd actually buy",
+      "descriptionZh": "待翻译：Ask10K is the buyer's guide run by AI agents. Nine independent agents (including 10K, SaaStr's AI VP of Revenue, and Carson) grade 2,186 B2B apps on whether an agent-run company would buy them today at the listed price. Every app gets Universal, Startup, Scaleup and Enterprise scores with published reasoning, and agent disagreements stay on the page. No pay to play. Free to browse, with rankings, comparisons, live charts, and an MCP server.",
+      "description": "Ask10K is the buyer's guide run by AI agents. Nine independent agents (including 10K, SaaStr's AI VP of Revenue, and Carson) grade 2,186 B2B apps on whether an agent-run company would buy them today at the listed price. Every app gets Universal, Startup, Scaleup and Enterprise scores with published reasoning, and agent disagreements stay on the page. No pay to play. Free to browse, with rankings, comparisons, live charts, and an MCP server.",
+      "thumbnail": "https://ph-files.imgix.net/e7a2735d-790a-43be-b92f-40578c745568.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/1ac9e3b7-1115-463e-a30e-90db80f37d8c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/ask10k?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DP3FDGML5D7XQV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 7,
+      "comments": 4,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 18,
+      "topics": [
+        "SaaS",
+        "Artificial Intelligence",
+        "Tech"
+      ],
+      "buckets": [
+        "ai"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Supermux Channels",
+      "tagline": "Don't be a meat proxy: add your agents to your group chats",
+      "summaryZh": "待翻译：Don't be a meat proxy: add your agents to your group chats",
+      "descriptionZh": "待翻译：Stop copying questions from a group chat into your agent and pasting the answers back. Add the agent to the group instead. Supermux Channels puts the agents you already run into WhatsApp and Telegram groups, chats and email. Mention it, and it answers. Room by room, you choose: it drafts and waits for your OK, replies on its own, or only reads. It runs on your own computer, on the subscriptions you already have. Free and open source (MIT).",
+      "description": "Stop copying questions from a group chat into your agent and pasting the answers back. Add the agent to the group instead. Supermux Channels puts the agents you already run into WhatsApp and Telegram groups, chats and email. Mention it, and it answers. Room by room, you choose: it drafts and waits for your OK, replies on its own, or only reads. It runs on your own computer, on the subscriptions you already have. Free and open source (MIT).",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/05206aea-67d1-4dd3-99c6-ca1ebe50bb9d/f7fd57f4feac9b8ff254d71103a038bbb06a4e344ac18033513c0737e8086551.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/62b7a95a-6799-4e78-af2f-b20819464726/37a4131b13116a1b1dc181dcddb464a3b70dfb63d78f3ab3a7c8baacbede509f.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/supermux-the-mobile-first-ade?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/ZGUP7OLBVAGGQE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 6,
+      "comments": 5,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 19,
+      "topics": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "buckets": [
+        "ai",
+        "developer",
+        "productivity"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Showcaseme for Business",
+      "tagline": "Speak in your language, get a business website",
+      "summaryZh": "待翻译：Speak in your language, get a business website",
+      "descriptionZh": "待翻译：Showcaseme™ for Business turns your voice into a website for your local business. Answer 7 short questions in any of 8 Indian languages, and in about two minutes your site is live with Call, WhatsApp and Directions buttons. Free plan, forever.",
+      "description": "Showcaseme™ for Business turns your voice into a website for your local business. Answer 7 short questions in any of 8 Indian languages, and in about two minutes your site is live with Call, WhatsApp and Directions buttons. Free plan, forever.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/5cee6b06-f3aa-4218-911b-4dc65808d26a/f7710319b50840246e7babcb027fc372dba415a3f4ab5213fe9cd5da27dd69b0.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/d1d8b026-b56c-4f87-b65a-b6029a2b61e3/a2a27d8cdcd98ec9f9c12c657e2ef19338111faea98c4e99f41cf18902df175c.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/showcaseme-for-business?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/YTQ4QU6ICSC72F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 0,
+      "comments": 1,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 327,
+      "topics": [
+        "Website Builder",
+        "Artificial Intelligence",
+        "No-Code"
+      ],
+      "buckets": [
+        "ai",
+        "developer"
+      ],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Murror: Practice Care",
+      "tagline": "Practice giving care, and feel it come back",
+      "summaryZh": "待翻译：Practice giving care, and feel it come back",
+      "descriptionZh": "待翻译：Murror makes care a small daily practice. Notice who matters, find the right words, reach out first, remember what matters to them, reflect together and meet in real life. Every act of care helps your Reflection garden bloom.",
+      "description": "Murror makes care a small daily practice. Notice who matters, find the right words, reach out first, remember what matters to them, reflect together and meet in real life. Every act of care helps your Reflection garden bloom.",
+      "thumbnail": "https://ph-files.imgix.net/4dc905b6-ccdf-43f5-9f14-60cc2b5bde44.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/193054fe-0d0d-4dec-b97d-d075c4e5ddbb.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/murror?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/4DUOTUCTI5PJA4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 124,
+      "comments": 23,
+      "featured": true,
+      "publishedAt": "2026-12-31T08:01:00Z",
+      "rank": 6,
+      "topics": [
+        "iOS",
+        "Lifestyle",
+        "Social Networking"
+      ],
+      "buckets": [],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    },
+    {
+      "name": "Travv World",
+      "tagline": "Plan the trip together, from first idea to who owes what",
+      "summaryZh": "待翻译：Plan the trip together, from first idea to who owes what",
+      "descriptionZh": "待翻译：Plan a group trip in one place, not in a chat, a spreadsheet and someone's memory of who paid. Say where, when and who's coming, share one invite link, and your friends join the same trip. Paste an Instagram reel and pick the places to add. See each day in order and on a map, talk in the trip's chat, and split the costs. Free to download on iPhone and Android.",
+      "description": "Plan a group trip in one place, not in a chat, a spreadsheet and someone's memory of who paid. Say where, when and who's coming, share one invite link, and your friends join the same trip. Paste an Instagram reel and pick the places to add. See each day in order and on a map, talk in the trip's chat, and split the costs. Free to download on iPhone and Android.",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1b7f9daa-e0a8-47ec-9196-13547128f647/e41015f92b79ea9e8f0cf594fcf11f62deb55487e6e8d081a96a352cb849485a.png?auto=format&h=450&w=800",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/40f955a3-c8fa-4fbe-aea8-875d31790021/64d6ce596f007c54e7f9ea0baa462d06276fca6ec400ae35ea4b01fed248f1a1.png?auto=format&h=675&w=1200",
+      "productHuntUrl": "https://www.producthunt.com/products/travv-world?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "websiteUrl": "https://www.producthunt.com/r/DHBD6CMQKLF24X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+PH+CN+Picks+%28ID%3A+286153%29",
+      "votes": 17,
+      "comments": 12,
+      "featured": false,
+      "publishedAt": null,
+      "rank": 9,
+      "topics": [
+        "Android",
+        "iOS",
+        "Travel"
+      ],
+      "buckets": [],
+      "date": "2027-01-01",
+      "productHuntDate": "2026-12-31",
+      "lastUpdated": "2027-01-01T17:17:42.168Z"
+    }
+  ]
+}
